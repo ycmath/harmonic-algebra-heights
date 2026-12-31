@@ -1,0 +1,104 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=28mm,right=28mm,top=25mm,bottom=26mm,headheight=14.6pt,
+            headsep=13pt,footskip=23pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array,microtype,xcolor,fancyhdr}
+\usepackage{tikz}
+\definecolor{ink}{HTML}{15263A}
+\definecolor{teal}{HTML}{294D82}
+\definecolor{oxide}{HTML}{953C21}
+\definecolor{muted}{HTML}{526274}
+\usepackage[unicode,pdfencoding=auto,colorlinks,linkcolor=teal,citecolor=teal,urlcolor=teal,
+ pdftitle={Prescribing principal ideal heights in harmonic algebras with the same Ehrhart and generator data},pdfauthor={Won Chul Yang},
+ pdfsubject={Algebraic combinatorics and graded Ehrhart theory},
+ pdfkeywords={graded Ehrhart series, principal ideal theorem, harmonic algebras, reflexive simplices}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted}\itshape Principal ideal heights in harmonic algebras}
+\fancyhead[R]{\small\color{muted}Won Chul Yang}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{1.4em}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{14pt plus 2pt minus 2pt}
+\setlength{\intextsep}{12pt plus 2pt minus 2pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+\newtheoremstyle{main}{9pt}{7pt}{\itshape}{}{\color{teal}\bfseries}{.}{.45em}{}
+\theoremstyle{main}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathcal E}
+\newcommand{\In}{\mathcal E^\circ}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\hc}{\mathcal H}
+\newcommand{\name}[1]{\texttt{\small #1}}
+\DeclareMathOperator{\conv}{conv}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\relint}{relint}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\bb}[2]{B_{#1,#2}}
+\newcommand{\gap}{\mathfrak D}
+\newcommand{\word}[1]{\textsf{\footnotesize\color{muted}#1}}
+\newcommand{\ind}{\mathbf 1}
+\DeclareMathOperator{\Spec}{Spec}
+\DeclareMathOperator{\Min}{Min}
+\DeclareMathOperator{\Frac}{Frac}
+\DeclareMathOperator{\htp}{ht}
+\DeclareMathOperator{\gr}{gr}
+\newcommand{\Ga}{\mathcal G}
+\newcommand{\K}{\mathcal K}
+\newcommand{\cl}{\mathcal C}
+\newcommand{\grade}{\mathsf H}
+\newcommand{\lb}[1]{\lfloor #1\rfloor}
+\newcommand{\ub}[1]{\lceil #1\rceil}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\color{muted}\bfseries PREPRINT v0.1}\hfill
+{\small\color{muted}January 2027}\par
+\vspace{5mm}
+{\raggedright\color{ink}\fontsize{21}{25}\selectfont\bfseries
+Prescribing principal ideal heights in\\harmonic algebras with the same\\Ehrhart and generator data\par}
+\vspace{4mm}
+\noindent\textbf{Won Chul Yang}\quad{\small Independent Researcher}\hfill
+{\small\href{https://orcid.org/0009-0004-6447-2688}{ORCID 0009-0004-6447-2688}}\\[-1pt]
+{\small\href{mailto:wcy0969@gmail.com}{wcy0969@gmail.com}}\hfill{\small\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}}\par
+
+\begin{abstract}
+How much of a harmonic algebra can one infer from the counts of its generators? We construct reflexive lattice simplices with the integer decomposition property (IDP), equal Ehrhart polynomials and identical numbers of minimal harmonic generators in every bidegree. The largest height of a prime minimal over a nonzero principal ideal can nevertheless differ by any prescribed integer. Independently of this difference we prescribe a finite truncation of the ratio of the graded Ehrhart series, up to a uniform shift in grade. All comparisons in a finite list can use the same reference simplex. The first change can be a transfer of one dimension between adjacent grades at an arbitrarily late height. We identify the excess over the principal ideal bound with both a degree of the rational series and the least number of almost integral fractions needed to obtain a Noetherian overring. One residue of the first grade moment recovers the invariant exactly. The dimension alone determines a choice of height and prime.
+\end{abstract}
+\noindent\textbf{Keywords.} Harmonic algebra, reflexive simplex, principal ideal theorem, graded Ehrhart series.\\
+\textbf{2020 Mathematics Subject Classification.} 13C15, 52B20, 05E40, 13D40.
+
+\input{question}
+\input{methodology}
+\input{operations}
+\input{blocks}
+\input{intrinsic}
+\input{changes}
+\input{allocation}
+\input{prescription}
+\input{threshold}
+\input{observation}
+\input{example}
+\input{outlook}
+\clearpage
+\input{references}
+\end{document}

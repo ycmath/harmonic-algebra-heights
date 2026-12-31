@@ -1,0 +1,76 @@
+\section{A free sum at a vertex}\label{sec:vertex}
+
+Composition must preserve all generator counts in a comparison, even at heights beyond the prescribed observations. Use $E_{P,0}=\E_P$ and let $E_{P,1}$ be defined by the same ranks on the relative interior sites at positive heights, with zero constant row. Let $P,Q$ be full-dimensional lattice simplices, $v$ a vertex of $P$ and $Q$ reflexive with the origin in its interior. Here reflexive means that all facets admit integral equations at level one. The point in dimension zero is allowed. Replace $(v,0)$ by the vertices $(v,w)$ with $w$ a vertex of $Q$, leaving the other vertices $(u,0)$ unchanged. Write $S_v(P,Q)$ for the resulting convex hull.
+
+After translating $v$ to zero and interchanging the factors this is the free sum of Braun and Davis~\cite[Proposition~2.5 and Theorem~2.6]{BD}. They prove the simplex and IDP assertions. The ordinary series belongs to the free-sum theory of Beck, Jayawant and McAllister~\cite[Theorem~1.4]{BJM}. The closed graded identity follows by combining the ordinary count with harmonic multiplication~\cite[Theorem~1.4]{RR} and independence in disjoint variables. We also need the interior identity and the quotient by products. The free sum has dimension $\dim P+\dim Q$. A lattice free join would have one additional dimension and place the vertices in the two integral layers zero and one, as in~\cite[Theorem~6.4]{RR}. An interior lattice point at height one rules this out. For the monoid-ring operation of identifying a common monomial see also~\cite[Corollaries~2.5--2.6]{Bruns}. The product spaces below use the evaluation filtration.
+
+\begin{theorem}[Transfer at a vertex]\label{thm:vertex}
+Suppose $P,Q$ are IDP and put $S=S_v(P,Q)$. This is an IDP simplex. Its interior lattice points are exactly $(x,0)$ for $x\in Z_1^\circ(P)$. For $s=0,1$ and $n\ge1$,
+\begin{align}
+ E_{S,s}&=(1-t)E_{P,s}E_{Q,0},\label{eq:vertexgraded}\\
+ G_{S,n}&=G_{P,n}+G_{Q,n}-\one_{\{n=1\}}.\label{eq:vertexgen}
+\end{align}
+In particular $\eta_s(S)=\eta_s(P)+\eta_0(Q)$ when the two series on the right of~\eqref{eq:vertexgraded} are rational.
+\end{theorem}
+\begin{proof}
+Translate $v$ to zero. The nonzero vertices of $P$ are linearly independent, and the vertices of $Q$ are affinely independent. Projecting an affine dependence onto the first block and then onto the second proves the simplex assertion.
+
+For a lattice point $y$ in the second block write $m(y)$ for the smallest nonnegative real $h$ with $y\in hQ$. This is an integer, the maximum of zero and the integral facet forms at $y$. For any first coordinate vector $x$, the weights of the nonzero vertices of $P$ are uniquely determined by $x$. At height $n$ the weight left for the $Q$ block must be at least $m(y)$, and must strictly exceed it in the interior. Thus, in the translated coordinates,
+\[
+     (x,y)\in Z_{n,s}(S)\quad\Longleftrightarrow\quad
+     m(y)\le n,\quad x\in Z_{n-m(y),s}(P),
+\]
+where $Z_{n,0}=Z_n$, $Z_{n,1}=Z_n^\circ$ and $Z_{0,1}=\varnothing$. In the original coordinates the first slice is translated by $m(y)v$. At $n=1$ the interior requires $m(y)=0$, proving the point assertion. For closed points decompose the two blocks into $n-m(y)$ and $m(y)$ unit points. The old vertex is available because the origin belongs to $Q$.
+
+After translation the sites in each factor are nested with height. Inclusion reverses vanishing ideals and their leading ideals, so the orthogonal complements increase. For each grade choose bases extending those at smaller heights, for the $s$-spaces of $P$ and the closed spaces of $Q$. A basis vector has a birth height, the first height at which we chose it. Products of two basis forms of births $a,b$ belong to the $S$ space at height $a+b$. Indeed sums of the two point sets belong to the target by the slice rule. For the interior the old weights are already strictly positive. The convolution argument for the factorial pairing therefore applies to these products as well. One can also see it by representing a homogeneous harmonic functional of degree $j$ by weights on the sites that annihilate every lower degree. Such weights exist by factoring the functional through evaluation up to degree $j$. The binomial theorem gives the product functional on convolution.
+
+All products with $a+b\le n$ remain independent at height $n$, being products of independent polynomials in disjoint variables. Summed across grades, the number of second-block births at $b$ is the number of lattice points with $m(y)=b$. The total number of products is therefore exactly the point count by the slice rule. They form a basis. Summing the births proves~\eqref{eq:vertexgraded}.
+
+In the closed case the products use a common height variable $z$. In positive harmonic degree a product with positive degrees on both blocks disappears modulo products of positive heights. A pure form appearing above its birth is divisible by $z$. No relation among the remaining pure classes is introduced, since setting either block of harmonic variables to zero, keeping $z$, retracts the algebra onto the other factor and takes products to products. In harmonic degree zero only the common class of $z$ survives. This gives~\eqref{eq:vertexgen}. The dimension formula now gives the assertion about degrees, with $\eta_s(P)=\dim P+\deg_q E_{P,s}$.
+\end{proof}
+
+
+When $P$ is also reflexive about the origin, the construction preserves reflexivity. A point as either input is immediate. For positive-dimensional factors, retain each facet of $P$ containing $v$. If $f\le1$ is the facet opposite $v$, replace it by
+\[
+             f(x)+(1-f(v))h(y)\le1
+\]
+for the integral facet forms $h\le1$ of $Q$. Each inequality is tight at all but its corresponding vertex, and the origin satisfies it strictly. Thus the new simplex again has all facet levels one.
+
+
+The segment $[-1,1]$ is reflexive and IDP. Univariate interpolation gives the row $1+q+\cdots+q^{2n}$ at height $n$ and all its forms arise as products of height-one forms.
+
+\subsection{Adding the segment as a factor}
+In what follows $P,Q$ are full-dimensional reflexive IDP simplices in their own lattices, with the origin in the interior. We include the zero-dimensional point $O$. Define
+\begin{equation}\label{eq:twolevels}
+ D(P,Q)=\conv\big(\{1\}\times P\times\{0\}\ \cup\
+                       \{-1\}\times\{0\}\times Q\big).
+\end{equation}
+\begin{theorem}[Two levels and an interior point]\label{thm:twolevels}
+$D=D(P,Q)$ is a reflexive IDP simplex of dimension $\dim P+\dim Q+1$. Its interior lattice point is the origin. The two exact transformation laws are
+\begin{align}
+ \E_D&=\frac{(1-t)(1+tq)}{1-tq^2}\,\E_P\E_Q,\qquad
+    \In_D=t\E_D, \label{eq:doublegrade}\\
+ G_{D,n}&=G_{P,n}+G_{Q,n}+\mathbf1_{\{n=1\}}(q+q^2-1).
+ \label{eq:doublegen}
+\end{align}
+When the closed series of the two inputs are rational, both obstructions are additive.
+\end{theorem}
+\begin{proof}
+The sum of the coefficients and the first moment in any affine dependence imply that the coefficients on each side sum to zero. Thus the vertices are affinely independent. If $f(u)\le1$ and $g(v)\le1$ are the integral facet inequalities of $P$ and $Q$, the new inequalities are
+\[
+             2f(u)-x\le1,\qquad 2g(v)+x\le1 .
+\]
+For a point use one zero functional. Each of these inequalities omits precisely one vertex from its equality set. The normals are primitive, and the origin is strictly inside. This proves reflexivity. Integral facet normals at level one imply $Z_n^\circ=Z_{n-1}$ for $n\ge1$ and $hP\cap\Z^{\dim P}=Z_{\lfloor h\rfloor}(P)$ for real $h\ge0$, with the same convention for $Q$.
+
+This also identifies the input to Theorem~\ref{thm:vertex}. Start from $[-1,1]$, insert $P$ at the positive endpoint, then insert $Q$ at the negative endpoint. These are precisely the vertices in~\eqref{eq:twolevels}. The two applications of~\eqref{eq:vertexgraded} give the stated formula, since
+\[
+        \E_{[-1,1]}=\frac{1+tq}{(1-t)(1-tq^2)}.
+\]
+The origin shift for the interior follows from the integral facets. The two applications of~\eqref{eq:vertexgen} give~\eqref{eq:doublegen}. The multiplier of $\E_P\E_Q$ has degree $-1$ in $q$, cancelling the added dimension.
+
+For a direct view of the integral levels put $a=x+n$. At height $n$ the slice at $0\le a\le 2n$ is
+\begin{equation}\label{eq:centralslice}
+    Z_{\lfloor a/2\rfloor}(P)\times Z_{n-\lceil a/2\rceil}(Q).
+\end{equation}
+For even $a$ use the indicated numbers of unit summands from the ends. For odd $a$ use one more point, the origin. This proves IDP directly.
+\end{proof}

@@ -1,0 +1,76 @@
+\section{Fitting the corrections into a single integer budget}\label{sec:allocate}
+
+We now show that the coordinates used in~\eqref{eq:pulse} can be chosen for every required grade. At each new step we enlarge the range of permitted costs. This gives a larger range of grades than the preceding steps could have affected.
+
+Fix an integer $H\ge1$. We will use $k=0,\ldots,H$, where step $k$ changes height $k+1$. Set
+\begin{equation}\label{eq:stepsizes}
+ K=48(H+2),\qquad L_0=6K^{4H+9},\qquad
+ A_k=6K^{k+1},\qquad B_k=6K^{2H+3-k}.
+\end{equation}
+Take \emph{any positive multiple} $L$ of $L_0$. In the next calculation abbreviate $A_k,B_k$ to $A,B$. For either choice of $\sigma$ we have a divisibility chain
+\[
+             1\mid\sigma\mid6\mid A\mid\sigma A\mid B\mid2B\mid L .
+\]
+Use one $\sigma$ throughout any single block. We will use
+\begin{equation}\label{eq:room}
+   (6k+8)A\le B,\qquad 10B^2\le L,\qquad A\ge24.
+\end{equation}
+Indeed $B/A\ge K^2$ and $L/B^2\ge K^3/6$. Divisibility by both 2 and 3 makes the displayed chain valid.
+
+\begin{lemma}[Integer allocation]\label{lem:allocation}
+At $k=0$ take $L/6\le j\le L-1$. At $1\le k\le H$ take
+\begin{equation}\label{eq:gradeinterval}
+     \left\lfloor\frac{L}{3A_{k-1}}\right\rfloor
+        \le j\le (k+1)L+\left\lfloor\frac{(k+1)L}{B_{k-1}}\right\rfloor .
+\end{equation}
+Let $b=3$, with $b=1$ also permitted at $k=0$. For each $\sigma=2,3$ there are $k$ choices~\eqref{eq:highchoice}, $a_\nu\in\{1,A\}$, and a nonempty product of the differences of Section~\ref{sec:responses} of starting costs below $L$ with leading term $s^u q^v$ such that
+\[
+        u+\sum_\nu a_\nu+b=L,\qquad
+        v+\sum_\nu(L/a_\nu+1)=j .
+\]
+They fit in budget $L-8$ using only the indicated chain.
+\end{lemma}
+
+\begin{proof}
+Let $c$ of the $k$ upper choices have $a_\nu=1$ and let the others have $a_\nu=A$. Put
+\[
+ N=\frac{L}{2B}-1,\quad r=2B-c-(k-c)A-b,\quad
+ p=\frac{2B}{A},\quad T=\frac LA .
+\]
+Then $N\ge4B$ and $0\le r<2B$. Make $N$ groups of starting cost $2B$ each. In each group choose $a=1$ or $A$. Either take one difference $U_{a,2B}-U_{a,L}$ or take two copies of $U_{a,B}-U_{a,L}$. For any one group the two decisions are independent. If $w$ groups use $a=1$ and $l$ groups use the second option, both counts range independently over $0,\ldots,N$. Add $r$ copies of $U_{1,L}-p_1$. The lowest cost in this product is $u=2BN+r$. The grade there is
+\[
+       v=w(2B+1)+(N-w)(p+1)+l+r.
+\]
+All choices together use at most $2NA+r+6kA$ of the budget. By~\eqref{eq:room}, $2NA\le L/8$ and $r+6kA+8\le3B$. This leaves enough room to fill out the budget by pure units. These factors have constant term one.
+
+It remains to check that no grade is skipped. The resulting $j$ has the form
+\begin{align*}
+ j&=J_0+c(L-T+A-1)+w(2B-p)+l,\\
+ J_0&=N(p+1)+2B-kA-b+k(T+1).
+\end{align*}
+For fixed $c$, successive values of $w$ give overlapping intervals since $2B-p\le N$. The width $N(2B-p+1)$ covers the step $L-T+A-1$ in $c$. Indeed $L-T=(N+1)(2B-p)$, and the excess width is $N-(2B-p)-A+1\ge0$ by $N\ge4B$ and $A\le B$. The leftmost grade is at most $(k+4)T$ by $N,2B,k\le T$ and $Np\le T$. At $k=0$ this is at most $L/6$. At $k>0$ use $A=K A_{k-1}$ and $3(k+4)\le K$ to reach the left endpoint of~\eqref{eq:gradeinterval}.
+
+The rightmost grade, at $(c,w,l)=(k,N,N)$, is $(k+1)L+2N-b$. For $k=0$ it exceeds $L-1$. For $k>0$ we have $B_{k-1}=KB$ and $(k+1)L/B_{k-1}\le N+1\le 2N-b$. This proves the lemma.
+\end{proof}
+
+\begin{corollary}[An integral correction]\label{cor:movable}
+At step $k\ge1$ every grade in~\eqref{eq:gradeinterval} admits an integral combination with zero change of obstruction, zero change of all generator counts, and zero logarithmic derivative difference through height $k$. Its next logarithmic derivative coefficient is
+\[
+                    (k+1)q^{j+1}(q-1).
+\]
+At $k=0$, $L/6\le j\le L-3$, one obtains the first coefficient $q^{j+1}(q-1)$ with second generator row supported in $[L+L/6,2L-1]$. A further combination can give any one monomial in that interval in the second generator row with the first row and obstruction fixed.
+\end{corollary}
+\begin{proof}
+Take $b=3$ and use~\eqref{eq:pulse}. The product of lower differences has at least one factor, so the change of obstruction is zero. At positive $k$, applying the construction once with $\sigma=2$ and once with $\sigma=3$ gives the same requested exponent. The multipliers $(-2)^k$ and $(-3)^k$ are coprime. An integral linear combination produces the asserted coefficient. The two chains are used in separate simplices. Combining their signed records is legitimate by Lemma~\ref{lem:integraltrace}. In particular, we never require a divisibility chain containing both two and three.
+
+For $k=0$ the multiplier is already one. Use the final two calculations of Section~\ref{sec:responses}, first with $b=3$ and then with $b=1$. The latter gives $q^{L+j}$ for $L/6\le j\le L-1$.
+\end{proof}
+
+\subsection{Putting in a nonzero obstruction}
+Begin with a single exchange with $L-8$ pure unit axes. Its obstruction difference is one. Its first generator difference vanishes through grade $L/6$, since both blocks contain every monomial of those grades. In grade $L$ only the same unit axes contribute. Higher grades are absent. The difference has value zero at $q=1$.
+
+For integers $l\le u$, the polynomials $q^{j+1}(q-1)$, $l\le j\le u$, span over $\Z$ every zero-sum integer polynomial supported on $[l+1,u+2]$. Indeed one can subtract the bottom power from each monomial and telescope the result. Consequently step zero in Corollary~\ref{cor:movable} cancels the first row. For the starting exchange, $|\beta|\le S(\beta)\le6|\beta|$ and $S(\beta)<L$ in~\eqref{eq:jointtail}. Its second row is therefore supported in $[L+L/6,2L-1]$. This is exactly the interval preserved by the first-row correction. The last assertion of the corollary now cancels the second row independently, hence all later generator rows. We have constructed the record
+\begin{equation}\label{eq:initialrecord}
+                    (1,0,Y),\qquad [t]Y=0 .
+\end{equation}
+No more changes to the generator array will be needed.

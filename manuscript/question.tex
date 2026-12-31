@@ -1,0 +1,119 @@
+\section{What do generator counts determine?}\label{sec:question}
+
+Let $A$ be the real harmonic algebra of a lattice polytope. Suppose we are given its ordinary Ehrhart polynomial and the number of generators required in each bidegree, including all arbitrarily high degrees. Can we tell how large a prime minimal over a single equation can be?
+
+For orientation, consider two rings constructed from simplices of dimension 631. They have identical data of the indicated kind. Every prime minimal over a nonzero principal ideal has height at most 41 in the first ring and at most 40 in the second. Both bounds are attained. One can distinguish the rings by a single residue obtained from the 640th dilate. We give the data for this example in Section~\ref{sec:example}. Our main results allow the difference in the two bounds and the initial graded observations to be prescribed simultaneously.
+
+\subsection{Sites, grades and products}
+Throughout, $\N$ contains zero. For an integral polytope $P$ of dimension $d$ in $\R^d$, set $Z_i(P)=iP\cap\Z^d$. For a finite real point set $S$ in this space, let $h_S(j)$ be the rank of evaluation of polynomials of total degree at most $j$, with $h_S(-1)=0$. Write
+\[
+ H_{P,i}(q)=\sum_{j\ge0}\big(h_{Z_i(P)}(j)-h_{Z_i(P)}(j-1)\big)q^j,\qquad
+ \E_P(t,q)=\sum_{i\ge0}t^iH_{P,i}(q).
+\]
+We call $i$ the height and $j$ the grade. At $q=1$ these rows give the lattice-point counts by interpolation. The grade records a filtration on functions of the sites. In particular no linear weight on lattice points is chosen.
+
+Following Reiner and Rhoades~\cite[Definition~5.2 and Proposition~5.4]{RR}, pair monomials $x^\alpha,Y^\beta$ by $\alpha!\one_{\{\alpha=\beta\}}$. Write $V_{S,j}$ for the space of homogeneous forms of degree $j$ orthogonal to all polynomials of degree at most $j$ vanishing on $S$. Its dimension is $h_S(j)-h_S(j-1)$, since the possible degree-$j$ parts of such vanishing polynomials form the kernel of evaluation modulo the lower degrees. Write $V_S=\bigoplus_j V_{S,j}$. The harmonic algebra is
+\[
+    A_P=\bigoplus_{i\ge0} z_0^i V_{Z_i(P)}\ \subseteq\
+              \R[z_0,Y_1,\ldots,Y_d].
+\]
+It has Hilbert series $\E_P$ and contains $z_0$ in bidegree $(1,0)$. Translation of the sites leaves their spaces unchanged. Indeed the highest homogeneous part of a polynomial is invariant under translation.
+
+A form in $V_{S,j}$ acts on polynomials of degree at most $j$ as a linear combination of point evaluations which kills all lower degrees. Conversely every such functional gives a form. For finite $S,T$, convolving two representing combinations produces the product form on $S+T$ by the multinomial theorem. This proves the inclusion $V_S V_T\subseteq V_{S+T}$ of~\cite[Theorem~1.4]{RR} and explains the multiplication used here.
+
+For $A=A_P$ and its ideal $A_+$ of positive heights, put
+\begin{equation}\label{eq:prodimage}
+  g_P(i,j)=\dim_{\R}(A_+/A_+^2)_{i,j},\qquad
+  r_P(i,j)=\dim_{\R}(A_+^2)_{i,j}=[q^j]H_{P,i}-g_P(i,j)
+\end{equation}
+for $i>0$. The quotient gives the minimal generator counts by induction on height. All decompositions with two positive heights enter the same product space. Let $G_{P,i}=\sum_jg_P(i,j)q^j$. We say two polytopes have the \emph{same data} when the dimensions, ordinary Ehrhart polynomials and entire arrays $g_P$ agree.
+
+\subsection{Two invariants of the underlying ring}
+For a domain $A$ let $\Min_A(f)$ be the primes minimal over $(f)$. When the extrema exist, put
+\begin{align*}
+  \pi(A)&=\max\{\htp_A\mathfrak p: 0\ne f\in A,\ \mathfrak p\in\Min_A(f)\},\\
+  \rho(A)&=\min\{|F|: F\subset\Frac(A)\text{ finite},\
+     F\text{ almost integral over }A,\ A[F]\text{ Noetherian}\}.
+\end{align*}
+Here $F$ is almost integral if for each $u\in F$ there is a single $0\ne b\in A$ such that $bu^m\in A$ for every $m\ge0$. Both extrema are attained for the harmonic algebras considered below. Both are preserved under arbitrary ring isomorphisms. In particular, isomorphisms need not be graded or fix the copy of $\R$.
+
+We work with a class $\cl$ of full-dimensional reflexive lattice simplices with the integer decomposition property (IDP). Reflexivity means that the origin is interior and each facet has an integral supporting form at level one. IDP means that every point of $Z_i(P)$ is a sum of $i$ points of $Z_1(P)$. Sections~\ref{sec:vertex} and~\ref{sec:horizon} define $\cl$ by explicit blocks and operations. The origin is the unique interior lattice point, and the interior sites of $iP$ are $Z_{i-1}(P)$ at every positive height. Hence the interior series is $t\E_P$.
+
+\begin{theorem}[An intrinsic interpretation of degree]\label{thm:ring}
+For every $P\in\cl$, the series $\E_P$ is rational. Let
+$\eta(P)=d+\deg_q\E_P$, with rational degree taken over $\Q(t)$. Then
+\begin{equation}\label{eq:ring}
+ \boxed{\quad\eta(P)=\pi(A_P)-1=\rho(A_P)=d-\dim A_P/(z_0).\quad}
+\end{equation}
+Here $\dim A_P=d+1$ and the ring dimensions are Krull dimensions. The ideal $\sqrt{z_0 A_P}$ is prime and attains the maximum height. If $\mathfrak p$ is minimal over a nonzero principal ideal and $\mathfrak p\ne\sqrt{z_0 A_P}$, then $\htp\mathfrak p\le1$.
+\end{theorem}
+
+For example, the Hilbert series of $A_P/(z_0)$ at $q=1$ is $(1-t)\E_P(t,1)$ because multiplication by $z_0$ is injective. Its pole order at $t=1$ is $d$. The difference between this order and the Krull dimension of the quotient is precisely $\eta(P)$.
+
+\subsection{Prescribing an integer and a finite ratio}
+
+The next theorem concerns a finite list, including repetitions. One simplex $Q$ must serve as the reference for the entire list. The prescribed quantity is a ratio because composition at a vertex multiplies normalized series.
+
+\begin{theorem}[Simultaneous prescription]\label{thm:program}
+Fix $n\ge1$ and \emph{first} choose any integer
+\[
+                   m\ge M(n):=6\bigl(48(n+2)\bigr)^{4n+9}.
+\]
+Take any finite list of pairs $(\delta,F)$ with $\delta\in\Z$ and
+$F=\sum_{i=0}^n t^i f_i(q)$, $f_i\in\Z[q]$. The following are equivalent.
+\begin{enumerate}
+\item For each request,
+\begin{equation}\label{eq:conditions}
+               f_0=f_1=0,\qquad f_i(1)=0\quad(0\le i\le n).
+\end{equation}
+\item In every sufficiently large dimension $d$ there is $Q\in\cl$ and, for each request, $P\in\cl$ with the same data as $Q$, such that
+\begin{equation}\label{eq:quotient}
+ \frac{\E_P}{\E_Q}\equiv 1+q^m F\pmod {t^{n+1}},\qquad
+ \pi(A_P)-\pi(A_Q)=\rho(A_P)-\rho(A_Q)=\delta .
+\end{equation}
+Both rings can be required to have $\pi>1$.
+\end{enumerate}
+\end{theorem}
+The dimension threshold may depend on $n,m$ and the list. There is no bound on the grades or coefficients of the requests. The data and $Q$ are constructed together. We do not specify an arbitrary fixed fibre in advance.
+
+\begin{theorem}[First change and multiplicity of answers]\label{thm:horizon}
+Fix $h\ge1$.
+\begin{enumerate}
+\item Two members $P,Q$ of $\cl$ can have the same data and identical rows through height $h$, yet $\eta(P)=\eta(Q)+1$, $\eta(Q)>0$. With $j=M(h)$ the first different row can be chosen to satisfy
+\begin{equation}\label{eq:unitmove}
+ H_{P,h+1}-H_{Q,h+1}=q^{j+2}-q^{j+1}.
+\end{equation}
+\item There exist positive integers $e,d_0$ depending on $h$ such that, for every $d\ge d_0$, a single choice of the data and of all rows through $h$ admits at least
+\begin{equation}\label{eq:linearmany}
+                    1+\lfloor(d-d_0)/e\rfloor
+\end{equation}
+consecutive positive values of $\eta$ in dimension $d$.
+\end{enumerate}
+\end{theorem}
+
+The transfer in \eqref{eq:unitmove} moves a single dimension in the span of products. It is the smallest possible nonzero integral change with zero sum. In the second assertion the rings are pairwise nonisomorphic, even as abstract rings. Both assertions also preserve the interior rows through height $h+1$.
+
+\subsection{One later observation}
+
+Let $[x]_p$ be the representative of $x$ in $\{0,\ldots,p-1\}$. The first moment in grade is $H'_{P,i}(1)=\sum_j j[q^j]H_{P,i}$. It uses no choice of coordinates on the set of sites.
+
+\begin{theorem}[One row]\label{thm:moment}
+If $P\in\cl$ has dimension $d$ and $p>d+1$ is prime, then
+\begin{equation}\label{eq:moment}
+ \boxed{\quad \eta(P)=\big[d+(-1)^d H'_{P,p-1}(1)\big]_p .\quad}
+\end{equation}
+One can take $p\le2(d+1)$. The same measurement gives
+\[
+             \dim\big(A_P/(z_0)\big)=[(-1)^{d+1}H'_{P,p-1}(1)]_p.
+\]
+\end{theorem}
+
+Thus one row at linear height suffices. Section~\ref{sec:read} gives an alternative that fixes $q=2$ at the cost of using a quadratic height. Together with \eqref{eq:linearmany} the two readers give a sharp leading term for the additional number of bits that must be communicated. No bound on the cost of computing a row is implicit.
+
+\subsection{What is already known}
+
+There are two sources of caution in this problem. First, even for lattice polytopes, harmonic algebras can fail to be finitely generated, as Cavey~\cite{Cavey} proved. A missing degree on one axis already occurs in the repeated sums of a finite configuration in Reiner and Rhoades~\cite[Remark~5.11, eq.~(128)]{RR}. In He's treatment of Cavey's triangle a restriction to one axis detects a new generator at every height~\cite[Section~4]{HeFG}. We need the dimensions of the entire quotients in \eqref{eq:prodimage}. The use of the counts of new generators as invariants has precedents in the study of Frobenius algebras~\cite{EY,AM}.
+
+Second, large heights of primes over one equation are well known outside the Noetherian setting~\cite{Olb}. For instance, take $D$ a field and $B=D[y_1,\ldots,y_a]$. The ideal $XB[X]$ of $D+XB[X]$ has height $a+1$ by the formula of Fontana, Izelgue and Kabbaj recorded in~\cite[Remark~4.13]{DFF}, see also~\cite[Lemmas~2.5--2.6]{Zaf}. Compare the study of rings sharing an ideal in~\cite{Cahen}. The issue here is to identify the largest height for the actual evaluation algebras, and to vary it by a prescribed amount under all the constraints above.
+
+The companion manuscript \emph{Failure and persistence of graded Ehrhart reciprocity} treats the inversion identity and its behavior under lattice free joins. Here the input simplices are built by a different sum. We prove the degree computations for the present class directly. In particular the ambiguity we obtain is in the size of a positive obstruction. In this class, even one row of generator counts at height two determines whether reciprocity holds.

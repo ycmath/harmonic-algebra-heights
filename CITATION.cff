@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: Please cite the mathematical preprint for results. Cite this software separately if you use its programs
+  or Lean proofs.
+type: software
+title: Lean 4 proofs and verification software for Prescribing principal ideal heights in harmonic algebras
+  with the same Ehrhart and generator data
+authors:
+- family-names: Yang
+  given-names: Won Chul
+  orcid: https://orcid.org/0009-0004-6447-2688
+  affiliation: Independent Researcher
+  email: wcy0969@gmail.com
+version: 0.1.0
+license-url: https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE
+keywords:
+- Harmonic algebra
+- Reflexive simplex
+- Principal ideal theorem
+- Graded Ehrhart series
+- Generator multiplicities
+- Krull dimension
+- Lean 4
+preferred-citation:
+  type: unpublished
+  title: Prescribing principal ideal heights in harmonic algebras with the same Ehrhart and generator data
+  authors:
+  - family-names: Yang
+    given-names: Won Chul
+    orcid: https://orcid.org/0009-0004-6447-2688
+    affiliation: Independent Researcher
+    email: wcy0969@gmail.com
+  version: '0.1'
+  license: CC-BY-4.0
+  year: 2027
+  notes: Mathematical preprint, version 0.1.

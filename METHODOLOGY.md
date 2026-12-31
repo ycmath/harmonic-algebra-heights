@@ -1,0 +1,7 @@
+# Methodology and AI declaration
+
+Won Chul Yang directed the study of what the ordinary counts and all generator multiplicities determine. He requested constructions and obstruction arguments on the same inputs, made the comparison on simplices with an interior lattice point a separate objective, and chose to develop the ring invariants, finite prescription and one-row recovery together.
+
+OpenAI Codex (GPT-6.3, with subagents) contributed substantially to developing the blocks and the 631-dimensional example, finding the ring-theoretic interpretations, deriving the prescription and recovery arguments, testing counterexamples, checking references, and drafting the text, table and diagram. Google's Gemini 4 Carbon High, used through Antigravity, contributed to earlier exploration of simplex constructions. Codex agents also wrote the Lean formalization and Python checks and compared the written statements with the formal declarations.
+
+The signed table has a separate verification. A finite program compares the printed parameters with the Lean inputs, tracks which monomials survive products and extracts the two measurements directly from the series. The software archive harmonic-algebra-heights, version 0.1.0, includes this program, the Lean 4.28.0 sources and the proof index. The general arguments are given in the text. The author remains responsible for the mathematical arguments, their correspondence to the formal statements and the references.

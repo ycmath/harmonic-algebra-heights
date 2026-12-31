@@ -1,0 +1,107 @@
+\section{An exchange that preserves the ordinary polynomial}\label{sec:exchange}
+\subsection{A small alphabet of coordinate choices}
+We now return to the blocks of Section~\ref{sec:horizon}. Use $s$ for cost and $q$ for harmonic degree. To avoid any conflict with the height variable, $s$ takes the place of the auxiliary $z$ from~\eqref{eq:jointseries}. Write $p_a=(1-qs^a)^{-1}$. We use two kinds of auxiliary entries, each consuming $a$ units of the budget in~\eqref{eq:chain}. For actual blocks we take $a,b$ in the chosen chain, adjoining $L$ if necessary.
+\begin{itemize}
+\item A single coordinate of cost $a$ contributes $p_a$.
+\item Use an axis of weight $a$ with $a$ unit attachments. For $a\mid b\mid L$ take its period to be $b/a+1$, of cost $b$. Its contribution, including the attachments, is
+\begin{equation}\label{eq:activated}
+ U_{a,b}=p_a p_1^a R_{a,b},\qquad
+ R_{a,b}=\frac{1-q^{b/a+1}s^{b+a}}{1-q^{b/a+1}s^b}.
+\end{equation}
+This follows by summing the period in~\eqref{eq:lane}. Here the index $b$ denotes the cost $B_i$. Its associated period $b_i$ is $b/a+1$.
+\end{itemize}
+
+Use $W$ for the product of the auxiliary contributions. With slack included, write the common formulas as
+\begin{equation}\label{eq:tradepacket}
+ C_T=\frac{p_1^2p_6}{1-s}(1+qs^2p_1),\qquad
+ C_R=\frac{p_1^2p_2p_3}{1-s},\qquad
+ \Delta=C_T-C_R=q(q-1)s^3+O(s^4).
+\end{equation}
+All expansions in $s$ are formal. Taking multiples of $L$ in $C_TW,C_RW$ gives the graded series $E_T(W),E_R(W)$, respectively. Their specialization at $q=1$ agrees by~\eqref{eq:swap}. Define
+\[
+ \mathcal T_L(W)=\sum_{i=0}^{L-1}q^{2L-1-i}[s^i](p_1^2p_6W),\qquad
+ J(E)=tE'/E ,
+\]
+where the derivative is in $t$. The coefficients of $J$ are the ghost coordinates for multiplication of series, as in the big Witt construction~\cite[Section~1]{Ram}. We need only the elementary identities proved below. For a single exchange, with $T$ on the left and $R$ on the right, record
+\begin{equation}\label{eq:threeobs}
+       \left(1,\;\mathcal T_L(W),\;J(E_T(W))-J(E_R(W))\right).
+\end{equation}
+The entries give the change of obstruction, the change of the second generator row, and the difference of logarithmic derivatives. The coefficient of $t$ in the last series is $[s^L]\Delta W$, the change of the first generator row. For $n\ge2$ the generator difference $G_{T,n}-G_{R,n}$ is $q^{L(n-2)}\mathcal T_L(W)$ by~\eqref{eq:jointtail}.
+
+\begin{lemma}[Integral realization]\label{lem:integraltrace}
+Every integral linear combination of~\eqref{eq:threeobs} at one capacity is realized by a pair in $\mathcal C$ with the same dimension and ordinary counts. Its first entry is the difference of the two $\eta$ values. Its second entry gives the entire generator difference from height two onwards by the shifts $q^{L(n-2)}$. For every such pair $P,Q$ and every $F\in1+t\Z[q][[t]]$, agreement of $J(\E_P)-J(\E_Q)$ and $J(F)$ through height $k$ is equivalent to
+$\E_P\equiv\E_Q F\bmod t^{k+1}$. Under this agreement,
+\begin{equation}\label{eq:paid}
+ [t^{k+1}]\big(J(\E_P)-J(\E_Q)-J(F)\big)
+             =(k+1)[t^{k+1}](\E_P-\E_Q F).
+\end{equation}
+\end{lemma}
+\begin{proof}
+One term uses $T$ and $R$. Reversing them negates all entries. Use the point for zero, and free sums at vertices for addition. Theorem~\ref{thm:vertex} gives the arithmetic of all three entries. In particular $J(1-t)$ cancels between the two sides. Each new pair still has the same ordinary counts.
+
+For a unit series $E$ of constant term one, $J(E)E=tE'$ gives
+\[
+ [t^r]J(E)=r[t^r]E-\sum_{i=1}^{r-1}[t^i]J(E)\,[t^{r-i}]E .
+\]
+Apply this successively to $\E_P$ and $\E_QF$. All coefficients lie in $\Z[q]$, and multiplication by any positive integer is injective. This proves both assertions.
+\end{proof}
+
+The next construction produces a correction with a factor $k+1$. Equation~\eqref{eq:paid} ensures that the error it must cancel has the same divisibility. This lets us keep an obstruction gap of exactly one.
+
+\section{Isolating one height and one grade}\label{sec:responses}
+
+There are two useful kinds of differences. One chooses the height at which a change becomes visible. The other selects a grade in that height. In either case, a difference of choices is shorthand for taking the difference of their records~\eqref{eq:threeobs}. For several choices we sum over all binary selections with the sign of the corresponding term in a product of differences. We only use choices whose total weight is at most $L-8$. Each individual selection is a genuine choice of coordinates, completed to cost budget $L-8$ by pure unit axes. Both options in any one difference use the same budget. The resulting signed sum has first entry zero as soon as there is at least one difference.
+
+\subsection{A change invisible through several heights}
+Fix $\sigma=2$ or $3$. For $a,\sigma a\in\mathcal A$ consider the two choices
+\begin{equation}\label{eq:highchoice}
+       U_{a,L}^{\,\sigma}\,p_{\sigma a},
+       \qquad p_a^\sigma\, U_{\sigma a,L}.
+\end{equation}
+Each uses budget $2\sigma a$. Both have the common factor $p_a^\sigma p_{\sigma a}p_1^{\sigma a}$. Their difference starts at cost $L$, so it does not change $\mathcal T_L$. For the logarithmic comparison we can remove a further term. Indeed,
+\[
+             \mathcal V_L[f(s^L)Y(s)]=f(t)\mathcal V_L[Y(s)].
+\]
+In either option the denominators of the $R_{a,L}$ factors therefore act on both $E_T$ and $E_R$ by the same unit. They disappear in the difference of logarithmic derivatives. The difference after clearing those denominators in each option is
+\begin{align}
+ V_a={}&p_a^\sigma p_{\sigma a}p_1^{\sigma a}
+ \left((1-q^{L/a+1}s^{L+a})^\sigma
+       -(1-q^{L/(\sigma a)+1}s^{L+\sigma a})\right)\notag\\
+      ={}&-\sigma q^{L/a+1}s^{L+a}+O(s^{L+a+1}).
+ \label{eq:highleading}
+\end{align}
+The strict inequality $L+a>L$ is the point of removing those denominators.
+
+\begin{lemma}[Mixed difference]\label{lem:mixed}
+Take $k$ independent choices~\eqref{eq:highchoice} with parameters $a_1,\dots,a_k$ in the same chain. Let $W$ be the product of all remaining coordinate factors. The mixed difference in the last entry of~\eqref{eq:threeobs} vanishes through height $k$. Its row at height $k+1$ is exactly
+\begin{equation}\label{eq:mixed}
+           (k+1)[s^{(k+1)L}]\ \Delta W\prod_{\nu=1}^k V_{a_\nu}.
+\end{equation}
+If $k>0$ the second entry vanishes too. The formula for $k=0$ uses the empty product.
+\end{lemma}
+
+\begin{proof}
+After clearing as above, replace the $\nu$th choice by its second option plus $u_\nu V_{a_\nu}$, where $u_\nu$ takes values zero and one. In either orientation, the row of positive height $i$ has total degree at most $i-1$ in the $u_\nu$. A product using $i$ differences would cost strictly more than $iL$. Each extracted series has constant coefficient one. The recurrence in Lemma~\ref{lem:integraltrace} now gives the same bound $i-1$ for its $i$th logarithmic derivative coefficient. Every product in the correction sum has total degree at most $i-2$.
+
+The mixed difference kills all terms of degree less than $k$ in these variables. At degree $k$ it extracts precisely the coefficient of $u_1\cdots u_k$. Hence at height $k+1$ only the linear term of the recurrence contributes. Subtracting the two orientations gives~\eqref{eq:mixed}. The assertion about the second entry follows from the cost cutoff $s^{L-1}$ in $\mathcal T_L$ before the denominators were removed.
+\end{proof}
+
+\subsection{Setting the leading grade}
+For $a\mid b\mid L$ and $b+2<L$, the difference
+\[
+        U_{a,b}-U_{a,L}=q^{b/a+1}s^b+O(s^{b+1})
+\]
+uses only $a$ units of the budget. The fact that the starting cost can be much greater than this budget lets us use many such differences in parallel. For a remainder of one and $L\ge12$ use
+\[
+                 U_{1,L}-p_1=qs+2q^2s^2+3q^3s^3+O(s^4).
+\]
+Suppose a product of these differences, including the remaining pure unit factors, starts with $s^u q^v$. If all $b\ge3$ and $b+2<L$, its coefficient at $s^{u+i}$ for $i=0,1,2$ uses only grades $v$ through $v+i$. To verify this for the first difference, divide out $q^{b/a+1}s^b$. Up to cost two the remaining factor is $p_a p_1^a(1-s^a)$ since $b\ge3$ and $L-b\ge3$. The remainder difference has the same property by its displayed expansion. Multiplication preserves the three bounds.
+
+With $u+\sum_\nu a_\nu+3=L$, combining this product with Lemma~\ref{lem:mixed} gives at height $k+1$ exactly
+\begin{equation}\label{eq:pulse}
+          (k+1)(-\sigma)^k q^{j+1}(q-1),
+          \qquad j=v+\sum_{\nu=1}^k(L/a_\nu+1).
+\end{equation}
+Indeed, the lowest costs of $\Delta$, all the $V_{a_\nu}$ and the auxiliary difference now sum to $(k+1)L$. Every higher term misses the requested coefficient.
+
+There are two details at $k=0$. For $u=L-3$, $L/6\le v\le L-3$, the change of the second entry is supported in grades $L+L/6$ through $2L-1$. Only the three coefficients just bounded can contribute. The extra factor $p_1^2 p_6$ also satisfies those bounds with $u=v=0$. For $u=L-1$, the first generator row is unchanged and the second changes by exactly $q^{L+v}$. This last operation will remove the remaining second-row difference.

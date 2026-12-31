@@ -1,0 +1,56 @@
+\section{Two explicit rings with the same generator counts}\label{sec:example}
+
+The general construction spends a large dimension to conceal an arbitrarily long prefix. A smaller example illustrates what the two readers measure.
+
+\begin{theorem}\label{thm:example}
+There are reflexive IDP simplices $P,Q$ of dimension $631$ with the same data and the following values.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & $P$ & $Q$\\
+\midrule
+$H'_{640}(1)\bmod641$ & 591 & 592\\
+$H_{118097}(2)\bmod243$ & 73 & 158\\
+$\dim A/(z_0)$ & 591 & 592\\
+$\pi(A)$ & 41 & 40\\
+$\rho(A)$ & 40 & 39\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here each column refers to the algebra of the indicated simplex.
+\end{theorem}
+
+\paragraph{The block hypothesis for this example.}
+We use the inequalities~\eqref{eq:jointblocks} at $L=12$, now allowing the divisors $a_i,B_i,w_{ij}$ of 12 to be incomparable, with $b_i\le B_i$. The choice $a_i=4$, for instance, cannot be in a divisibility chain with 6. We verify the needed formulas under these hypotheses separately.
+
+Any multiset of divisors of 12 of total weight at least 18 contains a submultiset of weight 12. Set aside the immediate case of a 12 and use the two chains $(1,2,4)$ and $(3,6)$. Either chain of weight at least 12 can pay 12 by grouping. Otherwise the second has weight 9 and the first at least 9. The second can pay 6. If the items of weights 1 and 2 in the first chain have total weight at least two, it too can pay 6, by taking a four and two more units if possible, or using only ones and twos. In the remaining case the first has two fours and a one, and we take those with a three. It follows that after padding to total weight $12n$ we can group into $n$ parts of weight 12 by successive removal.
+
+Consequently the lattice, IDP, count and monomial-basis arguments in Section~\ref{sec:horizon} apply. The no-cut set in~\eqref{eq:jointtail} must now be used literally. Every regular label of cost at least 18 admits a cut by grouping its complete periods and singles. Moreover $|\beta|\le S(\beta)$ by $b_i\le B_i$. Thus it suffices to consider $S(\beta)\le17$. The saturation argument still works because a positive multiple of 12 can always be partitioned into twelves. The period formulas and the argument of Theorem~\ref{thm:ring} are unchanged. When using the readers we check the numerical range of the answer for the assembled example directly.
+
+\begin{proof}[Proof of Theorem~\ref{thm:example}]
+Write $a_b^{w_1\cdots w_s}$ for a coordinate of weight $a$ with period $b$ and the indicated attachment weights, given as single digits. A bare integer denotes one unattached coordinate. Juxtaposition concatenates coordinates. For a positive entry $m_c$ take $m_c$ copies of $T_c$ on the left and $R_c$ on the right. For a negative entry take $|m_c|$ copies in the reverse order. Combine each side by vertex sums. The ordinary data agree one block at a time.
+\input{plan12}
+
+Here are precise instructions to verify the additions in this table. For row one, in either orientation, start at $(0,0)$ with weight one. For each of the individual costs $C$ in~\eqref{eq:jointcost} replace a position $(s,j)$ by all $(s+C(e),j+e)$ with $e\ge0$ and $s+C(e)\le12$, accumulating multiplicities. Sum over $s$ at the end.
+
+For $\mathcal B_c$ omit the first axis and replace the bound $12$ by $17$. Retain a set $U$ of possible cost-preserving subtotals, initially $\{0\}$. With exponent $e$ update it to
+\[
+ \bigl\{u+C(k):u\in U,\ 0\le k\le e,\ 
+                 C(k)+C(e-k)=C(e)\bigr\}\cap[0,12].
+\]
+Discard a position as soon as $12$ occurs. This is exact because no cost can be negative, and $k=0$ is always allowed. The retained positions contribute at degree $s-j$. The two procedures count the labels without a choice of decomposition.
+
+On each side there are $79$ blocks and the dimension sum is $631$. With the $78$ constant corrections in~\eqref{eq:vertexgen} the common first row, in increasing order of degree, is
+\begin{align*}
+ (&1,631,2887,9576,26585,62309,124134,\\[-3pt]
+  &208674,310899,401528,419649,315966,122622).
+\end{align*}
+In the order $j=12n-1-i$, $0\le i\le17$, both rows for every $n\ge2$ are
+\begin{align*}
+ (&130060,100161,63819,22684,6856,7568,\\[-3pt]
+   &2820,749,43,37,0,15,0,0,0,0,0,0).
+\end{align*}
+All other positions are zero.
+
+The two sides contain 40 and 39 copies of $T$, respectively, giving the two values of $\eta$ and hence the stated heights and dimensions. For the first moment use $p=641$ and $d=631$ in~\eqref{eq:moment}. For the other observation use $S=729$ and $R=81$ in~\eqref{eq:single}. Both obstruction values lie below $2R$ and $(-2)^{631}\equiv133\pmod{243}$. The powers of two at exponents 40 and 39 are 232 and 116 modulo 243. This gives the two displayed residues. The supplementary computation also obtains the residues directly from the series, independently of both recovery formulas.
+\end{proof}

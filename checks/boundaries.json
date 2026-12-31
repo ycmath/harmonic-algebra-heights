@@ -1,0 +1,67 @@
+{
+  "blocks": [
+    {
+      "block": "T",
+      "p": 7,
+      "row": 6,
+      "moment": 562118466,
+      "eta": 1,
+      "decoded": 6,
+      "in_domain": false
+    },
+    {
+      "block": "T",
+      "p": 11,
+      "row": 10,
+      "moment": 16629477750,
+      "eta": 1,
+      "decoded": 1,
+      "in_domain": true
+    },
+    {
+      "block": "T",
+      "p": 13,
+      "row": 12,
+      "moment": 56773267260,
+      "eta": 1,
+      "decoded": 1,
+      "in_domain": true
+    },
+    {
+      "block": "R",
+      "p": 7,
+      "row": 6,
+      "moment": 514844967,
+      "eta": 0,
+      "decoded": 6,
+      "in_domain": false
+    },
+    {
+      "block": "R",
+      "p": 11,
+      "row": 10,
+      "moment": 15252691701,
+      "eta": 0,
+      "decoded": 0,
+      "in_domain": true
+    },
+    {
+      "block": "R",
+      "p": 13,
+      "row": 12,
+      "moment": 52095127650,
+      "eta": 0,
+      "decoded": 0,
+      "in_domain": true
+    }
+  ],
+  "reference_triangle": {
+    "height": 5,
+    "value_at_2": 5889,
+    "lhs_mod3": 0,
+    "rhs_mod3": 1
+  },
+  "endpoint_failures_expected": 2,
+  "outside_family_failure_expected": 1,
+  "unexpected_failures": 0
+}

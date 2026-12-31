@@ -1,0 +1,13 @@
+name = "cbj_p10b_proof"
+version = "0.1.0"
+moreLeanArgs = ["-s", "262144"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.28.0"
+
+[[lean_lib]]
+name = "HeightsMain"
+srcDir = "lean"
+roots = ["HeightsMain"]

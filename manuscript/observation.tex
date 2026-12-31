@@ -1,0 +1,106 @@
+\section{One moment from a single dilate}\label{sec:read}
+
+We return to the very same algebra whose invariant was varied in Theorem~\ref{thm:program}. The degree in $q$ of a rational series ordinarily tells us little about the last coefficients in $t$. In this family both can be read from one corner of a box.
+
+\begin{lemma}[The two leading height coefficients]\label{lem:leads}
+For $P\in\mathcal C$ of dimension $d$ and $\eta(P)=a$ there are positive integers $e_1,\ldots,e_d$, $w=\sum_i(e_i-1)$ and $N,D\in\Z[q][t]$ with $D=\prod_i(1-tq^{e_i})$ and
+\begin{equation}\label{eq:leads}
+ \begin{gathered}
+       D(t,q)\cdot(1-t)\E_P=N(t,q),\qquad
+       \deg_t N=\deg_t D=d,\\
+       [t^d]N=q^{w+a},\qquad [t^d]D=(-1)^d q^{w+d}.
+ \end{gathered}
+\end{equation}
+\end{lemma}
+\begin{proof}
+First consider a single block. For every regular axis let $e$ be its period for an increase of cost by $L$. Take $e=L/a_i$ for a pure axis, $e=b_i L/B_i$ for the axis in~\eqref{eq:lane}, and $L/w_{ij}$ for each individual attachment. For the first axis use $L/2$ on $R$ and $L$ on $T$. Clearing by $D=\prod_e(1-tq^e)$ accounts for all complete periods. Put $w=\sum_e(e-1)$.
+
+In the normalized series $(1-t)\E_P$ a label of cost $s$ first appears at height $\lceil s/L\rceil$ and contributes there just once. For each regular axis restrict the exponent to $0,\ldots,e-1$. Pure axes of weight $c$ have maximum cost $L-c$. On the special auxiliary axis the maximum is $L-(a_i-W_i)$, reached at the unique last exponent. Indeed both the quotient and the remainder in~\eqref{eq:lane} must be maximal. This argument includes a possible equality of costs across a period boundary. The axis and its attachments therefore lose a total of $a_i$ from their combined dimensional capacity.
+
+On $R$ take exponents $0,\ldots,L/2-1$ on the first axis. The greatest total cost in the box is
+\[
+          dL-(2+1+1+3+L-8)=(d-1)L+1.
+\]
+There is just one label of height $d$, and its grade is $w$. On $T$ separate the face with first exponent zero and take first exponents $1,\ldots,L$ in the other box. The regular axes have greatest total cost $(d-1)L-(1+1+6+L-8)=(d-2)L$. The extra axis adds at most $L+1$, again giving a unique last label. Its grade is $w+1$. The face still needs multiplication by $1-tq^L$, but before multiplication has height degree at most $d-2$ and so cannot change the answer.
+
+The point has $N=D=1$. Under a vertex sum the normalized series multiply. Under~\eqref{eq:twolevels} one also multiplies by the segment factor $(1+tq)/(1-tq^2)$. Multiplication preserves the stated leading coefficients and dimensions, completing the induction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:moment}]
+Write $a=\eta(P)$, $M_i=H'_{P,i}(1)$ and $e=\sum_i e_i=w+d$. Differentiate the rational expression of Lemma~\ref{lem:leads} in $q$ and set $q=1$ to obtain
+\begin{equation}\label{eq:momentpoly}
+ \sum_{i\ge0}M_i t^i
+  =\frac{(1-t)(\partial_q N)(t,1)+e tN(t,1)}{(1-t)^{d+2}}
+  =:\frac{C(t)}{(1-t)^{d+2}} .
+\end{equation}
+The numerator has degree at most $d+1$. The only coefficient we need is
+\[
+                 [t^{d+1}]C=e-(w+a)=d-a .
+\]
+At height $p-1$ we therefore have
+\[
+ M_{p-1}=\sum_{j=0}^{d+1}[t^j]C\,\binom{p+d-j}{d+1}.
+\]
+For $0\le j\le d$ each binomial coefficient is divisible by $p$, because the numerator product contains $p$ and $p>d+1$. For $j=d+1$ the binomial coefficient is congruent to $(-1)^{d+1}$. Thus $M_{p-1}\equiv(-1)^{d+1}(d-a)\pmod p$. Since $0\le6a\le d<p$, this gives both exact representatives in Theorem~\ref{thm:moment}. Bertrand's postulate provides the indicated prime for $d\ge1$, and $p=2$ works for $d=0$.
+\end{proof}
+
+The strict inequality on $p$ matters. Take $L=12$, two unattached axes of weights $2,2$ and the two orientations of~\eqref{eq:jointblocks}. Here $d=6$ and $a=1,0$ for $T,R$ respectively. At $p=7$ the binomial factors $\binom{13-j}{7}$ are $1$ modulo seven for $j\le6$ and zero at $j=7$. Hence
+\[
+       M_6\equiv C(1)-(6-a)=eN(1,1)-(6-a)\pmod 7 .
+\]
+The periods are $(12,12,12,2,6,6)$ and $(6,12,12,4,6,6)$. Counting the boxes gives $N(1,1)=\prod e_i=124416$ on each side, while $e$ is $50$ and $46$ respectively. Both moments vanish modulo seven. The proposed rule at this excluded prime would return 6 in both cases.
+
+Akopyan and Tagami~\cite[Theorem~1]{AT} recover the Euler characteristic of a lattice complex modulo a prescribed integer by counting sites in a chosen dilate. The statistic here is the first moment of the dimensions of the filtration quotients. It recovers the dimension of a specific quotient ring.
+
+\begin{corollary}[Size of an additional observation]\label{cor:bits}
+Fix $h\ge1$. Give a decoder the dimension, the common data and the first $h$ closed rows for free. Let $b_h(d)$ be the shortest fixed length of an additional binary message sufficient to determine $\eta$ in dimension $d$. There is a constant $C_h$ such that, for all sufficiently large $d$,
+\[
+ \lfloor\log_2 d\rfloor-C_h\ \le\ b_h(d)\ \le\ \lfloor\log_2 d\rfloor+2 .
+\]
+In particular $b_h(d)=\log_2 d+O_h(1)$.
+\end{corollary}
+\begin{proof}
+A message with values in a set of size $s$ must have
+$s\ge1+\lfloor(d-d_0)/e\rfloor$ by Theorem~\ref{thm:horizon}. Theorem~\ref{thm:moment} gives an actual observation with at most $2(d+1)$ possibilities. For $d\ge2d_0$, the lower bound exceeds $d/(2e)$. For $d\ge1$, the upper bound is at most $2^{\lfloor\log_2 d\rfloor+2}$. Taking logarithms gives the claim.
+\end{proof}
+The lower bound continues to hold when the corresponding interior rows and all product dimensions through height $h$ are included. It is a counting bound on messages. It does not measure arithmetic time or the effort required to access the later dilate.
+
+\subsection{When the grading value is fixed}
+
+A second reader uses $q=2$ throughout. We include it because it has the same leading bit cost even when the reader has no access to derivatives.
+
+\begin{theorem}\label{thm:fixed}
+Let $P\in\cl$ have dimension $d$. Let $S$ be the least power of three strictly greater than $d$, and $R$ the least power of three with $12R>d$. The powers may equal one. Then
+\begin{equation}\label{eq:single}
+             (-2)^d H_{P,2SR-1}(2)\equiv 2^{\eta(P)}\pmod{3R}.
+\end{equation}
+This determines $\eta(P)$ using one residue modulo $O(d+1)$ at height $O((d+1)^2)$.
+\end{theorem}
+\begin{proof}
+Set $a=\eta(P)$ and put
+\[
+     B_0=q^a,\qquad B_{i+1}=(-q)^d H_{P,i}(q) \quad (i\ge0).
+\]
+For $W=(1-t)D$ we have
+\[
+           W\sum_{i\ge0} B_i t^i=q^a W+t(-q)^d N .
+\]
+The coefficient of $t^{d+1}$ on the right vanishes by~\eqref{eq:leads}. Thus the recurrence with characteristic polynomial
+\[
+              f(X)=(X-1)\prod_{i=1}^d(X-2^{e_i})
+\]
+annihilates the entire sequence $B_i(2)$ starting at index zero. The added term was chosen by the leading coefficients. No identification with the interior sites at a negative dilation is used.
+
+Modulo three every root displayed is $1$ or $-1$, so $f$ divides
+$(X^2-1)^S=X^{2S}-1$ modulo three. If $X^u-1\in(f,3^k)$ for $k\ge1$, the binomial expansion of $(1+(X^u-1))^3$ gives
+$X^{3u}-1\in(f,3^{k+1})$. It follows that $X^{2SR}-1$ belongs to $(f,3R)$. Substitution of the forward shift gives $B_{2SR}(2)\equiv B_0(2)$, as desired. This is the split-root case of the classical period argument for linear recurrences~\cite{Vince,ZG}.
+
+The multiplicative order of 2 modulo $3R$ is $2R$. Indeed the exponent must be even modulo three, and $v_3(4^j-1)=1+v_3(j)$ for $j>0$, by cubing and then taking powers coprime to three. Since $a\le d/6<2R$, the residue determines $a$. The size bounds follow from $S\le3d+1$ and $R\le3\lfloor d/12\rfloor+1$.
+\end{proof}
+
+These formulas presuppose the class of inputs. For example, translate the triangle of~\cite[eq.~(125)]{RR} by $(-1,-1)$. Its vertices $(-1,-1),(1,0),(0,1)$ give a reflexive triangle. Joining the origin to the three edges gives a unimodular triangulation, so the triangle is IDP. Translation preserves the graded rows. The series in that formula is
+\[
+ (1-t)\E(t,q)=
+ \frac{(1+qt)(1+qt+q^2t^2)}{(1-tq^2)(1-t^2q^3)}.
+\]
+Thus the triangle has $\eta=0$ but $H_5(2)=5889$, so~\eqref{eq:single} would give zero on the left and one on the right modulo three. The extra power of $t$ in the denominator matters.

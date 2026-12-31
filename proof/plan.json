@@ -1,0 +1,6043 @@
+{
+  "body_paths": {
+    "Persist.Horizon.Audit.Cone.Boundary.both_intrinsic": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.enough",
+      "Persist.Horizon.Audit.Cone.Frame.necessary",
+      "Persist.Horizon.Audit.Cone.minimum"
+    ],
+    "Persist.Horizon.Audit.Cone.Boundary.principal": [
+      "Persist.Horizon.Audit.Cone.Boundary.full_profile",
+      "Persist.Horizon.Audit.Cone.Boundary.kernel_dvd",
+      "Persist.Horizon.Audit.Cone.Boundary.squeeze",
+      "Persist.Horizon.Audit.Cone.Chart.into_inj",
+      "Persist.Horizon.Audit.Cone.above",
+      "Persist.Horizon.Audit.Cone.atlas",
+      "Persist.Horizon.Audit.Cone.away",
+      "Persist.Horizon.Audit.Cone.contract",
+      "Persist.Horizon.Audit.Cone.split_dim"
+    ],
+    "Persist.Horizon.Audit.Cone.invariant": [
+      "Persist.Horizon.Audit.Cone.Cleared.equiv",
+      "Persist.Horizon.Audit.Cone.Frame.criterion",
+      "Persist.Horizon.Audit.Cone.atlas",
+      "Persist.Horizon.Audit.Cone.repair"
+    ],
+    "Persist.Horizon.Audit.Cone.low_prescription": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.observed",
+      "Persist.Horizon.Audit.Uniform.finite_classification",
+      "Persist.Horizon.Audit.Uniform.menu_iff"
+    ],
+    "Persist.Horizon.Audit.Cone.many_rings": [
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.rings_differ",
+      "Persist.Horizon.Book.Amplify.linear_ambiguity"
+    ],
+    "Persist.Horizon.Audit.Cone.prescription": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.enough",
+      "Persist.Horizon.Audit.Cone.Frame.necessary",
+      "Persist.Horizon.Audit.Cone.above",
+      "Persist.Horizon.Audit.Cone.atlas",
+      "Persist.Horizon.Audit.Cone.away",
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.observed",
+      "Persist.Horizon.Audit.Cone.rings_differ",
+      "Persist.Horizon.Audit.Cycle.clock_cover",
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.Uniform.uniform_pair",
+      "Persist.Horizon.Audit.uniform_threshold",
+      "Persist.Horizon.Book.agrees.paid",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.jet_vertex",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Range.allocate"
+    ],
+    "Persist.Horizon.Audit.Cone.sharp": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.criterion",
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.observed",
+      "Persist.Horizon.Audit.Cone.rings_differ",
+      "Persist.Horizon.Audit.Cycle.signal_separates",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Reader.paired_horizon"
+    ],
+    "Persist.Horizon.Audit.Cone.support_and_powers": [
+      "Persist.Horizon.Audit.Cone.Chart.coeff_fits",
+      "Persist.Horizon.Audit.Cone.Chart.missing",
+      "Persist.Horizon.Audit.Cone.atlas"
+    ],
+    "Persist.Horizon.Audit.Cycle.lower": [
+      "Persist.Horizon.Book.Amplify.linear_ambiguity"
+    ],
+    "Persist.Horizon.Audit.Cycle.single_height": [
+      "Persist.Horizon.Audit.Cycle.beyond",
+      "Persist.Horizon.Audit.Cycle.clock_cover",
+      "Persist.Horizon.Audit.Cycle.end_value",
+      "Persist.Horizon.Audit.Cycle.extended_recurrence",
+      "Persist.Horizon.Audit.Cycle.injective",
+      "Persist.Horizon.Audit.family_poles"
+    ],
+    "Persist.Horizon.Audit.Cycle.upper": [
+      "Persist.Horizon.Audit.Cycle.alphabet_bound",
+      "Persist.Horizon.Audit.Cycle.signal_separates"
+    ],
+    "Persist.Horizon.Audit.Diagonal.bracket": [
+      "Persist.Horizon.Audit.Diagonal.diagonal_product",
+      "Persist.Horizon.Audit.Diagonal.factorial_step",
+      "Persist.Horizon.Audit.Diagonal.first_diagonal",
+      "Persist.Horizon.Audit.Diagonal.first_factorial",
+      "Persist.Horizon.Audit.Diagonal.low",
+      "Persist.Horizon.Audit.uniform_threshold"
+    ],
+    "Persist.Horizon.Audit.Diagonal.first_factorial": [
+      "Persist.Horizon.Audit.Diagonal.diagonal_product",
+      "Persist.Horizon.Audit.Diagonal.factorial_step",
+      "Persist.Horizon.Audit.Diagonal.first_diagonal"
+    ],
+    "Persist.Horizon.Audit.Legacy.witness": [
+      "Persist.Horizon.Audit.Cone.Cleared.equiv",
+      "Persist.Horizon.Audit.Cone.Frame.minimum",
+      "Persist.Horizon.Audit.Cone.above",
+      "Persist.Horizon.Audit.Cone.away",
+      "Persist.Horizon.Audit.Legacy.actual631",
+      "Persist.Horizon.Audit.Legacy.chart",
+      "Persist.Horizon.Audit.Legacy.fixed",
+      "Persist.Horizon.Audit.Legacy.principal",
+      "Persist.Horizon.Audit.Legacy.slope",
+      "Persist.Horizon.Audit.Legacy.special"
+    ],
+    "Persist.Horizon.Audit.Moment.linear_height": [
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.Moment.single_moment",
+      "Persist.Horizon.Audit.family_poles"
+    ],
+    "Persist.Horizon.Audit.Moment.optimal_bits": [
+      "Persist.Horizon.Audit.Cycle.lower",
+      "Persist.Horizon.Audit.Moment.linear_height",
+      "Persist.Horizon.Audit.Moment.separates",
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.Moment.via_row"
+    ],
+    "Persist.Horizon.Audit.Moment.residue": [
+      "Persist.Horizon.Audit.Cycle.beyond",
+      "Persist.Horizon.Audit.Cycle.end_value",
+      "Persist.Horizon.Audit.Moment.differences",
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.family_poles"
+    ],
+    "Persist.Horizon.Audit.Uniform.finite_classification": [
+      "Persist.Horizon.Audit.Uniform.lowGroup_fg",
+      "Persist.Horizon.Audit.Uniform.low_iff",
+      "Persist.Horizon.Audit.Uniform.menu_iff"
+    ],
+    "Persist.Horizon.Audit.nonconsecutive": [
+      "Persist.Horizon.Audit.family_poles",
+      "Persist.Horizon.Audit.rec_pair",
+      "Persist.Horizon.Audit.separated",
+      "Persist.Horizon.Audit.vanishes"
+    ],
+    "Persist.Horizon.Audit.period_ends": [
+      "Persist.Horizon.Audit.Cycle.end_value",
+      "Persist.Horizon.Audit.family_poles",
+      "Persist.Horizon.Audit.sum_periods",
+      "RefereeAudit.pole_ends"
+    ],
+    "Persist.Horizon.Audit.prescribe_list": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.enough",
+      "Persist.Horizon.Audit.Cone.Frame.necessary",
+      "Persist.Horizon.Audit.Cone.prescription",
+      "Persist.Horizon.Audit.Uniform.uniform_pair",
+      "Persist.Horizon.Audit.certify_intrinsic",
+      "Persist.Horizon.Book.Amplify.checked_ratio",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Match.realize",
+      "RefereeAudit.exact_conditions"
+    ],
+    "Persist.Horizon.Audit.read_intrinsic": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.enough",
+      "Persist.Horizon.Audit.Cone.Frame.necessary",
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.observed",
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.boundary_value",
+      "Persist.Horizon.Audit.family_poles",
+      "Persist.Horizon.Reader.Family.certified"
+    ],
+    "Persist.Horizon.Audit.uniform_threshold": [
+      "Persist.Horizon.Audit.Uniform.build_to",
+      "Persist.Horizon.Audit.Uniform.uniform_pair",
+      "Persist.Horizon.Audit.uniform_program"
+    ],
+    "Persist.Horizon.Book.Amplify.linear_ambiguity": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.Amplify.family_intervals",
+      "Persist.Horizon.Book.Amplify.uniform_intervals",
+      "Persist.Horizon.Book.Amplify.Booster.one",
+      "Persist.Horizon.Book.Amplify.Wide.raise",
+      "Persist.Horizon.Book.Amplify.six_ok",
+      "Persist.Horizon.Book.Amplify.checked_ranks",
+      "Persist.Horizon.Book.Amplify.checked_interior",
+      "Persist.Horizon.Book.Amplify.checked_ratio",
+      "Persist.Horizon.Book.Paired.actual",
+      "Persist.Horizon.Book.Paired.compile_all",
+      "Persist.Horizon.Reader.distinguish"
+    ],
+    "Persist.Horizon.Book.Amplify.relative_not_raw": [
+      "Persist.Horizon.Book.program",
+      "Persist.Horizon.Book.prescribe_all",
+      "Persist.Horizon.Book.realizes_prescription",
+      "Persist.Horizon.Book.agrees.paid",
+      "Persist.Horizon.Book.target_bounds",
+      "Persist.Horizon.Book.RelativeSupport.target_jet",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Book.scale_for",
+      "Persist.Horizon.Book.compile_all",
+      "Persist.Horizon.Book.Library.insert",
+      "Persist.Horizon.Book.Library.pad",
+      "Persist.Horizon.Book.Amplify.witness_control"
+    ],
+    "Persist.Horizon.Book.classification": [
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Twelve.Join.ordinary",
+      "Persist.Twelve.Join.joined",
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.idp_S",
+      "Persist.Vertex.exhibits",
+      "Persist.Joint.shared",
+      "Persist.Joint.Ordinary.common_polynomial",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.independent",
+      "Persist.Horizon.Book.assemble",
+      "Persist.Horizon.Book.universal",
+      "Persist.Horizon.Book.necessary"
+    ],
+    "Persist.Horizon.Book.every_shift": [
+      "Persist.Horizon.Book.program",
+      "Persist.Horizon.Book.prescribe_all",
+      "Persist.Horizon.Book.realizes_prescription",
+      "Persist.Horizon.Book.agrees.paid",
+      "Persist.Horizon.Book.target_bounds",
+      "Persist.Horizon.Book.RelativeSupport.target_jet",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Book.scale_for",
+      "Persist.Horizon.Book.compile_all",
+      "Persist.Horizon.Book.Library.insert",
+      "Persist.Horizon.Book.Library.pad",
+      "Persist.Horizon.Book.one_request"
+    ],
+    "Persist.Horizon.Book.integral_trace": [
+      "Persist.Horizon.Book.Paired.ActualIn.add",
+      "Persist.Horizon.Book.Paired.ActualIn.of_valid"
+    ],
+    "Persist.Horizon.Book.no_fixed_height": [
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.through",
+      "Persist.Horizon.Book.paid",
+      "Persist.Horizon.Book.adjacent",
+      "Persist.Horizon.Book.actual",
+      "Persist.Horizon.Book.conclude_poly",
+      "Persist.Horizon.Book.conclude"
+    ],
+    "Persist.Horizon.Book.quotient_law": [
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Twelve.Join.ordinary",
+      "Persist.Twelve.Join.joined",
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.idp_S",
+      "Persist.Vertex.exhibits",
+      "Persist.Joint.shared",
+      "Persist.Joint.Ordinary.common_polynomial",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.program",
+      "Persist.Horizon.Book.prescribe_all",
+      "Persist.Horizon.Book.realizes_prescription",
+      "Persist.Horizon.Book.agrees.paid",
+      "Persist.Horizon.Book.target_bounds",
+      "Persist.Horizon.Book.RelativeSupport.target_jet",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Book.scale_for",
+      "Persist.Horizon.Book.compile_all",
+      "Persist.Horizon.Book.Library.insert",
+      "Persist.Horizon.Book.Library.pad",
+      "Persist.Horizon.Book.finite_quotient",
+      "Persist.Horizon.Book.agrees.rows"
+    ],
+    "Persist.Horizon.Reader.dimension": [
+      "Persist.Horizon.Reader.bound",
+      "Persist.Horizon.Reader.axes_min",
+      "Persist.Horizon.Reader.place_sixes",
+      "Persist.Horizon.Book.Amplify.six_ok"
+    ],
+    "Persist.Horizon.Reader.distinguish": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Reader.Family.recover",
+      "Persist.Horizon.Reader.Expansion.recover",
+      "Persist.Horizon.Reader.cross_sample"
+    ],
+    "Persist.Horizon.Reader.paired_horizon": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.Paired.actual",
+      "Persist.Horizon.Book.Paired.horizon",
+      "Persist.Horizon.Reader.horizon",
+      "Persist.Horizon.Reader.Family.identified",
+      "Persist.Horizon.Reader.height_bound",
+      "Persist.Horizon.Reader.Family.equal_amounts"
+    ],
+    "Persist.Horizon.Reader.paired_quotient": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Twelve.Join.ordinary",
+      "Persist.Twelve.Join.joined",
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.idp_S",
+      "Persist.Vertex.exhibits",
+      "Persist.Joint.shared",
+      "Persist.Joint.Ordinary.common_polynomial",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.Paired.actual",
+      "Persist.Horizon.Book.Paired.compile_all",
+      "Persist.Horizon.Book.Paired.finite_quotient",
+      "Persist.Horizon.Book.Paired.program",
+      "Persist.Horizon.Reader.finite_quotient",
+      "Persist.Horizon.Reader.Family.identified",
+      "Persist.Horizon.Book.target_bounds",
+      "Persist.Horizon.Book.prescribe_all",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Reader.answer_iff"
+    ],
+    "Persist.Horizon.Reader.reader_two": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Reader.finite_reader",
+      "Persist.Horizon.Reader.read_value",
+      "Persist.Horizon.Reader.answer_iff",
+      "Persist.Horizon.Reader.fit_of_record",
+      "Persist.Horizon.Reader.Fit.cross"
+    ],
+    "Persist.Vertex.transfer": [
+      "Persist.Vertex.idp_S",
+      "Persist.Vertex.simple",
+      "Persist.Vertex.unit",
+      "Persist.Vertex.no_join",
+      "Persist.Vertex.series_eq",
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.exhibits"
+    ],
+    "Persist.intrinsic_box": [
+      "Persist.Intrinsic.box_power",
+      "Persist.Intrinsic.separate"
+    ],
+    "Persist.join_law": [
+      "Persist.Join.code_basis",
+      "Persist.Join.models_shear",
+      "Persist.Join.based_law",
+      "Persist.Join.rows_span"
+    ],
+    "Persist.row_cone": [
+      "Persist.Cone.equal_ranks",
+      "Persist.Cone.extend_zero",
+      "Persist.Cone.witness",
+      "Persist.Join.models_shift"
+    ],
+    "RefereeAudit.classification": [
+      "Persist.Horizon.Audit.Cycle.end_value",
+      "RefereeAudit.decision",
+      "RefereeAudit.fg_bounds",
+      "RefereeAudit.generated_at_one",
+      "RefereeAudit.pole_ends",
+      "RefereeAudit.row_detects_positive",
+      "RefereeAudit.same_family",
+      "RefereeAudit.zero_from_ends"
+    ],
+    "RefereeAudit.transfer": [
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.series_eq"
+    ],
+    "RefereeAudit.two_levels": [
+      "Persist.CentralJoin.D_grades",
+      "Persist.CentralJoin.UnitWalls.join",
+      "Persist.CentralJoin.generator_law",
+      "Persist.CentralJoin.idp_D",
+      "RefereeAudit.signed_join",
+      "RefereeAudit.signed_open"
+    ]
+  },
+  "dry_run": false,
+  "legacy_checks": {
+    "Alphabet": {},
+    "Atlas": {},
+    "AtlasBasic": {},
+    "AtlasCost": {},
+    "AtlasDouble": {},
+    "AtlasSeed": {},
+    "AtlasVertex": {},
+    "AttachCost": {},
+    "AttachFace": {},
+    "AttachFrame": {},
+    "AttachImage": {},
+    "AttachIso": {},
+    "AttachMap": {},
+    "AttachVar": {},
+    "Bounded": {},
+    "Box": {},
+    "ChartSupport": {
+      "Persist.Horizon.Audit.Cone.support_and_powers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Classification": {},
+    "CombinedFace": {},
+    "ConeData": {},
+    "ConeFrame": {},
+    "Connections": {},
+    "CubeBase": {},
+    "CubeLift": {},
+    "CubeOrder": {},
+    "CubeSequence": {},
+    "CutHeight": {},
+    "DaAxis": {},
+    "DaBase": {},
+    "DaFaces": {},
+    "DaFrame": {},
+    "DaGeometry": {},
+    "DaGrades": {},
+    "DaGrid": {},
+    "DaMass": {},
+    "DaSections": {},
+    "DbWalls": {},
+    "DcBox": {},
+    "DcCorner": {},
+    "Decision": {
+      "RefereeAudit.decision": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RefereeAudit.zero_from_ends": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "DhFacets": {},
+    "DhLaw": {},
+    "DhProducts": {},
+    "DiBundle": {},
+    "DiTheorem": {},
+    "DiagBlocks": {},
+    "DiagBlocksCost": {},
+    "DiagBlocksMul": {},
+    "DiagFailure": {},
+    "DiagFinal": {},
+    "DiagPower": {},
+    "DiagPowerNewton": {},
+    "DiagPowerSharp": {},
+    "DiagRequest": {},
+    "DiagStable": {},
+    "DiscreteRolle": {},
+    "Drop": {},
+    "Equations": {},
+    "Extract": {},
+    "ExtractEdge": {},
+    "ExtractMap": {},
+    "Geometry": {},
+    "GradedCore": {},
+    "H0Base": {},
+    "HaCuts": {},
+    "HcGrid": {},
+    "HcRank": {},
+    "HcSlots": {},
+    "HdTail": {},
+    "HeightActual": {},
+    "HeightOne": {},
+    "HeightProof": {},
+    "HeightsMain": {
+      "Persist.Horizon.Audit.Cone.Boundary.both_intrinsic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cone.Boundary.principal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cone.invariant": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cone.low_prescription": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cone.many_rings": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cone.prescription": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cone.sharp": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cone.support_and_powers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cycle.lower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cycle.single_height": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Cycle.upper": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Diagonal.bracket": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Diagonal.first_factorial": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Legacy.witness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Moment.linear_height": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Moment.optimal_bits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.Moment.residue": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.period_ends": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.prescribe_list": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Audit.read_intrinsic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Persist.Horizon.Book.integral_trace": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RefereeAudit.classification": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "RefereeAudit.two_levels": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "HeightsRead": {
+      "Persist.Horizon.Audit.read_intrinsic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "IntegralTrace": {
+      "Persist.Horizon.Book.integral_trace": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "Intrinsic": {},
+    "JnFanBase": {},
+    "JnFanEdge": {},
+    "JnFanGeoBase": {},
+    "JnFanGeoSwap": {},
+    "JnFanReflect": {},
+    "JnGeoInterior": {},
+    "JnGeoSplit": {},
+    "JnInside": {},
+    "JnReciprocityBase": {},
+    "JnSwapInsidePersistBase": {},
+    "JoinBase": {},
+    "JoinCard": {},
+    "JoinCompose": {},
+    "JoinDual": {},
+    "JoinFormal": {},
+    "JoinGeoBasic": {},
+    "JoinGeoHull": {},
+    "JoinGeoVertex": {},
+    "JoinInd": {},
+    "JoinLift": {},
+    "JoinLiftProbe": {},
+    "JoinLiftSample": {},
+    "JoinModel": {},
+    "JoinReal": {},
+    "JoinRealCast": {},
+    "JpRegular": {},
+    "LegacyCertified": {},
+    "LegacyChart": {},
+    "LegacyChartCost": {},
+    "LegacyChartSeed": {},
+    "LegacyCost": {},
+    "LegacyGrammar": {},
+    "LegacyHeight": {},
+    "LegacyPair": {},
+    "LegacyProfile": {},
+    "LegacyRead": {},
+    "LegacySeed": {},
+    "LegacyStraight": {},
+    "LegacyWitness": {},
+    "Literal": {},
+    "LowDiagonal": {},
+    "Many": {},
+    "MfLift": {},
+    "MhSheets": {},
+    "Moment": {},
+    "MomentBits": {
+      "Persist.Horizon.Audit.Moment.optimal_bits": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "MomentDiff": {},
+    "NegativeHeight": {},
+    "NegativeRec": {},
+    "NoethFinal": {},
+    "NoethLower": {},
+    "NoethMap": {},
+    "NoethPoly": {},
+    "NoethUpper": {},
+    "PeriodEnds": {
+      "Persist.Horizon.Audit.period_ends": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "PersBase": {},
+    "PersDimBasis": {},
+    "PersFactors": {},
+    "PersGcdResultant": {},
+    "PersHe": {},
+    "PersJoin": {},
+    "PersJoinAffine": {},
+    "PersJoinAssemble": {},
+    "PersJoinBasis": {},
+    "PersJoinFlags": {},
+    "PersJoinSeries": {},
+    "PersMinima": {},
+    "PersRanks": {},
+    "PersRows": {},
+    "PersSections": {},
+    "PersSums": {},
+    "PersTower": {},
+    "PersTriangleSeries": {},
+    "Poles": {},
+    "PrescriptionList": {
+      "Persist.Horizon.Audit.prescribe_list": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "PrimeAbove": {},
+    "PrimeAmbient": {},
+    "PrimeAway": {},
+    "PrimeAwayRing": {},
+    "PrimeBoard": {},
+    "PrimeBoardDimension": {},
+    "PrimeCount": {},
+    "PrimeCriterion": {},
+    "PrimeTogether": {},
+    "PrincipalClear": {},
+    "RaBase": {},
+    "RaColumns": {},
+    "RaDirections": {},
+    "RaFlip": {},
+    "RaFraction": {},
+    "RaGrid": {},
+    "RaJoin": {},
+    "RaReciprocity": {},
+    "RaStable": {},
+    "RaSupply": {},
+    "RdBin": {},
+    "RdPairs": {},
+    "Realization": {},
+    "RecDiff": {},
+    "ReeveFormal": {},
+    "ReeveFormalBase": {},
+    "Referee": {},
+    "RfGeneration": {},
+    "RgAll": {},
+    "RgPeriodic": {},
+    "RhDirect": {},
+    "RhFace": {},
+    "RhFaceCount": {},
+    "RhFaceMaps": {},
+    "RhFaceOld": {},
+    "RhFacePair": {},
+    "RhFaceTarget": {},
+    "RhMoments": {},
+    "RhProduct": {},
+    "RhRank": {},
+    "RhSample": {},
+    "RhSeed": {},
+    "RjRank": {},
+    "RjReciprocal": {},
+    "RjRelative": {},
+    "RjRelativeLine": {},
+    "RjRows": {},
+    "RjSign": {},
+    "RkBottom": {},
+    "RlBasis": {},
+    "RlCount": {},
+    "RlFlag": {},
+    "RlSeparate": {},
+    "RsReflect": {},
+    "RsRegular": {},
+    "RuFresh": {},
+    "RuPieces": {},
+    "RvSplitOne": {},
+    "RwBoundary": {},
+    "RwCount": {},
+    "Separated": {},
+    "SharpPair": {},
+    "ShortBoundary": {},
+    "ShortFit": {},
+    "ShortReader": {},
+    "Sign": {},
+    "SignedLevels": {
+      "RefereeAudit.two_levels": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "SingleHeight": {},
+    "SingleSize": {},
+    "StBlocks": {},
+    "StFacesBase": {},
+    "StFacesCenter": {},
+    "StHullPacket": {},
+    "StIntrinsic": {},
+    "StRefute": {},
+    "Steps": {},
+    "Symmetric": {},
+    "TorusCore": {},
+    "UaBody": {},
+    "UaData": {},
+    "UaDual": {},
+    "UaForms": {},
+    "UaHit": {},
+    "UaKill": {},
+    "UbBill": {},
+    "UbCoins": {},
+    "UbCriterion": {},
+    "UbDigits": {},
+    "UbFinal": {},
+    "UbGroup": {},
+    "UbRaw": {},
+    "UbSpan": {},
+    "UcAtoms": {},
+    "UcCost": {},
+    "UcFinal": {},
+    "UcGather": {},
+    "UcGeometry": {},
+    "UcRow": {},
+    "UcWalls": {},
+    "UeBox": {},
+    "UeEnd": {},
+    "UeFinal": {},
+    "UeRows": {},
+    "UeSplit": {},
+    "UeTop": {},
+    "UfBase": {},
+    "UfBroken": {},
+    "UfExact": {},
+    "UfFinal": {},
+    "UgDraw": {},
+    "UgGrid": {},
+    "UgMono": {},
+    "UgQuot": {},
+    "UgRank": {},
+    "UgShape": {},
+    "UgShrink": {},
+    "UgSites": {},
+    "UgSpot": {},
+    "UhFinal": {},
+    "UhTrade": {},
+    "UiAdd": {},
+    "UiFlip": {},
+    "UiSection": {},
+    "UjCut": {},
+    "UjFill": {},
+    "UjFinal": {},
+    "UjGrowth": {},
+    "UjRange": {},
+    "UjRoom": {},
+    "UjScale": {},
+    "UjSlots": {},
+    "UkActions": {},
+    "UkAlphabet": {},
+    "UkBase": {},
+    "UkJet": {},
+    "UkLow": {},
+    "UkMix": {},
+    "UkNormals": {},
+    "UkOrder": {},
+    "UkSpace": {},
+    "UlBox": {},
+    "UlBuild": {},
+    "UlCut": {},
+    "UlLanes": {},
+    "UlLetters": {},
+    "UmFinal": {},
+    "UmTail": {},
+    "UnAct": {},
+    "UnBlock": {},
+    "UnDegree": {},
+    "UnFinal": {},
+    "UnProduct": {},
+    "UnPull": {},
+    "UnRec": {},
+    "Uniform": {},
+    "UniformCone": {},
+    "UniformCore": {},
+    "UniformGrades": {},
+    "UniformGroup": {},
+    "UniformLattice": {},
+    "UniformLow": {},
+    "UniformMenu": {},
+    "UniformRows": {},
+    "UoFinal": {},
+    "UoFront": {},
+    "UpCells": {},
+    "UpDelta": {},
+    "UpFinal": {},
+    "UpFits": {},
+    "UpJet": {},
+    "UpLetters": {},
+    "UpMap": {},
+    "UpPacket": {},
+    "UpSlope": {},
+    "UqFinal": {},
+    "UrFinal": {},
+    "UrPaid": {},
+    "UrTransfer": {},
+    "UsChecks": {},
+    "UsFirst": {},
+    "UsPulse": {},
+    "UsTrace": {},
+    "UtFinal": {},
+    "UvBuild": {},
+    "UvFinal": {},
+    "UvHigh": {},
+    "UvLow": {},
+    "UwActual": {},
+    "UwExtend": {},
+    "UwHorizon": {},
+    "UwSeed": {},
+    "UwSpace": {},
+    "UwStage": {},
+    "UwUnit": {},
+    "UyFace": {},
+    "UyFreedom": {},
+    "UyLaw": {},
+    "UyLayout": {},
+    "UyUniversal": {},
+    "VaAlgebra": {},
+    "VaParts": {},
+    "VbPrimitive": {},
+    "VbShape": {},
+    "VeScore": {
+      "Persist.Cap.point_mark": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "VsBase": {},
+    "VsBasis": {},
+    "VsGauge": {},
+    "VsGenerators": {},
+    "VsGeometry": {},
+    "VsMaps": {},
+    "VsMass": {},
+    "VsSeries": {},
+    "VsSites": {},
+    "VsTransfer": {},
+    "VsWeights": {},
+    "WaLattice": {},
+    "WaRelative": {},
+    "WbDegree": {},
+    "WbFinal": {},
+    "WbForce": {},
+    "WcNormalized": {},
+    "WcPaid": {},
+    "WdCommon": {},
+    "WdFinite": {},
+    "WdLaw": {},
+    "WdOnly": {},
+    "WdPair": {},
+    "WdProgram": {},
+    "WdRun": {},
+    "WdStep": {},
+    "WeCost": {},
+    "WeHeight": {},
+    "WeStraight": {},
+    "WfExtra": {},
+    "WfLeading": {},
+    "WfRecord": {},
+    "WfSample": {},
+    "WfSeed": {},
+    "WgFamily": {},
+    "WgFinal": {},
+    "WgLinear": {},
+    "WgProof": {},
+    "WgRecovery": {},
+    "WiActual": {},
+    "WiHorizon": {},
+    "WiLibrary": {},
+    "WiProgram": {},
+    "WjFamily": {},
+    "WjFinal": {},
+    "WjMany": {},
+    "WmBound": {},
+    "WmDimension": {},
+    "WmIntervals": {},
+    "WmLinear": {},
+    "WmReadback": {},
+    "WmSmall": {},
+    "WmTest": {},
+    "WmUniform": {},
+    "XaLog": {},
+    "XcRows": {},
+    "YaBody": {},
+    "YaData": {},
+    "YaForms": {},
+    "YaHit": {},
+    "YaPack": {},
+    "YaRead": {},
+    "YaTrade": {},
+    "YbBill": {},
+    "YbCoins": {},
+    "YbDigits": {},
+    "YbFinal": {},
+    "YbPass": {},
+    "YbRaw": {},
+    "YcAtoms": {},
+    "YcCost": {},
+    "YcDual": {},
+    "YcFinal": {},
+    "YcGather": {},
+    "YcGeometry": {},
+    "YcThreshold": {},
+    "YcWalls": {},
+    "YeBox": {},
+    "YeEnd": {},
+    "YeFinal": {},
+    "YeRows": {},
+    "YeSplit": {},
+    "YeTop": {},
+    "YfBase": {},
+    "YfBroken": {},
+    "YfExact": {},
+    "YfFinal": {},
+    "YgDraw": {},
+    "YgGrid": {},
+    "YgMono": {},
+    "YgQuot": {},
+    "YgRank": {},
+    "YgShape": {},
+    "YgShrink": {},
+    "YgSites": {},
+    "YgSpot": {},
+    "YhTrade": {},
+    "YlBound": {},
+    "YlDigits": {},
+    "YlFinal": {},
+    "YmCode": {},
+    "YmInput": {},
+    "YnCase00": {},
+    "YnCase01": {},
+    "YnCase02": {},
+    "YnCase03": {},
+    "YnCase04": {},
+    "YnCase05": {},
+    "YnCase06": {},
+    "YnCase07": {},
+    "YnCase08": {},
+    "YnCase09": {},
+    "YnCase10": {},
+    "YnCase11": {},
+    "YnCase12": {},
+    "YnCase13": {},
+    "YnCase14": {},
+    "YnCase15": {},
+    "YnCase16": {},
+    "YnCase17": {},
+    "YnCase18": {},
+    "YnCase19": {},
+    "YnCase20": {},
+    "YnCase21": {},
+    "YnCase22": {},
+    "YnCase23": {},
+    "YnCase24": {},
+    "YnSchedule": {},
+    "YrCloud": {},
+    "YrFinal": {},
+    "YrFold": {},
+    "YrForbidden": {},
+    "YrGrades": {},
+    "YrMarks": {},
+    "YrPay": {},
+    "YrRead": {},
+    "YrWeights": {},
+    "YsList": {},
+    "YsOrdinary": {},
+    "YsWalls": {},
+    "YuFast": {},
+    "YuUnit": {},
+    "YvCount": {},
+    "YvFast": {},
+    "YvRoom": {},
+    "YwRun": {},
+    "ZaPack": {},
+    "ZcChart": {},
+    "ZeroRows": {},
+    "ZhBox": {},
+    "ZhChoose": {},
+    "ZhCost": {},
+    "ZhHStar": {},
+    "ZhPolynomial": {},
+    "ZjCore": {},
+    "ZjWalls": {},
+    "ZmCost": {},
+    "ZoJoint": {}
+  },
+  "modules": {
+    "Alphabet": {
+      "imports": [
+        "SingleSize",
+        "WmLinear"
+      ],
+      "sha256": "9df500ba102de8ea47a5b81585edc4bf11c89ec520a3462d3c318b41bd04febd",
+      "source": "lean/Alphabet.lean"
+    },
+    "Atlas": {
+      "imports": [
+        "AtlasDouble",
+        "AtlasSeed",
+        "AtlasVertex"
+      ],
+      "sha256": "b4913631abfb6d0a3da6dff400559e6dbf9efa0b0d4fc15a8325bf223ad6814c",
+      "source": "lean/Atlas.lean"
+    },
+    "AtlasBasic": {
+      "imports": [
+        "ConeData"
+      ],
+      "sha256": "5653e03f4d366bb22a27e910a308df89cacbe5efe931e5a041a86b97968b84c9",
+      "source": "lean/AtlasBasic.lean"
+    },
+    "AtlasCost": {
+      "imports": [
+        "AtlasBasic"
+      ],
+      "sha256": "f132a022290e02fe80e5565b0747fff3ddd668157cd9a995580892ea99768abb",
+      "source": "lean/AtlasCost.lean"
+    },
+    "AtlasDouble": {
+      "imports": [
+        "AtlasBasic"
+      ],
+      "sha256": "9878996ca3216e34137e4d9b29fffc68527fb64be0f5cc51984e234f695e0d17",
+      "source": "lean/AtlasDouble.lean"
+    },
+    "AtlasSeed": {
+      "imports": [
+        "AtlasCost"
+      ],
+      "sha256": "2d27319a271cdf16ee3173caa3d9c875cf4c67f5a35c974628e4cda08ec30d89",
+      "source": "lean/AtlasSeed.lean"
+    },
+    "AtlasVertex": {
+      "imports": [
+        "AtlasBasic"
+      ],
+      "sha256": "ddf8a66418e3a79d1bc375676d130c16e549b644f6e1e7d95b5cca4fefba96a0",
+      "source": "lean/AtlasVertex.lean"
+    },
+    "AttachCost": {
+      "imports": [
+        "AttachVar"
+      ],
+      "sha256": "94804981aa7336f97cf96f0a9fcbb265e68710aa2f2abadff03b35f80a45b0ce",
+      "source": "lean/AttachCost.lean"
+    },
+    "AttachFace": {
+      "imports": [
+        "AttachImage"
+      ],
+      "sha256": "d5f899b2bb6965da99e631cc0cf1cc2e5a7c37e9e7065e65f7a87cbee1651041",
+      "source": "lean/AttachFace.lean"
+    },
+    "AttachFrame": {
+      "imports": [
+        "AttachMap"
+      ],
+      "sha256": "338fd10b7eef59e4167d9d74f92fa46db211dc7db2065b714775bb57b13a439d",
+      "source": "lean/AttachFrame.lean"
+    },
+    "AttachImage": {
+      "imports": [
+        "AttachCost"
+      ],
+      "sha256": "a8f1238b1ed1cc83ba0f28657d6cf5e988a90171971bb0b8aa1cccf242467e3e",
+      "source": "lean/AttachImage.lean"
+    },
+    "AttachIso": {
+      "imports": [
+        "ConeFrame"
+      ],
+      "sha256": "07535a2928ede8fab415e77a504052ac1443a538dc58007155fb49eb08d7e717",
+      "source": "lean/AttachIso.lean"
+    },
+    "AttachMap": {
+      "imports": [
+        "AttachFace"
+      ],
+      "sha256": "00f7c1952a7a9e8e2a994bb02c05c6a29df7d3dc8313409dc32786488793380f",
+      "source": "lean/AttachMap.lean"
+    },
+    "AttachVar": {
+      "imports": [
+        "ConeData",
+        "ConeFrame"
+      ],
+      "sha256": "58e87cf1946b998ca7793a54cffa4eb3779d913b147c635418e1e305befd051c",
+      "source": "lean/AttachVar.lean"
+    },
+    "Bounded": {
+      "imports": [
+        "Decision"
+      ],
+      "sha256": "f66d5fb30ff0c1e21b20f543544c956b5bdf3c05ced1ce1ac62c0cd2e13e3250",
+      "source": "lean/Bounded.lean"
+    },
+    "Box": {
+      "imports": [
+        "Symmetric"
+      ],
+      "sha256": "8bd2c308b26134bd07befd526ad9a7687dd21e7f5fb50546e963aa2e3bdd7f94",
+      "source": "lean/Box.lean"
+    },
+    "ChartSupport": {
+      "imports": [
+        "Atlas"
+      ],
+      "sha256": "712f58874e86d8fa3db00a4ed76f28a4c0e1f767edbffbf2f5554daf03cfbd25",
+      "source": "lean/ChartSupport.lean"
+    },
+    "Classification": {
+      "imports": [
+        "Bounded",
+        "HeightOne"
+      ],
+      "sha256": "5541cf798f35cbd706ec20cb2836217fc3fd694b1306dee71d662b22c4251548",
+      "source": "lean/Classification.lean"
+    },
+    "CombinedFace": {
+      "imports": [
+        "Atlas",
+        "ExtractMap",
+        "PrimeTogether"
+      ],
+      "sha256": "4b52097f57c6ca952a83908af92e4a6babb4d8cb71fe83e3d2740bb35b88ba82",
+      "source": "lean/CombinedFace.lean"
+    },
+    "ConeData": {
+      "imports": [
+        "WmLinear"
+      ],
+      "sha256": "c617c71d2731d9b6467510e1a991c5c08d0ffaeae16b5ddedcf1e22461d0bf9e",
+      "source": "lean/ConeData.lean"
+    },
+    "ConeFrame": {
+      "imports": [
+        "Mathlib"
+      ],
+      "sha256": "7f47668d1d10820df3aa4e1eef974e487dc054d1cd4c988952c14433031c6ca5",
+      "source": "lean/ConeFrame.lean"
+    },
+    "Connections": {
+      "imports": [
+        "Literal"
+      ],
+      "sha256": "29584f7a84a79b22e1e1531cf1c889b3f5e03ac0bd9dc70fba0133461a81ff06",
+      "source": "lean/Connections.lean"
+    },
+    "CubeBase": {
+      "imports": [
+        "WgFinal"
+      ],
+      "sha256": "b3055f730b68066810d478ab2ff186bc942a0a7e991dcb1d397c71909457bc60",
+      "source": "lean/CubeBase.lean"
+    },
+    "CubeLift": {
+      "imports": [
+        "CubeBase"
+      ],
+      "sha256": "720cb1f263f6501364c8a0d0f1a81954405a8101e78f60353e4918a17a6cfdbf",
+      "source": "lean/CubeLift.lean"
+    },
+    "CubeOrder": {
+      "imports": [
+        "WgFinal",
+        "Mathlib.NumberTheory.Multiplicity"
+      ],
+      "sha256": "c5a09026bc2cefbaaee13701ba7ba0e14be0c9610f31f88be89cb3aedc89fe8f",
+      "source": "lean/CubeOrder.lean"
+    },
+    "CubeSequence": {
+      "imports": [
+        "CubeLift",
+        "DiscreteRolle"
+      ],
+      "sha256": "54b84fed17be60f800e60bf5c5a1bea43a613f3458f6cddb45d189d1b60a8851",
+      "source": "lean/CubeSequence.lean"
+    },
+    "CutHeight": {
+      "imports": [
+        "Drop"
+      ],
+      "sha256": "cbea2cfdde7b8f2bf824440205bf72da7997346dbe31d73906a546e50a15b17a",
+      "source": "lean/CutHeight.lean"
+    },
+    "DaAxis": {
+      "imports": [
+        "DaFaces"
+      ],
+      "sha256": "2013ca8b22acc5d83a5d8df96de85b7c31e60a675cb8be82f91cf1aea974ef0f",
+      "source": "lean/DaAxis.lean"
+    },
+    "DaBase": {
+      "imports": [
+        "WaLattice"
+      ],
+      "sha256": "19323d5835f8465ff0644590798fe77fad5b824065f61ea04e291fb28966de7c",
+      "source": "lean/DaBase.lean"
+    },
+    "DaFaces": {
+      "imports": [
+        "DaGeometry"
+      ],
+      "sha256": "f05c92034288412a89d175d4bd9a45a193abfa496bad9d7c0bdf516fcb7d6e02",
+      "source": "lean/DaFaces.lean"
+    },
+    "DaFrame": {
+      "imports": [
+        "DaAxis",
+        "DaGrid"
+      ],
+      "sha256": "23540708dc2ac0f093e4629cd428137257a7f43ee98c17ddf9e3afda12b93213",
+      "source": "lean/DaFrame.lean"
+    },
+    "DaGeometry": {
+      "imports": [
+        "DaSections"
+      ],
+      "sha256": "4656f7769f1cb131504254a70b5b4bbcce13193beaa965534908df4f6083e5c5",
+      "source": "lean/DaGeometry.lean"
+    },
+    "DaGrades": {
+      "imports": [
+        "DaFrame"
+      ],
+      "sha256": "aec8e651ab3bf85da0a9ca202f3824cb9185263a11bc3fe34ed2540e9bf94acf",
+      "source": "lean/DaGrades.lean"
+    },
+    "DaGrid": {
+      "imports": [
+        "DaFaces",
+        "DaMass"
+      ],
+      "sha256": "ef459a57e70b92c9f4bf870e359342e4109b5cb49f131abf75b0f8531123d491",
+      "source": "lean/DaGrid.lean"
+    },
+    "DaMass": {
+      "imports": [
+        "DaGeometry"
+      ],
+      "sha256": "882ac00024270d741920024256f29663a0c71ef349abdd44750f036d4f3aa99b",
+      "source": "lean/DaMass.lean"
+    },
+    "DaSections": {
+      "imports": [
+        "DaBase"
+      ],
+      "sha256": "6bc316bc95de705d4e2fea3bb63277010fe060abcde9001aca4426b74300873d",
+      "source": "lean/DaSections.lean"
+    },
+    "DbWalls": {
+      "imports": [
+        "DaBase"
+      ],
+      "sha256": "14af6c41c0e440deb0a4f1fc490e1aa0b019de1e8bb620fe68dfaf45e7af471b",
+      "source": "lean/DbWalls.lean"
+    },
+    "DcBox": {
+      "imports": [
+        "PersTriangleSeries"
+      ],
+      "sha256": "26d3b190c49f093c46591f3e68861ee312f08c579132f02190b5ded52464999a",
+      "source": "lean/DcBox.lean"
+    },
+    "DcCorner": {
+      "imports": [
+        "DcBox",
+        "RaSupply"
+      ],
+      "sha256": "2bce1bb69782ae3ce125ac21bcc596e819fe8b3d04e61530e87bb5ff5f97f358",
+      "source": "lean/DcCorner.lean"
+    },
+    "Decision": {
+      "imports": [
+        "Box",
+        "NegativeHeight"
+      ],
+      "sha256": "e5e68276690d68471527892aa73799459bffc8c55a37ed10ec24d5501b0161d9",
+      "source": "lean/Decision.lean"
+    },
+    "DhFacets": {
+      "imports": [
+        "DaGrades",
+        "DbWalls"
+      ],
+      "sha256": "f853e616dabad00f2ecc9d967e80c9922cc693f97f509d03f52c9995c3e6279a",
+      "source": "lean/DhFacets.lean"
+    },
+    "DhLaw": {
+      "imports": [
+        "DhProducts"
+      ],
+      "sha256": "2c063952cc2285c778317e7a7d75bb010059df5cd26a3df7e7dbc88076c44da1",
+      "source": "lean/DhLaw.lean"
+    },
+    "DhProducts": {
+      "imports": [
+        "DaGrades"
+      ],
+      "sha256": "99d3418ea5824543cfa89a74c3d67ed029fd168740e7ffa83fb7e4ac07be5480",
+      "source": "lean/DhProducts.lean"
+    },
+    "DiBundle": {
+      "imports": [
+        "DcCorner",
+        "DhFacets",
+        "DhLaw",
+        "HaCuts"
+      ],
+      "sha256": "cc09fa7b5ed49c1d84a5ca1ea3313fe2a715d600dd677db3d432aba28d90868b",
+      "source": "lean/DiBundle.lean"
+    },
+    "DiTheorem": {
+      "imports": [
+        "DiBundle",
+        "HdTail"
+      ],
+      "sha256": "39801a9d5a35609535bd3e5f93b2fcae8ac1ed936a74dc9cd6362fda682008bc",
+      "source": "lean/DiTheorem.lean"
+    },
+    "DiagBlocks": {
+      "imports": [
+        "DiagBlocksCost",
+        "DiagBlocksMul"
+      ],
+      "sha256": "dc2f0c9fb3813d0aa0e1a6a372d76e80ae64a7e63023488b6ee483edab048991",
+      "source": "lean/DiagBlocks.lean"
+    },
+    "DiagBlocksCost": {
+      "imports": [
+        "LowDiagonal"
+      ],
+      "sha256": "e68f65f14328e217dfc278055835ee90fd98191ac9b5dba9e6b95bee6de68d8f",
+      "source": "lean/DiagBlocksCost.lean"
+    },
+    "DiagBlocksMul": {
+      "imports": [
+        "LowDiagonal"
+      ],
+      "sha256": "609f3507a28c90bf9d4b78e015897585867fe99291c30de814a1e12fc4c454ae",
+      "source": "lean/DiagBlocksMul.lean"
+    },
+    "DiagFailure": {
+      "imports": [
+        "DiagRequest"
+      ],
+      "sha256": "8c59c0631a949ffc6ca8a5b09394cd1a2f2b712cfa33750446fd14deaf0be793",
+      "source": "lean/DiagFailure.lean"
+    },
+    "DiagFinal": {
+      "imports": [
+        "DiagBlocks",
+        "DiagFailure",
+        "DiagPowerSharp",
+        "DiagStable"
+      ],
+      "sha256": "01682d4f0e8a5e3a23b65174806133955bb25cf481d65041ac1cdffba6a6a5ec",
+      "source": "lean/DiagFinal.lean"
+    },
+    "DiagPower": {
+      "imports": [
+        "DiagPowerNewton"
+      ],
+      "sha256": "2c99af57ea71297d318b8efd1cf5dcbf016aefb531b97b61eedb082ea4a9f717",
+      "source": "lean/DiagPower.lean"
+    },
+    "DiagPowerNewton": {
+      "imports": [
+        "LowDiagonal"
+      ],
+      "sha256": "b96c5109e94feb2772eb9dc884393130b917709107fc0f0a48597a1089c51756",
+      "source": "lean/DiagPowerNewton.lean"
+    },
+    "DiagPowerSharp": {
+      "imports": [
+        "DiagPower"
+      ],
+      "sha256": "a257ca25af194c7d6d9da8de4ad20f267f1a229c0b7a8942263e59037364d9b4",
+      "source": "lean/DiagPowerSharp.lean"
+    },
+    "DiagRequest": {
+      "imports": [
+        "LowDiagonal"
+      ],
+      "sha256": "ae06a2c924d35c07feecc21416c5a18447763e478fe6078626885a47074254ec",
+      "source": "lean/DiagRequest.lean"
+    },
+    "DiagStable": {
+      "imports": [
+        "LowDiagonal"
+      ],
+      "sha256": "bc56695297e58618d06bf1fce9ad24098881fdf7db4eb8d62d8fb00b8d15a5fc",
+      "source": "lean/DiagStable.lean"
+    },
+    "DiscreteRolle": {
+      "imports": [
+        "WgFinal"
+      ],
+      "sha256": "252e3de752104bea87f0fc2d0a61ab76256dff435c2625d9c8642a064262421b",
+      "source": "lean/DiscreteRolle.lean"
+    },
+    "Drop": {
+      "imports": [
+        "ExtractMap"
+      ],
+      "sha256": "03b97fbb8d8c555634bdd16643087535e071659c0352acc2f83348064792d832",
+      "source": "lean/Drop.lean"
+    },
+    "Equations": {
+      "imports": [
+        "Literal"
+      ],
+      "sha256": "ae84c1e0aeddc9232144add92a2f30421e942d23f9b676fc1595266321f5c1db",
+      "source": "lean/Equations.lean"
+    },
+    "Extract": {
+      "imports": [
+        "AttachFrame"
+      ],
+      "sha256": "bd3b32bd25f4a180c2341efec2a03303951662e9e59c52c432b4da3a3485507f",
+      "source": "lean/Extract.lean"
+    },
+    "ExtractEdge": {
+      "imports": [
+        "Extract"
+      ],
+      "sha256": "325668b096c67a2377415945aa51aa489f7a0fc13a395389472c2d6f9da98da0",
+      "source": "lean/ExtractEdge.lean"
+    },
+    "ExtractMap": {
+      "imports": [
+        "ExtractEdge"
+      ],
+      "sha256": "0c6496ac24f4cb52e4758fa3a6fb854ec4a9a0f6823d89d84ece2c997ee40a3b",
+      "source": "lean/ExtractMap.lean"
+    },
+    "Geometry": {
+      "imports": [
+        "WmLinear"
+      ],
+      "sha256": "c00db5d8644168fbfc968a55a91e10c3b5f1f2ba8e7b9b8fa5b33354a2e46a13",
+      "source": "lean/Geometry.lean"
+    },
+    "GradedCore": {
+      "imports": [
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+        "Mathlib.LinearAlgebra.Isomorphisms"
+      ],
+      "sha256": "2fa4d359e4f715a00081e725d25e4500e146311128199e17a39ec03506367d03",
+      "source": "lean/GradedCore.lean"
+    },
+    "H0Base": {
+      "imports": [
+        "WaLattice"
+      ],
+      "sha256": "44f320dfc9cebc24f3dad53370b6750084ebd288e67070c2d57b89e4bae6590c",
+      "source": "lean/H0Base.lean"
+    },
+    "HaCuts": {
+      "imports": [
+        "H0Base"
+      ],
+      "sha256": "9e6e9697553949583bf8c5af7c4fb95d0f613eb5e3ed13860f7625179e5c6315",
+      "source": "lean/HaCuts.lean"
+    },
+    "HcGrid": {
+      "imports": [
+        "H0Base"
+      ],
+      "sha256": "30cc21d88ed5e6e008119fef25f61086fc3b0f0c39836825c9f644d26f9488a2",
+      "source": "lean/HcGrid.lean"
+    },
+    "HcRank": {
+      "imports": [
+        "HcSlots"
+      ],
+      "sha256": "34fd95a4b64181a277d54f32cb2943df088a691d435b0999fd3aec60676050b5",
+      "source": "lean/HcRank.lean"
+    },
+    "HcSlots": {
+      "imports": [
+        "HcGrid"
+      ],
+      "sha256": "d67404102990e06f9ea80daf41d71dc65248cf2bd569d0ca9d13f0277f95b90f",
+      "source": "lean/HcSlots.lean"
+    },
+    "HdTail": {
+      "imports": [
+        "HcRank"
+      ],
+      "sha256": "3ef00cada8d9355597b3dd7e7bb17b29d56ab872e0ed00560787732d244daeae",
+      "source": "lean/HdTail.lean"
+    },
+    "HeightActual": {
+      "imports": [
+        "CombinedFace",
+        "HeightProof",
+        "Intrinsic"
+      ],
+      "sha256": "eafe7c526a360f6aed3f9d56936571c06cd9e3a15d9e017c845a44a66068af75",
+      "source": "lean/HeightActual.lean"
+    },
+    "HeightOne": {
+      "imports": [
+        "Decision"
+      ],
+      "sha256": "09be32a29c90b0b4045fe78f045f4f5ae04aec3b0fa37362bc5830bba86ce026",
+      "source": "lean/HeightOne.lean"
+    },
+    "HeightProof": {
+      "imports": [
+        "PrimeAbove",
+        "PrimeAway",
+        "PrimeCount"
+      ],
+      "sha256": "f0dab16039d210112a7a5f132c6bcc46f235bc949d8bddeb0c97248e7a8a0b06",
+      "source": "lean/HeightProof.lean"
+    },
+    "HeightsMain": {
+      "imports": [
+        "IntegralTrace",
+        "ChartSupport",
+        "SignedLevels",
+        "MomentBits",
+        "PrescriptionList",
+        "PeriodEnds",
+        "Classification",
+        "Connections",
+        "DiagFinal",
+        "Equations",
+        "HeightsRead",
+        "LegacyWitness",
+        "Separated",
+        "SharpPair",
+        "WmTest"
+      ],
+      "sha256": "12c7bdac29dcfbc7ee37c10d3c1b0e45cf765c4e9affa1231c0b0ec275baea78",
+      "source": "lean/HeightsMain.lean"
+    },
+    "HeightsRead": {
+      "imports": [
+        "Realization"
+      ],
+      "sha256": "c1bf3b597c56f5213e256782e7a338584a73ea302ce29f298b2d3a99e0929d25",
+      "source": "lean/HeightsRead.lean"
+    },
+    "IntegralTrace": {
+      "imports": [
+        "WjFamily"
+      ],
+      "sha256": "b85810a0d834188a948e399faa7cdaf2a0eef84bee6fe179f3b9c854b3d3b8ec",
+      "source": "lean/IntegralTrace.lean"
+    },
+    "Intrinsic": {
+      "imports": [
+        "Atlas",
+        "AttachFrame",
+        "AttachIso",
+        "NoethFinal"
+      ],
+      "sha256": "f890b35c250477a3b022bce758f3884f67ea23e7d23422c3ba4aa9cb8d9d95a7",
+      "source": "lean/Intrinsic.lean"
+    },
+    "JnFanBase": {
+      "imports": [
+        "JnInside"
+      ],
+      "sha256": "6d6123a1ecf8f8d0304b6e499b043d654f356d27c5afb94adc378abdbeb26d16",
+      "source": "lean/JnFanBase.lean"
+    },
+    "JnFanEdge": {
+      "imports": [
+        "JnFanBase"
+      ],
+      "sha256": "7e32bdb95c33ec729638ba8954fa24211c7b9ae5a5df83870b5249d5eaeca845",
+      "source": "lean/JnFanEdge.lean"
+    },
+    "JnFanGeoBase": {
+      "imports": [
+        "JnFanBase"
+      ],
+      "sha256": "d4e4bcb8929f24bcc2b87fd5efaa7bae06c9809a78a1f9072468b3ed71eff43b",
+      "source": "lean/JnFanGeoBase.lean"
+    },
+    "JnFanGeoSwap": {
+      "imports": [
+        "JnFanGeoBase"
+      ],
+      "sha256": "8aa404372e66c0e84112fc60df1b3d2d634d12345aac602964466149457d1e08",
+      "source": "lean/JnFanGeoSwap.lean"
+    },
+    "JnFanReflect": {
+      "imports": [
+        "JnFanEdge"
+      ],
+      "sha256": "776fb2f9106e192cccc126ee51e0ddcb2cf208de457ed546c7204bc2f6304f97",
+      "source": "lean/JnFanReflect.lean"
+    },
+    "JnGeoInterior": {
+      "imports": [
+        "JnGeoSplit",
+        "StFacesBase",
+        "Mathlib.Analysis.Normed.Affine.AddTorsorBases"
+      ],
+      "sha256": "800e3a2d359558528057173eafff53b8527e4d2144fe923f415f7dc6ccf33339",
+      "source": "lean/JnGeoInterior.lean"
+    },
+    "JnGeoSplit": {
+      "imports": [
+        "StBlocks",
+        "StHullPacket"
+      ],
+      "sha256": "a708582b02e8687942a4ca17d3bcf699b0e5ea765780f5ce237c022046a0abbc",
+      "source": "lean/JnGeoSplit.lean"
+    },
+    "JnInside": {
+      "imports": [
+        "JnGeoInterior"
+      ],
+      "sha256": "19a25c3500cd780d1382c6b149aac189f36ca15c9845dfafebbde3840e316573",
+      "source": "lean/JnInside.lean"
+    },
+    "JnReciprocityBase": {
+      "imports": [
+        "JnInside"
+      ],
+      "sha256": "f885fb6e0aa1d015893c8d86d4449cbbfc53e08def6b80e37924957aad1faa93",
+      "source": "lean/JnReciprocityBase.lean"
+    },
+    "JnSwapInsidePersistBase": {
+      "imports": [
+        "JnReciprocityBase",
+        "StFacesCenter",
+        "Mathlib.Algebra.Polynomial.Reverse"
+      ],
+      "sha256": "6be0de52651164c6d8c680bf3001545d349f8becaf2198440f642309fa9b1f0d",
+      "source": "lean/JnSwapInsidePersistBase.lean"
+    },
+    "JoinBase": {
+      "imports": [
+        "ReeveFormal"
+      ],
+      "sha256": "6b49d1140da1837c853d4ed3691788c3e8ddddaf31d41d415cfeb2a8db6b1e8b",
+      "source": "lean/JoinBase.lean"
+    },
+    "JoinCard": {
+      "imports": [
+        "JoinGeoBasic",
+        "JoinInd"
+      ],
+      "sha256": "855b9a3c83e99ff7361ae224c3d81425131cdfb1c157d1c869d6cd494b4af1ea",
+      "source": "lean/JoinCard.lean"
+    },
+    "JoinCompose": {
+      "imports": [
+        "JoinCard",
+        "JoinDual",
+        "JoinGeoHull",
+        "JoinLift"
+      ],
+      "sha256": "4d6ebb5802c129368eceb0fe6f0a8c848ad3483ba7360ef8b1bf1c2b1808a61a",
+      "source": "lean/JoinCompose.lean"
+    },
+    "JoinDual": {
+      "imports": [
+        "JoinGeoBasic",
+        "JoinModel"
+      ],
+      "sha256": "4cab015a86eac1bf23b23b0340da45426a17f3e386cfae27610b3caa3629c384",
+      "source": "lean/JoinDual.lean"
+    },
+    "JoinFormal": {
+      "imports": [
+        "JoinCompose",
+        "JoinReal"
+      ],
+      "sha256": "05e60b7fdc9194348b2f7f157757712088c958e5e931ddb3c14324e8cbe0d2ab",
+      "source": "lean/JoinFormal.lean"
+    },
+    "JoinGeoBasic": {
+      "imports": [
+        "JoinBase"
+      ],
+      "sha256": "5b86a5dd50264fd176cb3b8e1e652b46dc327bff0132f8b41963f900618ef4a3",
+      "source": "lean/JoinGeoBasic.lean"
+    },
+    "JoinGeoHull": {
+      "imports": [
+        "JoinGeoVertex"
+      ],
+      "sha256": "ea6bd04ee794fa7b44b1b64122bfdd10aac242837bd46229ea6e158b08e1d985",
+      "source": "lean/JoinGeoHull.lean"
+    },
+    "JoinGeoVertex": {
+      "imports": [
+        "JoinGeoBasic"
+      ],
+      "sha256": "cb50385bcfa6b64d3cb5c738ac913b6c436243a5eebebd67864294552c54ed0e",
+      "source": "lean/JoinGeoVertex.lean"
+    },
+    "JoinInd": {
+      "imports": [
+        "JoinModel"
+      ],
+      "sha256": "5a2d8ab8bfef0565aaadfd421ddc29ece0d79e8cb209d0c65bdfd564464d002a",
+      "source": "lean/JoinInd.lean"
+    },
+    "JoinLift": {
+      "imports": [
+        "JoinGeoBasic",
+        "JoinLiftSample"
+      ],
+      "sha256": "7ff86ce4b0103642010753df722565fa19a31413912cc3e0ebc9c722c77ef6e8",
+      "source": "lean/JoinLift.lean"
+    },
+    "JoinLiftProbe": {
+      "imports": [
+        "JoinModel"
+      ],
+      "sha256": "baf9a8d81eafc7710de28182a7c86d1e4a97c871e44951b56aa70d6a5d73a90f",
+      "source": "lean/JoinLiftProbe.lean"
+    },
+    "JoinLiftSample": {
+      "imports": [
+        "JoinLiftProbe"
+      ],
+      "sha256": "3892d281bc4e48f2e95a25c44f80bd3de6fe38a100230f0b937700782c4a8ea7",
+      "source": "lean/JoinLiftSample.lean"
+    },
+    "JoinModel": {
+      "imports": [
+        "JoinBase"
+      ],
+      "sha256": "1c98ed6ea895002a1f7e78dd9b947d91626b8d1e07a6a970a0ae7828a7b42e5e",
+      "source": "lean/JoinModel.lean"
+    },
+    "JoinReal": {
+      "imports": [
+        "JoinBase"
+      ],
+      "sha256": "cb7783eb7bfbe0a10c31dad5f4c9058be3646406b27dbd8a417bde338a0686d2",
+      "source": "lean/JoinReal.lean"
+    },
+    "JoinRealCast": {
+      "imports": [
+        "JoinFormal"
+      ],
+      "sha256": "1230f121d3cfa9bcf0f06ea214e0f2053b22f973b49a5dea4982df489b04c54b",
+      "source": "lean/JoinRealCast.lean"
+    },
+    "JpRegular": {
+      "imports": [
+        "JnFanReflect",
+        "JnSwapInsidePersistBase"
+      ],
+      "sha256": "7c5b5a4d557205d25102a689a01179bc18df5bb8a19ae5958c2cda29e0ae9d4d",
+      "source": "lean/JpRegular.lean"
+    },
+    "LegacyCertified": {
+      "imports": [
+        "LegacyPair",
+        "LegacySeed"
+      ],
+      "sha256": "75a5bb94b07e405715093cb35b7f12341b4941ec1658bcee7e34114005a38d39",
+      "source": "lean/LegacyCertified.lean"
+    },
+    "LegacyChart": {
+      "imports": [
+        "LegacyChartSeed",
+        "LegacyGrammar"
+      ],
+      "sha256": "456e505ecee54b5038ec0d1267f02a0b5d20aa47b27a28c144d63a91b46c6515",
+      "source": "lean/LegacyChart.lean"
+    },
+    "LegacyChartCost": {
+      "imports": [
+        "Atlas"
+      ],
+      "sha256": "39d0c77f3d5b320224ebb400f86c84e6a2a2e7f53c410b4566560f8f6958fbe4",
+      "source": "lean/LegacyChartCost.lean"
+    },
+    "LegacyChartSeed": {
+      "imports": [
+        "LegacyChartCost"
+      ],
+      "sha256": "56ca2d02f2eabcb7b6707d1d688aecec239864a7e6e2cc8f59a3340daeaafe10",
+      "source": "lean/LegacyChartSeed.lean"
+    },
+    "LegacyCost": {
+      "imports": [
+        "LegacyGrammar"
+      ],
+      "sha256": "f7c30864391571f77868041f258c79e294601d36670f01ecabe87d485a1b91fe",
+      "source": "lean/LegacyCost.lean"
+    },
+    "LegacyGrammar": {
+      "imports": [
+        "WmLinear"
+      ],
+      "sha256": "7d5ab1559ebc1078ec2fc08bbf41928e95aef62b52c181772796067a4f82f59c",
+      "source": "lean/LegacyGrammar.lean"
+    },
+    "LegacyHeight": {
+      "imports": [
+        "LegacyCost",
+        "LegacyStraight"
+      ],
+      "sha256": "4dfa587aee655b5c5cee6328bc37eefdb43f40340e321aa35146b4f024666ceb",
+      "source": "lean/LegacyHeight.lean"
+    },
+    "LegacyPair": {
+      "imports": [
+        "LegacyGrammar"
+      ],
+      "sha256": "6b71b823c605b6994b946d554cd03e549c52ba51051a21e39939e09ae79c6d7c",
+      "source": "lean/LegacyPair.lean"
+    },
+    "LegacyProfile": {
+      "imports": [
+        "HeightActual",
+        "LegacyChart"
+      ],
+      "sha256": "5f17d9868a6f9ee1c36c9ae83327ba23d5f7bf275e0674f5158421aa718abeb7",
+      "source": "lean/LegacyProfile.lean"
+    },
+    "LegacyRead": {
+      "imports": [
+        "LegacyCertified",
+        "Moment",
+        "SingleHeight"
+      ],
+      "sha256": "66ec44d9e2954223267ae7d21b8735a260762b13def6879d6a32b41d836fd9eb",
+      "source": "lean/LegacyRead.lean"
+    },
+    "LegacySeed": {
+      "imports": [
+        "LegacyHeight",
+        "Poles"
+      ],
+      "sha256": "3e318a65ea1c568923f41da85fafaa36c9b15a9c1a76c46367d49cfded625344",
+      "source": "lean/LegacySeed.lean"
+    },
+    "LegacyStraight": {
+      "imports": [
+        "LegacyGrammar"
+      ],
+      "sha256": "ede95adf23527ed237faf11b40f81a8e6dc218113e034bc576fd22a0aa8df35a",
+      "source": "lean/LegacyStraight.lean"
+    },
+    "LegacyWitness": {
+      "imports": [
+        "LegacyProfile",
+        "LegacyRead"
+      ],
+      "sha256": "b58ee4f761936d8e176e5fc3dcf94085f33aa1979da5932ed5ddf0ede6172012",
+      "source": "lean/LegacyWitness.lean"
+    },
+    "Literal": {
+      "imports": [
+        "Geometry"
+      ],
+      "sha256": "04107ab5776777bfa4dad749b72403be02cf78c94694ca5aab81112eaeb64d59",
+      "source": "lean/Literal.lean"
+    },
+    "LowDiagonal": {
+      "imports": [
+        "ShortBoundary",
+        "UniformCone",
+        "WmBound"
+      ],
+      "sha256": "e484caefbbbeeb9ed4f900924e65c5b70d19bb9b0108114b8bdfd6c939af0376",
+      "source": "lean/LowDiagonal.lean"
+    },
+    "Many": {
+      "imports": [
+        "Alphabet",
+        "Intrinsic",
+        "UniformGrades"
+      ],
+      "sha256": "0c743ef37c692eaa6bbb78a3ca5cac349d8adffd2c356ad30b0e355edcd99a80",
+      "source": "lean/Many.lean"
+    },
+    "MfLift": {
+      "imports": [
+        "HaCuts",
+        "HdTail"
+      ],
+      "sha256": "1f9d28c8ccdab1caeb94eef361f73444d2daafd118f899d6a69aaf075bd2bb9d",
+      "source": "lean/MfLift.lean"
+    },
+    "MhSheets": {
+      "imports": [
+        "MfLift"
+      ],
+      "sha256": "60308f52cae97b733f73490b48b39f2c265a3e3d9c27cd0f9d6e156f7f4d76a8",
+      "source": "lean/MhSheets.lean"
+    },
+    "Moment": {
+      "imports": [
+        "MomentDiff",
+        "WmBound",
+        "Mathlib.NumberTheory.Bertrand"
+      ],
+      "sha256": "294a6738b2531a07713f1e94063fab621184f4827a85927cbb57afefe6649f9c",
+      "source": "lean/Moment.lean"
+    },
+    "MomentBits": {
+      "imports": [
+        "Alphabet",
+        "Moment",
+        "Mathlib.Data.Nat.Log"
+      ],
+      "sha256": "7b71eaddc15648cf89ae3a5032a87bfc411cce2b3914095b39a620ae8fc771b1",
+      "source": "lean/MomentBits.lean"
+    },
+    "MomentDiff": {
+      "imports": [
+        "NegativeRec",
+        "Mathlib.Algebra.Group.ForwardDiff",
+        "Mathlib.Algebra.Polynomial.Derivative"
+      ],
+      "sha256": "d9bdff376884f3c993771c232f371ef0f0079b59cd261e31831706a295e4a912",
+      "source": "lean/MomentDiff.lean"
+    },
+    "NegativeHeight": {
+      "imports": [
+        "Steps"
+      ],
+      "sha256": "31458250e6ec99555f0243e2def3fad8a6ae6e7be3a7403cee7b125549d7f97e",
+      "source": "lean/NegativeHeight.lean"
+    },
+    "NegativeRec": {
+      "imports": [
+        "NegativeHeight"
+      ],
+      "sha256": "211f92aaa8006d111ea97c7b5831584595e1b72e9bed423badcc6e4baa6cbf14",
+      "source": "lean/NegativeRec.lean"
+    },
+    "NoethFinal": {
+      "imports": [
+        "NoethLower",
+        "NoethUpper"
+      ],
+      "sha256": "386bdcb9271a58a7c51a28be5dff159cb3a8d98825f63214ff609be0deb8e551",
+      "source": "lean/NoethFinal.lean"
+    },
+    "NoethLower": {
+      "imports": [
+        "NoethPoly"
+      ],
+      "sha256": "c87ded7ac5376f37cecb1249346602f92042ca6cae6f8e354aa8ae83a60b59f9",
+      "source": "lean/NoethLower.lean"
+    },
+    "NoethMap": {
+      "imports": [
+        "ConeFrame"
+      ],
+      "sha256": "7d5b714d2f722c79575e15e3d4145816ba96e8fc77983ee8f9de523c835eb33e",
+      "source": "lean/NoethMap.lean"
+    },
+    "NoethPoly": {
+      "imports": [
+        "NoethMap"
+      ],
+      "sha256": "4d5cf7ab7114850b6d5b007e33d88033fbe884325559f22335c41e4f8043a091",
+      "source": "lean/NoethPoly.lean"
+    },
+    "NoethUpper": {
+      "imports": [
+        "NoethPoly"
+      ],
+      "sha256": "169f758a2906fb9c60d1be3b4013d2cd25f44a7a6af7fa4c811d50aba1b112bf",
+      "source": "lean/NoethUpper.lean"
+    },
+    "PeriodEnds": {
+      "imports": [
+        "Decision"
+      ],
+      "sha256": "f3ccfd1eac5a3011f31df3852e57957213ab5d6705317be18ffb427adfb5737b",
+      "source": "lean/PeriodEnds.lean"
+    },
+    "PersBase": {
+      "imports": [
+        "JoinRealCast"
+      ],
+      "sha256": "af3ee17327c0bb06bc8f72c8df17f989323f822ef588fa77c55ba7237ff56684",
+      "source": "lean/PersBase.lean"
+    },
+    "PersDimBasis": {
+      "imports": [
+        "PersSums"
+      ],
+      "sha256": "228db8cf424e8e84670223ef45833d88154a8480c6b52be459db68687332cc4a",
+      "source": "lean/PersDimBasis.lean"
+    },
+    "PersFactors": {
+      "imports": [
+        "PersDimBasis",
+        "PersTower"
+      ],
+      "sha256": "7084bccafbddf248f06cdd5699da4f43eaa5d32726b8cb925b776bfe45dd50ab",
+      "source": "lean/PersFactors.lean"
+    },
+    "PersGcdResultant": {
+      "imports": [
+        "PersBase",
+        "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv",
+        "Mathlib.RingTheory.Polynomial.UniqueFactorization"
+      ],
+      "sha256": "b470cc9d652ed73af8fabbc374258c42b60458123b61c12d6e2d9940edbb9865",
+      "source": "lean/PersGcdResultant.lean"
+    },
+    "PersHe": {
+      "imports": [
+        "PersRanks",
+        "PersSections"
+      ],
+      "sha256": "3e8f1e9f83f79c02382931dfa253fe52c72756472074ca21dd94f196132c783e",
+      "source": "lean/PersHe.lean"
+    },
+    "PersJoin": {
+      "imports": [
+        "PersJoinAffine",
+        "PersJoinSeries"
+      ],
+      "sha256": "1f9ed0a997828f1771a2c5208f5f8cf48e2325c5c149c48ed66084c6ec7fc2c4",
+      "source": "lean/PersJoin.lean"
+    },
+    "PersJoinAffine": {
+      "imports": [
+        "PersRanks"
+      ],
+      "sha256": "2c4bb434b83ac34d5d5ca970db223b1e3836d96f914061bb53ca3b0fa7744eed",
+      "source": "lean/PersJoinAffine.lean"
+    },
+    "PersJoinAssemble": {
+      "imports": [
+        "PersJoinBasis"
+      ],
+      "sha256": "9eb804abd20785acbcb1397cac9771a7ec209e62babd43a54a285154f69542e8",
+      "source": "lean/PersJoinAssemble.lean"
+    },
+    "PersJoinBasis": {
+      "imports": [
+        "PersJoinFlags"
+      ],
+      "sha256": "930365301ae208aa24953c348b380b3b3c6d42b66cc018c3a1aeee8b26a3f89e",
+      "source": "lean/PersJoinBasis.lean"
+    },
+    "PersJoinFlags": {
+      "imports": [
+        "JoinFormal"
+      ],
+      "sha256": "a31ca8a6c87fe2fba77faa2ded604d9da2e942276a61282e4647d08dde2f4478",
+      "source": "lean/PersJoinFlags.lean"
+    },
+    "PersJoinSeries": {
+      "imports": [
+        "PersJoinAssemble",
+        "PersRanks"
+      ],
+      "sha256": "6212a44728418787858a2fe3c3e208d8a5e56fed8b870e10d4a17d60856615cc",
+      "source": "lean/PersJoinSeries.lean"
+    },
+    "PersMinima": {
+      "imports": [
+        "PersFactors",
+        "PersGcdResultant"
+      ],
+      "sha256": "74986d00cf59195a9542de2c888b708e37f831c9250b4f6b7bb7a34e0e1515a8",
+      "source": "lean/PersMinima.lean"
+    },
+    "PersRanks": {
+      "imports": [
+        "PersBase"
+      ],
+      "sha256": "39cc646183422eff5ed8fe5f130390063d638addb18f7324a0009ecde2ea9a0a",
+      "source": "lean/PersRanks.lean"
+    },
+    "PersRows": {
+      "imports": [
+        "PersBase"
+      ],
+      "sha256": "89d1bcbb76966653c20fbdd5f83bc0a9ae96ee1e93b042ab56036133539b58bd",
+      "source": "lean/PersRows.lean"
+    },
+    "PersSections": {
+      "imports": [
+        "PersBase"
+      ],
+      "sha256": "f283301986d32930082fc4fde28f415faf50473a09c42eceb6562563138691e0",
+      "source": "lean/PersSections.lean"
+    },
+    "PersSums": {
+      "imports": [
+        "PersRanks",
+        "PersRows"
+      ],
+      "sha256": "bf83285f34dddd2f9ee2f235bec5e2edc96654bd97430ca30387f36f84a15031",
+      "source": "lean/PersSums.lean"
+    },
+    "PersTower": {
+      "imports": [
+        "PersHe",
+        "PersJoin",
+        "PersSums"
+      ],
+      "sha256": "a83f731860db7b66c6e0eb2f9d4c627084513f3a7b63230b792511a13224d3d9",
+      "source": "lean/PersTower.lean"
+    },
+    "PersTriangleSeries": {
+      "imports": [
+        "PersRanks"
+      ],
+      "sha256": "17708e8f4ea5aa6973d5713aa41de3e1c2d72e89788eb3c8320b5c2936d431b6",
+      "source": "lean/PersTriangleSeries.lean"
+    },
+    "Poles": {
+      "imports": [
+        "WgFinal"
+      ],
+      "sha256": "edb7d0b47762b42c21299fa88a243a2df72526e62a94056b67f990d329b24491",
+      "source": "lean/Poles.lean"
+    },
+    "PrescriptionList": {
+      "imports": [
+        "Literal",
+        "Realization"
+      ],
+      "sha256": "926c3b8a03d0f250fa72aed50f546715c222fc5df7839866006918932a631030",
+      "source": "lean/PrescriptionList.lean"
+    },
+    "PrimeAbove": {
+      "imports": [
+        "PrimeBoard"
+      ],
+      "sha256": "f795ddaa4cebf006bb30ce556541e84aaf2b6206ce47c0c6d9e29c61ebb0326f",
+      "source": "lean/PrimeAbove.lean"
+    },
+    "PrimeAmbient": {
+      "imports": [
+        "ConeFrame"
+      ],
+      "sha256": "e7e3863c4ae3d10ec2a0eb679a455bfdd5a80092eb207e039796234249772f1d",
+      "source": "lean/PrimeAmbient.lean"
+    },
+    "PrimeAway": {
+      "imports": [
+        "PrimeAwayRing"
+      ],
+      "sha256": "d23b81e474fd0fb6ae28bc836f76c99cc70ab10f3868ef6c4a3f27622d5162b8",
+      "source": "lean/PrimeAway.lean"
+    },
+    "PrimeAwayRing": {
+      "imports": [
+        "NoethPoly"
+      ],
+      "sha256": "99d53b32bea3deb6ec9077359f1a3ce8fe9ddbfa72a6ab9a53c21d75c3e20f23",
+      "source": "lean/PrimeAwayRing.lean"
+    },
+    "PrimeBoard": {
+      "imports": [
+        "PrimeBoardDimension"
+      ],
+      "sha256": "29341f79894a977dd66532173e06ff9365c0246a1024bf90244354f2d91d755b",
+      "source": "lean/PrimeBoard.lean"
+    },
+    "PrimeBoardDimension": {
+      "imports": [
+        "ConeFrame"
+      ],
+      "sha256": "ab44bffdff5834112ff59be3da9ee88cdd4460d32107f14b4b7e157209a0bdf0",
+      "source": "lean/PrimeBoardDimension.lean"
+    },
+    "PrimeCount": {
+      "imports": [
+        "CutHeight",
+        "PrimeAmbient",
+        "PrimeTogether"
+      ],
+      "sha256": "0059e2822ba1d90421ad06b2115da5eac2f8e662de1aac1a7e5f05e35900d0bb",
+      "source": "lean/PrimeCount.lean"
+    },
+    "PrimeCriterion": {
+      "imports": [
+        "PrimeBoard",
+        "PrincipalClear"
+      ],
+      "sha256": "680fafed6c165dadef1943a7984dd240b6e92eb220d937a9805ee5debe703c43",
+      "source": "lean/PrimeCriterion.lean"
+    },
+    "PrimeTogether": {
+      "imports": [
+        "PrimeCriterion"
+      ],
+      "sha256": "2cb5923856614f83a927f114e3b1bd7de872cf9d9b2fa44f9a335b08868596c3",
+      "source": "lean/PrimeTogether.lean"
+    },
+    "PrincipalClear": {
+      "imports": [
+        "NoethPoly"
+      ],
+      "sha256": "71e7abb7cad9c2d8e10104c0d8f54996a033dbed266ecc38ea15b99c4fbf886d",
+      "source": "lean/PrincipalClear.lean"
+    },
+    "RaBase": {
+      "imports": [
+        "JnReciprocityBase",
+        "StFacesCenter"
+      ],
+      "sha256": "3edd45aaa4f5c49b9d3ffe96d9e0487238808b3e68c8ce0d444dcaa13c54013b",
+      "source": "lean/RaBase.lean"
+    },
+    "RaColumns": {
+      "imports": [
+        "RaFraction",
+        "RaStable"
+      ],
+      "sha256": "4400542f45f22512d34ea13b0308b970c0aabef4c01da6e00e56e56db9d5c11c",
+      "source": "lean/RaColumns.lean"
+    },
+    "RaDirections": {
+      "imports": [
+        "RaGrid",
+        "RjRows"
+      ],
+      "sha256": "433cb536cb29592883b4f34d55607a20326bad0d0170563f7e04432008345b10",
+      "source": "lean/RaDirections.lean"
+    },
+    "RaFlip": {
+      "imports": [
+        "PersBase",
+        "Mathlib.Algebra.Polynomial.Bivariate"
+      ],
+      "sha256": "f1a678b37875b1fdaf22337319c24b7a5c8ea57228bde6bf5bf59ebd98394e73",
+      "source": "lean/RaFlip.lean"
+    },
+    "RaFraction": {
+      "imports": [
+        "RaBase",
+        "RaFlip"
+      ],
+      "sha256": "e7ec659794239ca37e3522c3370fb1d6b04520147c1f530f308225344ecf4b2a",
+      "source": "lean/RaFraction.lean"
+    },
+    "RaGrid": {
+      "imports": [
+        "RaBase",
+        "Mathlib.Data.Finsupp.Multiset",
+        "Mathlib.Data.Sym.Card",
+        "Mathlib.Combinatorics.Nullstellensatz",
+        "Mathlib.RingTheory.PowerSeries.WellKnown"
+      ],
+      "sha256": "aa2bea3fcbdc822adc4b534a9986430bc90874bec4dccefa78f0e46badccd4a1",
+      "source": "lean/RaGrid.lean"
+    },
+    "RaJoin": {
+      "imports": [
+        "RdBin",
+        "RjSign",
+        "RjRelative"
+      ],
+      "sha256": "474ccde8c9c5892040fedda2a278c071bb8292d10e522136600765c626f1fe27",
+      "source": "lean/RaJoin.lean"
+    },
+    "RaReciprocity": {
+      "imports": [
+        "RaJoin",
+        "TorusCore"
+      ],
+      "sha256": "ec70d6b0b0f8a8ec757ae23f34698a8156df913873b7da7bffe3818f603a0fb4",
+      "source": "lean/RaReciprocity.lean"
+    },
+    "RaStable": {
+      "imports": [
+        "RaDirections"
+      ],
+      "sha256": "dbd18a899dd80ddfb163b54eb2abda43df44bcce1d731303606a8a2c777f54b9",
+      "source": "lean/RaStable.lean"
+    },
+    "RaSupply": {
+      "imports": [
+        "RaReciprocity",
+        "RsReflect"
+      ],
+      "sha256": "e423456ab15edf4ea21fa683ebd48c12774dbe3235cc3166396fe5ffb810f697",
+      "source": "lean/RaSupply.lean"
+    },
+    "RdBin": {
+      "imports": [
+        "PersFactors",
+        "RaFlip"
+      ],
+      "sha256": "7e87f942fe07d8ea3f29285c47c98377859821f862ab8e9d13e4c19c265df422",
+      "source": "lean/RdBin.lean"
+    },
+    "RdPairs": {
+      "imports": [
+        "RaFlip",
+        "StBlocks",
+        "StHullPacket"
+      ],
+      "sha256": "038231f379e19d1dce307185c6b2d0ba6c0612feada10f06a3ed107ab62be53a",
+      "source": "lean/RdPairs.lean"
+    },
+    "Realization": {
+      "imports": [
+        "HeightActual",
+        "Many",
+        "Moment"
+      ],
+      "sha256": "0a0f9f1d6c6cb5cbbe92c6170595971cd8ab28f65a18772bf1351aa063a87c45",
+      "source": "lean/Realization.lean"
+    },
+    "RecDiff": {
+      "imports": [
+        "ShortBoundary"
+      ],
+      "sha256": "cee334035bac9577c7248d07f69e631e74c73ddeb6152187e3c4c6d2f7c7f5b9",
+      "source": "lean/RecDiff.lean"
+    },
+    "ReeveFormal": {
+      "imports": [
+        "ReeveFormalBase"
+      ],
+      "sha256": "77d0e3e63bf60eee914d6657e004e73354c43a4345aedeb8d313a0d1caa0e13c",
+      "source": "lean/ReeveFormal.lean"
+    },
+    "ReeveFormalBase": {
+      "imports": [
+        "Mathlib"
+      ],
+      "sha256": "e8f7637c575d17e09fed4571cb655e7b5f9b39e9e60077cfc7f580b9776bd028",
+      "source": "lean/ReeveFormalBase.lean"
+    },
+    "Referee": {
+      "imports": [
+        "JnFanGeoSwap",
+        "JpRegular"
+      ],
+      "sha256": "710b53ac1851b3b9ba5a1a0ac1b39684de6d7ea02d62ff487f52e20c57d9301b",
+      "source": "lean/Referee.lean"
+    },
+    "RfGeneration": {
+      "imports": [
+        "RhRank",
+        "RhSample",
+        "RuPieces"
+      ],
+      "sha256": "76a923674c7db1c8808db68074ca0f2a07ca014102f3b98e93ac0a9ee44c6143",
+      "source": "lean/RfGeneration.lean"
+    },
+    "RgAll": {
+      "imports": [
+        "RgPeriodic"
+      ],
+      "sha256": "5049c3c355e5fbec320436b6bfd4e23761ce92f314003313dd2c03d04ebe65fa",
+      "source": "lean/RgAll.lean"
+    },
+    "RgPeriodic": {
+      "imports": [
+        "RwBoundary"
+      ],
+      "sha256": "d1e5a339b3bf0729c49579991f7264aedbb998f06f7b8cc9985dcbf6754f39be",
+      "source": "lean/RgPeriodic.lean"
+    },
+    "RhDirect": {
+      "imports": [
+        "RhMoments",
+        "Mathlib.RingTheory.Adjoin.FG",
+        "Mathlib.Algebra.Polynomial.AlgebraMap"
+      ],
+      "sha256": "dab36a5cd0c68fff5e384939c3da48e2a24d24c28801b4692fd6fb7c1826e2c1",
+      "source": "lean/RhDirect.lean"
+    },
+    "RhFace": {
+      "imports": [
+        "RhFaceMaps"
+      ],
+      "sha256": "b6de9ac9af0a6304a0c29fbaa587227a5b48da62266150dcd2d5616edcafe174",
+      "source": "lean/RhFace.lean"
+    },
+    "RhFaceCount": {
+      "imports": [
+        "RhFaceOld"
+      ],
+      "sha256": "56e501a917bbccd13619adbb1ace23bcc477787558ab74680157226ed86f964c",
+      "source": "lean/RhFaceCount.lean"
+    },
+    "RhFaceMaps": {
+      "imports": [
+        "RhFacePair"
+      ],
+      "sha256": "7219c31ece0f8aee36c5f5a9f2eb8c9f109217cc1256b247ff46027cfad196d7",
+      "source": "lean/RhFaceMaps.lean"
+    },
+    "RhFaceOld": {
+      "imports": [
+        "RhFace"
+      ],
+      "sha256": "480e7d7f535b1a794aa94c1c52834fdcff6f04ab9a39e48e380d0be326796957",
+      "source": "lean/RhFaceOld.lean"
+    },
+    "RhFacePair": {
+      "imports": [
+        "RwCount"
+      ],
+      "sha256": "24bb3cdaa5ab37314127b03e696e594d896816227f6353bc4b4e2965b2d0eaf1",
+      "source": "lean/RhFacePair.lean"
+    },
+    "RhFaceTarget": {
+      "imports": [
+        "RhFaceCount"
+      ],
+      "sha256": "281c8f440ea4bdb5d6ea7619a0a8b3fce154d9ced19c0288b37ae845c06913ce",
+      "source": "lean/RhFaceTarget.lean"
+    },
+    "RhMoments": {
+      "imports": [
+        "GradedCore",
+        "Mathlib.LinearAlgebra.Basis.VectorSpace",
+        "Mathlib.Data.Finsupp.Antidiagonal",
+        "Mathlib.Data.Nat.Choose.Sum",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sha256": "5820e74013d5d9de8f0a61cf9ad955cf9a9d8b5efbbdffde3b1ab3203bff5b8f",
+      "source": "lean/RhMoments.lean"
+    },
+    "RhProduct": {
+      "imports": [
+        "RhDirect",
+        "RhSeed"
+      ],
+      "sha256": "cdaa82afdcd61d07d25d58b991784bc576d37b0e1c7e0c9ba3b4c86d724a0d61",
+      "source": "lean/RhProduct.lean"
+    },
+    "RhRank": {
+      "imports": [
+        "RhProduct",
+        "Mathlib.RingTheory.MvPolynomial.Basic"
+      ],
+      "sha256": "83ca82f695a95932469cf9b9d7ff59364396fa5ed010a50a743b9f262a27aab4",
+      "source": "lean/RhRank.lean"
+    },
+    "RhSample": {
+      "imports": [
+        "RhProduct"
+      ],
+      "sha256": "f25d8ca86c3fbe56b61b439074f7d33f5cec6bce44eebc02b7018b2bd5055882",
+      "source": "lean/RhSample.lean"
+    },
+    "RhSeed": {
+      "imports": [
+        "RaBase",
+        "Mathlib.RingTheory.Adjoin.FG",
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+        "Mathlib.Algebra.Polynomial.AlgebraMap"
+      ],
+      "sha256": "835c2a30a4c1b03a72919ab5b903579d38c4394ec7cd20870ef380212c0f76ed",
+      "source": "lean/RhSeed.lean"
+    },
+    "RjRank": {
+      "imports": [
+        "RaBase"
+      ],
+      "sha256": "1286f6192586e7a4bb380ea2a285cac6f8a7e5e511b1eb70c1cf72398a105f49",
+      "source": "lean/RjRank.lean"
+    },
+    "RjReciprocal": {
+      "imports": [
+        "RaReciprocity",
+        "RsRegular"
+      ],
+      "sha256": "742cf33079f0e524b8c98ccec12b06a50a22a060f641d12764b7e33640bee8be",
+      "source": "lean/RjReciprocal.lean"
+    },
+    "RjRelative": {
+      "imports": [
+        "RjRelativeLine",
+        "RjRows"
+      ],
+      "sha256": "19426c883e349c6a21e907d050d2e5ea8c2c3bd09d5aaa8d7293d2f201737789",
+      "source": "lean/RjRelative.lean"
+    },
+    "RjRelativeLine": {
+      "imports": [
+        "Mathlib.Analysis.Convex.Intrinsic"
+      ],
+      "sha256": "aa24776b45ec631e404641205a6eea49e4001cca0dbf53546ef04b195c360a3e",
+      "source": "lean/RjRelativeLine.lean"
+    },
+    "RjRows": {
+      "imports": [
+        "RjRank"
+      ],
+      "sha256": "234f32ee3794e83f5c0d1372b4e680d0f112b9e93a99746442c2c48627d8fd52",
+      "source": "lean/RjRows.lean"
+    },
+    "RjSign": {
+      "imports": [
+        "RaColumns",
+        "Referee"
+      ],
+      "sha256": "17970fef5991946924b7a1d37e36e1f60f69a7f18f5d868b6d9f0b741d2ea360",
+      "source": "lean/RjSign.lean"
+    },
+    "RkBottom": {
+      "imports": [
+        "RlBasis"
+      ],
+      "sha256": "5ed1d843568d241a3932f869a34bc80c3276a80dcc5e92a4dd6077b26290f63b",
+      "source": "lean/RkBottom.lean"
+    },
+    "RlBasis": {
+      "imports": [
+        "RhFaceTarget",
+        "RlCount",
+        "RlSeparate"
+      ],
+      "sha256": "9d328ca93ae59561dca7d7cbe2e6600e0f23c2b1cf540c217b0a014bfa12782e",
+      "source": "lean/RlBasis.lean"
+    },
+    "RlCount": {
+      "imports": [
+        "RlFlag"
+      ],
+      "sha256": "1644b1e05e22cf51ad9f9a18612ea177f1477aef6c2a265ed9215fa6b60c684a",
+      "source": "lean/RlCount.lean"
+    },
+    "RlFlag": {
+      "imports": [
+        "RwCount"
+      ],
+      "sha256": "abf42c2832ad5aa9e868f53cb72855928b1e4fc530d45b04b4f9925563519d87",
+      "source": "lean/RlFlag.lean"
+    },
+    "RlSeparate": {
+      "imports": [
+        "RgAll",
+        "RhFace"
+      ],
+      "sha256": "97d11657c10cc6b1329fd37c77b9b2327fe5e3ca04de474e0e8d08cc09885b38",
+      "source": "lean/RlSeparate.lean"
+    },
+    "RsReflect": {
+      "imports": [
+        "RdPairs",
+        "RjRows",
+        "RsRegular"
+      ],
+      "sha256": "286988185eea9ce4e28d4aa89c95568df50d2ae96cf3f8a8d9db334a8c3dd6da",
+      "source": "lean/RsReflect.lean"
+    },
+    "RsRegular": {
+      "imports": [
+        "JpRegular"
+      ],
+      "sha256": "021ca8430f13cd1fc86b2a02a463c9f8950572625671a435239fdc1d85060092",
+      "source": "lean/RsRegular.lean"
+    },
+    "RuFresh": {
+      "imports": [
+        "RhRank",
+        "RhSample",
+        "RuPieces"
+      ],
+      "sha256": "d9a4f854bd225d0d58e244184e2cc2f20071add2db5032cca9743a02fa5023d9",
+      "source": "lean/RuFresh.lean"
+    },
+    "RuPieces": {
+      "imports": [
+        "RhSeed"
+      ],
+      "sha256": "be51f776f6cab1f38537b5b81e52a8e838ee4817af2b02b8bb0e7cbf39845f3e",
+      "source": "lean/RuPieces.lean"
+    },
+    "RvSplitOne": {
+      "imports": [
+        "GradedCore",
+        "RaSupply",
+        "RjReciprocal",
+        "RfGeneration",
+        "RuFresh"
+      ],
+      "sha256": "0762573bb0bb6b9fddf79716d4cf3a38716f5fd2ffee4eeb8aa41b5386f45665",
+      "source": "lean/RvSplitOne.lean"
+    },
+    "RwBoundary": {
+      "imports": [
+        "RvSplitOne",
+        "RwCount"
+      ],
+      "sha256": "07e4b716215b99751ea0c6dbf46617c6360ba481d39caf3ea00d22f475c1cb09",
+      "source": "lean/RwBoundary.lean"
+    },
+    "RwCount": {
+      "imports": [
+        "GradedCore",
+        "RaSupply",
+        "RjReciprocal",
+        "RfGeneration",
+        "RuFresh"
+      ],
+      "sha256": "f4d0673724bf80ebb6c326adccad40e0005b855aa86fd66b59a726b61408a672",
+      "source": "lean/RwCount.lean"
+    },
+    "Separated": {
+      "imports": [
+        "RecDiff",
+        "ShortReader",
+        "Steps"
+      ],
+      "sha256": "b6fddccdd886eaf635156f98887d79aca098efe0162fff0676ff1eedc84bb3ca",
+      "source": "lean/Separated.lean"
+    },
+    "SharpPair": {
+      "imports": [
+        "Realization"
+      ],
+      "sha256": "9297423a36247f065e08674a22ad6fceaffc5bf86da555957a7221b0b922e210",
+      "source": "lean/SharpPair.lean"
+    },
+    "ShortBoundary": {
+      "imports": [
+        "WgFinal"
+      ],
+      "sha256": "845a363f4b5559aa9bb81b64e1a9453f1d91af61e7cf08e78e4256f6f9429dad",
+      "source": "lean/ShortBoundary.lean"
+    },
+    "ShortFit": {
+      "imports": [
+        "ShortBoundary"
+      ],
+      "sha256": "2c8b794d7694d9b9dc07d35b1c6c9562bb429e5e2fed9030d38ce6729b4536b8",
+      "source": "lean/ShortFit.lean"
+    },
+    "ShortReader": {
+      "imports": [
+        "ShortFit"
+      ],
+      "sha256": "14a0ced913d48c15c7246964c32d4cc6df65899b9d8c1dbe69c1dbc20a23be90",
+      "source": "lean/ShortReader.lean"
+    },
+    "Sign": {
+      "imports": [
+        "Literal"
+      ],
+      "sha256": "7231a7f3ca49bd0851972f55aad94adee1603a5e20afe255b909f901dbcd7cbd",
+      "source": "lean/Sign.lean"
+    },
+    "SignedLevels": {
+      "imports": [
+        "ZjWalls",
+        "DhLaw"
+      ],
+      "sha256": "daf85cb23f70d8233341077ee78987f3174425a2cb59898440f7665b628a7218",
+      "source": "lean/SignedLevels.lean"
+    },
+    "SingleHeight": {
+      "imports": [
+        "CubeOrder",
+        "CubeSequence",
+        "NegativeRec",
+        "WmBound",
+        "Mathlib.Data.Nat.Log"
+      ],
+      "sha256": "7202e4a1d9f34ecb7d6bcf45414c311388a6f58dbe5f4e0324fe8bbe0762cfc0",
+      "source": "lean/SingleHeight.lean"
+    },
+    "SingleSize": {
+      "imports": [
+        "SingleHeight"
+      ],
+      "sha256": "88b21b3f7134aad210c3a51ef618b41983d73815285f43fc8ed563d6d08cc157",
+      "source": "lean/SingleSize.lean"
+    },
+    "StBlocks": {
+      "imports": [
+        "PersTriangleSeries",
+        "StIntrinsic",
+        "StRefute"
+      ],
+      "sha256": "be97b31d3fa592014b1792952af82c44cdc5fd498b3f5cf90ffd4954167c907a",
+      "source": "lean/StBlocks.lean"
+    },
+    "StFacesBase": {
+      "imports": [
+        "PersTriangleSeries",
+        "StHullPacket",
+        "StIntrinsic",
+        "StRefute"
+      ],
+      "sha256": "d86292a8476583c51853680c45ca7056c27116acd45487b200f2f46d1da1b17a",
+      "source": "lean/StFacesBase.lean"
+    },
+    "StFacesCenter": {
+      "imports": [
+        "StFacesBase"
+      ],
+      "sha256": "57232c3f1387754d2514010abbfd4bde58be12702dcced051089d1bdc16fe2b1",
+      "source": "lean/StFacesCenter.lean"
+    },
+    "StHullPacket": {
+      "imports": [
+        "PersDimBasis",
+        "PersJoin"
+      ],
+      "sha256": "0ac24c3dbf00e44c8306ea71a136442c7b1093c46702777bef5020c85f5749ab",
+      "source": "lean/StHullPacket.lean"
+    },
+    "StIntrinsic": {
+      "imports": [
+        "PersDimBasis",
+        "Mathlib.LinearAlgebra.Dual.Lemmas"
+      ],
+      "sha256": "8107667383e93abce3d03c21f9c94d69e3a821085dd5a33fb42666bd616017eb",
+      "source": "lean/StIntrinsic.lean"
+    },
+    "StRefute": {
+      "imports": [
+        "PersMinima",
+        "Mathlib.Combinatorics.Nullstellensatz"
+      ],
+      "sha256": "051b594a9d431b27970d495c5c6408694eb0f33e79aa4240b4804a65bdada27a",
+      "source": "lean/StRefute.lean"
+    },
+    "Steps": {
+      "imports": [
+        "Poles",
+        "ZeroRows"
+      ],
+      "sha256": "2806b83bff83dc9eea453ef900b46040f58910867aba3298d0436b2bcc51d4e7",
+      "source": "lean/Steps.lean"
+    },
+    "Symmetric": {
+      "imports": [
+        "Sign"
+      ],
+      "sha256": "15444181be1a625cb6495b28f3fbfd95b420e53009870b87f7897f86a898aefe",
+      "source": "lean/Symmetric.lean"
+    },
+    "TorusCore": {
+      "imports": [
+        "PersBase"
+      ],
+      "sha256": "c44b6a82f07daa5410f194c5d6ed6c8fa058e175fd55635431f0f3a599c0130b",
+      "source": "lean/TorusCore.lean"
+    },
+    "UaBody": {
+      "imports": [
+        "UaHit"
+      ],
+      "sha256": "061b176ea87586fee8206d86bd4a47f095c4e4e5adaa3e5719f7255bd0a3efa3",
+      "source": "lean/UaBody.lean"
+    },
+    "UaData": {
+      "imports": [
+        "XcRows",
+        "YnSchedule"
+      ],
+      "sha256": "f5a27307b904a21ab3846d3de60703752c5c294ac010517a06ff1a94688387ea",
+      "source": "lean/UaData.lean"
+    },
+    "UaDual": {
+      "imports": [
+        "RkBottom"
+      ],
+      "sha256": "f5d80cf70984425d3075c6f21acfc3af18bd3cf655926775e61844d015736dce",
+      "source": "lean/UaDual.lean"
+    },
+    "UaForms": {
+      "imports": [
+        "UaBody",
+        "UbBill"
+      ],
+      "sha256": "b997273775498d47e83c7d635917d69493ff53cdfc9a86cc7222a5399721f42f",
+      "source": "lean/UaForms.lean"
+    },
+    "UaHit": {
+      "imports": [
+        "UaData"
+      ],
+      "sha256": "ce71396d90b298f2883e84fee06b98418d1307882b62c4c79085797eb6c5f86a",
+      "source": "lean/UaHit.lean"
+    },
+    "UaKill": {
+      "imports": [
+        "UaDual"
+      ],
+      "sha256": "384a27e87c71c3d751e8dfc0db08db66c90902d02ac128aaef8cba0b60ff776e",
+      "source": "lean/UaKill.lean"
+    },
+    "UbBill": {
+      "imports": [
+        "UaData"
+      ],
+      "sha256": "aa112890aea77d10a9baeaad5fc8a4bfc96dc2b5446f7e4e4a1c69da0528e721",
+      "source": "lean/UbBill.lean"
+    },
+    "UbCoins": {
+      "imports": [
+        "UaData"
+      ],
+      "sha256": "8ad3fd055bf38aa7d4bf1981b473d99e850357296649792ce508095b3e3699f5",
+      "source": "lean/UbCoins.lean"
+    },
+    "UbCriterion": {
+      "imports": [
+        "UaDual"
+      ],
+      "sha256": "87ee2db8bf62160ca739df6eaf3e42a86e4d9ea28bf646e45de475d29ba6f52c",
+      "source": "lean/UbCriterion.lean"
+    },
+    "UbDigits": {
+      "imports": [
+        "UaHit",
+        "UbBill",
+        "UbCoins"
+      ],
+      "sha256": "3c9707f78b7f077a0b3851aa7d9c7a0b052c271a96b3b8fac8f5797527f7a811",
+      "source": "lean/UbDigits.lean"
+    },
+    "UbFinal": {
+      "imports": [
+        "UbDigits",
+        "UbRaw"
+      ],
+      "sha256": "256a19991ad40d41f224b19519b0729a807e44b631349746e00722c80f13bf79",
+      "source": "lean/UbFinal.lean"
+    },
+    "UbGroup": {
+      "imports": [
+        "UbCoins"
+      ],
+      "sha256": "be8e2b80beaeee9bfe12194c56c6b2844214ce5e0324984fa5ee7162c3eff814",
+      "source": "lean/UbGroup.lean"
+    },
+    "UbRaw": {
+      "imports": [
+        "UbGroup"
+      ],
+      "sha256": "2c0186b613a18829a98da3842cb8a41951ae99d253852e0ca77f396eeb5941ca",
+      "source": "lean/UbRaw.lean"
+    },
+    "UbSpan": {
+      "imports": [
+        "UaKill"
+      ],
+      "sha256": "9c08c1eec69e2a7d7de17865f44fc0298582a9340da7ee330a57e5ec19327c15",
+      "source": "lean/UbSpan.lean"
+    },
+    "UcAtoms": {
+      "imports": [
+        "UbBill",
+        "UcGeometry"
+      ],
+      "sha256": "9581a34ab68e02d4ae288e97293aec68fda8afca693682d2db49b526ac4e5d95",
+      "source": "lean/UcAtoms.lean"
+    },
+    "UcCost": {
+      "imports": [
+        "UaBody"
+      ],
+      "sha256": "b395c0a39d61d34c1087e7e70d3b3d3cbd87852590aaed6e3982387e0cdb0e25",
+      "source": "lean/UcCost.lean"
+    },
+    "UcFinal": {
+      "imports": [
+        "UbRaw",
+        "UcGather"
+      ],
+      "sha256": "a47d775e3955d2af920067960ae3e55834accc68bbf458d636e9ac0ec49940c8",
+      "source": "lean/UcFinal.lean"
+    },
+    "UcGather": {
+      "imports": [
+        "UcAtoms"
+      ],
+      "sha256": "278db9bf9e5745e0d3d7577a9c434641588541a5065e15a3613f7442b666fd8e",
+      "source": "lean/UcGather.lean"
+    },
+    "UcGeometry": {
+      "imports": [
+        "UcWalls"
+      ],
+      "sha256": "a07f8db046a6642f4c9bd666c17c0a13ce4a3328099e67623bee5260a258349f",
+      "source": "lean/UcGeometry.lean"
+    },
+    "UcRow": {
+      "imports": [
+        "UaDual"
+      ],
+      "sha256": "04856662e4f5b791762f344ab1da77bf1546072114bd61d19894f7c5a6958d37",
+      "source": "lean/UcRow.lean"
+    },
+    "UcWalls": {
+      "imports": [
+        "UcCost"
+      ],
+      "sha256": "4b06eddc04ac61db0350837bc49aafd78de6a19e4bd000c4eec02604b8317dc7",
+      "source": "lean/UcWalls.lean"
+    },
+    "UeBox": {
+      "imports": [
+        "UeRows"
+      ],
+      "sha256": "f9db5476f4ae3de1afb4785416f0358e0fb2a8f23b2cc3480f763cd6eda8ec7e",
+      "source": "lean/UeBox.lean"
+    },
+    "UeEnd": {
+      "imports": [
+        "UeSplit"
+      ],
+      "sha256": "0645ecdc8fc497d247c99a420fcd41aae74fcd79772b6b70acac5cef3e3a3f6d",
+      "source": "lean/UeEnd.lean"
+    },
+    "UeFinal": {
+      "imports": [
+        "UcFinal",
+        "UeTop"
+      ],
+      "sha256": "345701fcf31b8a7851ee26a0a8a2ff3ebcf302e477cc85e352bc39834b3a2c47",
+      "source": "lean/UeFinal.lean"
+    },
+    "UeRows": {
+      "imports": [
+        "UaForms",
+        "UcGeometry"
+      ],
+      "sha256": "9c1f2c39f0304f7aa6eadf1586982d5a74d6ff2bcc13cae1c424afb453b24848",
+      "source": "lean/UeRows.lean"
+    },
+    "UeSplit": {
+      "imports": [
+        "UeBox"
+      ],
+      "sha256": "6fde41a185dc9caec11362cfc4ef81c41dc00e5715cb2a1620320f8531278d7d",
+      "source": "lean/UeSplit.lean"
+    },
+    "UeTop": {
+      "imports": [
+        "UeEnd"
+      ],
+      "sha256": "8d4a6d3449fce75f279ab917291a1f692ba939d24d0b07cfa10b6dbd9021e427",
+      "source": "lean/UeTop.lean"
+    },
+    "UfBase": {
+      "imports": [
+        "UaForms",
+        "UbFinal"
+      ],
+      "sha256": "71d8da64cc2eaa0c16e1865918ff5e9e4ca2ea1f285d7831497409d43ff32c91",
+      "source": "lean/UfBase.lean"
+    },
+    "UfBroken": {
+      "imports": [
+        "UfBase"
+      ],
+      "sha256": "13780bf94f6d0c9861ae520d4879c3da05ed9c72a414b6fd3466cbd6c6cf3110",
+      "source": "lean/UfBroken.lean"
+    },
+    "UfExact": {
+      "imports": [
+        "UfBroken"
+      ],
+      "sha256": "5a14b5c851da1269b9edc852c0f8170de5cea3292f8c35a3453e778504050eef",
+      "source": "lean/UfExact.lean"
+    },
+    "UfFinal": {
+      "imports": [
+        "UfExact"
+      ],
+      "sha256": "4412e59f547e143d2e3e9900ab956cdf19319609528085f17a77e68201e95af2",
+      "source": "lean/UfFinal.lean"
+    },
+    "UgDraw": {
+      "imports": [
+        "UgShape"
+      ],
+      "sha256": "80e8bba66ccc0385c00d984596a81d0fa32eb3a3f280bdf3b34403d8bceb7119",
+      "source": "lean/UgDraw.lean"
+    },
+    "UgGrid": {
+      "imports": [
+        "UgSites"
+      ],
+      "sha256": "df2df3e6f98c8cc5fadffe6aa1e12080bba4d0fa2b0b15f76c6a4213d4d53006",
+      "source": "lean/UgGrid.lean"
+    },
+    "UgMono": {
+      "imports": [
+        "UgShrink"
+      ],
+      "sha256": "97fbe136060b42506d3c82c20e19316a40a38225d162b89d3aa8c4a8c998ddc6",
+      "source": "lean/UgMono.lean"
+    },
+    "UgQuot": {
+      "imports": [
+        "UgRank"
+      ],
+      "sha256": "3e554a3fb945043cf5446fdbc84a48bc43a788d86b5ef94490ccd8c4eaa6a640",
+      "source": "lean/UgQuot.lean"
+    },
+    "UgRank": {
+      "imports": [
+        "UgMono"
+      ],
+      "sha256": "db3f4df6c764976f6346ab918522fda01909c2e175805a304cd48de6f52ae386",
+      "source": "lean/UgRank.lean"
+    },
+    "UgShape": {
+      "imports": [
+        "UaForms",
+        "UcGeometry"
+      ],
+      "sha256": "e831cc3120f76b35eb6dd74a7743ec5d230aa269faf69326f9d74d0242ccfcdb",
+      "source": "lean/UgShape.lean"
+    },
+    "UgShrink": {
+      "imports": [
+        "UgSpot"
+      ],
+      "sha256": "a4c614831a534aacf730ccac66a6496c61843f70d749cae9dcfd29fc6cdb0d4c",
+      "source": "lean/UgShrink.lean"
+    },
+    "UgSites": {
+      "imports": [
+        "UgDraw"
+      ],
+      "sha256": "fcb549d926f534bfe153d142576b0b191e987dbdcc8e74e72a6d734dd372a0d7",
+      "source": "lean/UgSites.lean"
+    },
+    "UgSpot": {
+      "imports": [
+        "UgGrid"
+      ],
+      "sha256": "dc237d4e4c2098a4a8e301f5c1db7d53d3252ea3f69e55901dd37598160f16aa",
+      "source": "lean/UgSpot.lean"
+    },
+    "UhFinal": {
+      "imports": [
+        "UfFinal",
+        "UgQuot",
+        "UhTrade"
+      ],
+      "sha256": "27548445fc80bc0eefac6ef482889ce6d61a7e87ce94e6ad73696b5a0770775b",
+      "source": "lean/UhFinal.lean"
+    },
+    "UhTrade": {
+      "imports": [
+        "UeFinal",
+        "UgRank"
+      ],
+      "sha256": "67a14ae267e84a7639d1b3bc6dafbdf7a779079a89bf71a9783a40da88c4284f",
+      "source": "lean/UhTrade.lean"
+    },
+    "UiAdd": {
+      "imports": [
+        "UiSection"
+      ],
+      "sha256": "770720f759da58a8ed4899969b8d4a5e1bf03f844defdc254d60cb1bdd3644d4",
+      "source": "lean/UiAdd.lean"
+    },
+    "UiFlip": {
+      "imports": [
+        "GradedCore",
+        "RaSupply",
+        "RjReciprocal",
+        "RfGeneration"
+      ],
+      "sha256": "49b95bbea7ff307c464a33c9ed549f771a0564ca50142a2a1db0b05fc14ee602",
+      "source": "lean/UiFlip.lean"
+    },
+    "UiSection": {
+      "imports": [
+        "RkBottom",
+        "UiFlip"
+      ],
+      "sha256": "485d96e2c5b2312d954b9bcab886094d8865acc306b5bb175aea8debf18f7e59",
+      "source": "lean/UiSection.lean"
+    },
+    "UjCut": {
+      "imports": [
+        "UiSection"
+      ],
+      "sha256": "f53c380e777db22af5028c1ddca4b171c2e4bf911fcc0a0926311404c88f4e91",
+      "source": "lean/UjCut.lean"
+    },
+    "UjFill": {
+      "imports": [
+        "UjSlots"
+      ],
+      "sha256": "8fc85092c67c50b204623fb5327fdc14e257ca4ad8f2b3ba75b27b788114da30",
+      "source": "lean/UjFill.lean"
+    },
+    "UjFinal": {
+      "imports": [
+        "UjFill"
+      ],
+      "sha256": "945b979c399629f78c004c081e42341f99acb28b2d960ec65278a687005ff968",
+      "source": "lean/UjFinal.lean"
+    },
+    "UjGrowth": {
+      "imports": [
+        "UjRange"
+      ],
+      "sha256": "1477d7386913397f0dfa8a2ed5b7c97e1ff072cf757990145ee44a097552d4b7",
+      "source": "lean/UjGrowth.lean"
+    },
+    "UjRange": {
+      "imports": [
+        "UaData"
+      ],
+      "sha256": "e40b0859849094bb2baa6fb4364eb2824e6eb36f4c0c3a13b0f3aefd43137b99",
+      "source": "lean/UjRange.lean"
+    },
+    "UjRoom": {
+      "imports": [
+        "UjScale"
+      ],
+      "sha256": "08948916bb50e28189fff315e5dc888b1a56539b8a87e728120ea2bc9c835ab4",
+      "source": "lean/UjRoom.lean"
+    },
+    "UjScale": {
+      "imports": [
+        "UjGrowth"
+      ],
+      "sha256": "7155bcbc0b89476e7b98f231cfa7d7a3749193038532f2f54af40a43b2f9ad1a",
+      "source": "lean/UjScale.lean"
+    },
+    "UjSlots": {
+      "imports": [
+        "UjRoom"
+      ],
+      "sha256": "1d4d6a875fd94b7d9c0bb79ef4f8fe38a49b1cd78b1fff0dd1afa6731812f82e",
+      "source": "lean/UjSlots.lean"
+    },
+    "UkActions": {
+      "imports": [
+        "UkBase"
+      ],
+      "sha256": "db13bf4ddcde299d3aa8f6f61f25361cc04ac595d7ce59d2bbfd13cfe05de158",
+      "source": "lean/UkActions.lean"
+    },
+    "UkAlphabet": {
+      "imports": [
+        "UaData"
+      ],
+      "sha256": "7c9762014d86331fe86610762bb64604a5401e7a6c80dfb324589ee32524ff9e",
+      "source": "lean/UkAlphabet.lean"
+    },
+    "UkBase": {
+      "imports": [
+        "UkAlphabet"
+      ],
+      "sha256": "73c844f1c0d41bc05b919ba49b0ecb84304251177df2faeb59972fd7ae28e95e",
+      "source": "lean/UkBase.lean"
+    },
+    "UkJet": {
+      "imports": [
+        "UkActions"
+      ],
+      "sha256": "7d97ffe6d93bed5be863a3d24d0af13493afa01e93d69bf706f24d05fc69292d",
+      "source": "lean/UkJet.lean"
+    },
+    "UkLow": {
+      "imports": [
+        "UkMix",
+        "UkOrder"
+      ],
+      "sha256": "2cd8f07ecf3c2dbb89a1de544b533b59d057e7f630049be854b9acf105cf7775",
+      "source": "lean/UkLow.lean"
+    },
+    "UkMix": {
+      "imports": [
+        "UkSpace"
+      ],
+      "sha256": "6e28ea45780daaefe3cdec82791e71fea883b1feedd92a771b688f8fb371b95f",
+      "source": "lean/UkMix.lean"
+    },
+    "UkNormals": {
+      "imports": [
+        "UkActions",
+        "UkOrder"
+      ],
+      "sha256": "486dc49d8153b44710b716367a51e74dab1abd5e2e3e418cfc8fc246a79710ac",
+      "source": "lean/UkNormals.lean"
+    },
+    "UkOrder": {
+      "imports": [
+        "UkBase"
+      ],
+      "sha256": "5f45aec79f8f7e40b31b08cd29d7495c4b592e9d4005fc98a98c278ee826535e",
+      "source": "lean/UkOrder.lean"
+    },
+    "UkSpace": {
+      "imports": [
+        "UpFits"
+      ],
+      "sha256": "670c204705e5861a6a397e3f993365a64e5180e24d75b9f7e168e5bd0f73e26b",
+      "source": "lean/UkSpace.lean"
+    },
+    "UlBox": {
+      "imports": [
+        "UaForms",
+        "UlLanes"
+      ],
+      "sha256": "c203d92975d31d3c5b2a5f1802fa8cf5e95656373afb0c2a36edbf9834588af0",
+      "source": "lean/UlBox.lean"
+    },
+    "UlBuild": {
+      "imports": [
+        "UkAlphabet"
+      ],
+      "sha256": "fd19227020390a8568e2848a44fb5b68245c57cb813c3720f1069187fdfc7ad3",
+      "source": "lean/UlBuild.lean"
+    },
+    "UlCut": {
+      "imports": [
+        "UkBase"
+      ],
+      "sha256": "049371ed40a302752fcef5967948f798340aff49ace48bf276fd49811b5c2c7e",
+      "source": "lean/UlCut.lean"
+    },
+    "UlLanes": {
+      "imports": [
+        "UbBill",
+        "UlCut",
+        "UlLetters"
+      ],
+      "sha256": "cdcc0e43167cbc0a3f8ac7b2a51956ce965471c47a541aa76abd1f62508d703e",
+      "source": "lean/UlLanes.lean"
+    },
+    "UlLetters": {
+      "imports": [
+        "UkBase",
+        "UlBuild"
+      ],
+      "sha256": "e402c3b7b2681e1c4a592cbbfac9a394a7971fbf1272ff2dc90aa0c4bfe8a228",
+      "source": "lean/UlLetters.lean"
+    },
+    "UmFinal": {
+      "imports": [
+        "UfFinal",
+        "UgQuot",
+        "UmTail"
+      ],
+      "sha256": "3a4fb455cab71f2a8136a211438ad42a337805364be27fffcfc618b7f8d3ee3f",
+      "source": "lean/UmFinal.lean"
+    },
+    "UmTail": {
+      "imports": [
+        "UlBox"
+      ],
+      "sha256": "da96cf334f054e1bb287838b1d66a8c1960f9bf62f23fcdaaa6039fdee7acdd7",
+      "source": "lean/UmTail.lean"
+    },
+    "UnAct": {
+      "imports": [
+        "UkMix",
+        "UnBlock"
+      ],
+      "sha256": "8dcd09faf65763dfdf7ca1053c1b8df77797f65ccb714982b635250df6096561",
+      "source": "lean/UnAct.lean"
+    },
+    "UnBlock": {
+      "imports": [
+        "UkActions"
+      ],
+      "sha256": "1ee68e191cc732bc4f24f979ff5a2d939130baf864c738f2fa003c4ccb837b60",
+      "source": "lean/UnBlock.lean"
+    },
+    "UnDegree": {
+      "imports": [
+        "UnAct"
+      ],
+      "sha256": "b78fd6eedaef8010b2971b1a7ab775562900bcd369b42980836f9fea7dc6eeff",
+      "source": "lean/UnDegree.lean"
+    },
+    "UnFinal": {
+      "imports": [
+        "UnRec"
+      ],
+      "sha256": "798f972c187222914f2491a7167bd77a282a29e8af6a70cf8813177e7b0284d8",
+      "source": "lean/UnFinal.lean"
+    },
+    "UnProduct": {
+      "imports": [
+        "UnDegree"
+      ],
+      "sha256": "de4ebf6787da723903e92cc56c0776918c683cb4dfffefb5b8b07e7859b7a4c2",
+      "source": "lean/UnProduct.lean"
+    },
+    "UnPull": {
+      "imports": [
+        "UnProduct"
+      ],
+      "sha256": "5dec5650dcd539abc34117e6b7e31fe3cd8f0bec0115dec1d2146dda4ee6b9c2",
+      "source": "lean/UnPull.lean"
+    },
+    "UnRec": {
+      "imports": [
+        "UnPull"
+      ],
+      "sha256": "c28162fad478e60464265bbb5c99f3547adad64487805ac9437da2df365e0ee6",
+      "source": "lean/UnRec.lean"
+    },
+    "Uniform": {
+      "imports": [
+        "UniformRows"
+      ],
+      "sha256": "818e031c81751b3d14c8937a4b9fdeabc41faea6b46fa4dc12ea6a672f2cf0ec",
+      "source": "lean/Uniform.lean"
+    },
+    "UniformCone": {
+      "imports": [
+        "UniformLattice",
+        "WmReadback"
+      ],
+      "sha256": "e1df34cbfe865c6873fb5cf0de68a930e07d7ccc35651a29f3cfe7851c589f65",
+      "source": "lean/UniformCone.lean"
+    },
+    "UniformCore": {
+      "imports": [
+        "WjFinal"
+      ],
+      "sha256": "7fedc71e27f279ed975592358433a0f74fa4603cff1deb29293cc5d9338d0bb0",
+      "source": "lean/UniformCore.lean"
+    },
+    "UniformGrades": {
+      "imports": [
+        "UniformMenu"
+      ],
+      "sha256": "babaffaf3dfa7a120e7f361a8d0d076731aa50ccbdbcf7b3c1da5ea10f05cd7e",
+      "source": "lean/UniformGrades.lean"
+    },
+    "UniformGroup": {
+      "imports": [
+        "UniformLow"
+      ],
+      "sha256": "fe25d65b142cba6b36730e9e807810e3cc00312c9191097ba0e99eb49bbae11a",
+      "source": "lean/UniformGroup.lean"
+    },
+    "UniformLattice": {
+      "imports": [
+        "UniformGrades"
+      ],
+      "sha256": "4c70340c77afdf3821767b0f379607d7bde06ce0aa05dde7284a2909f3adc4bc",
+      "source": "lean/UniformLattice.lean"
+    },
+    "UniformLow": {
+      "imports": [
+        "Uniform",
+        "Mathlib.RingTheory.Noetherian.Basic"
+      ],
+      "sha256": "b0d78ac66dfd4011f36560c2e5dfbd3be588ef34570a686a601fe62c0e055f9e",
+      "source": "lean/UniformLow.lean"
+    },
+    "UniformMenu": {
+      "imports": [
+        "UniformGroup"
+      ],
+      "sha256": "d41b303024badd8a97b7c5fbe74ce502fe49f3712d112f42073a7a2ab0135d62",
+      "source": "lean/UniformMenu.lean"
+    },
+    "UniformRows": {
+      "imports": [
+        "UniformCore"
+      ],
+      "sha256": "e2d826518037cd98f343950d0e54fcee20bb52b9a1b091ab199445bb556467b2",
+      "source": "lean/UniformRows.lean"
+    },
+    "UoFinal": {
+      "imports": [
+        "UoFront"
+      ],
+      "sha256": "c7a7ef64a98f8b9c349fcd5fb8acd29e6860c31acb272af3f9d9ab3c974685bd",
+      "source": "lean/UoFinal.lean"
+    },
+    "UoFront": {
+      "imports": [
+        "UkLow",
+        "UpSlope"
+      ],
+      "sha256": "bcce8621e78833fdb4d9a9bd8d3d53ca4429c2cfbd3e1ccd59eb7fbc6172b3c0",
+      "source": "lean/UoFront.lean"
+    },
+    "UpCells": {
+      "imports": [
+        "UkSpace",
+        "UpFinal"
+      ],
+      "sha256": "3341c53bf4eb3cf0321eb18bceb3834b3bb80665ce118908a519e5f7bed535d0",
+      "source": "lean/UpCells.lean"
+    },
+    "UpDelta": {
+      "imports": [
+        "UpFits"
+      ],
+      "sha256": "c1d96c66c0760606896a2e0f71ebb2f242ac64072b5d806be1ddc8d528762381",
+      "source": "lean/UpDelta.lean"
+    },
+    "UpFinal": {
+      "imports": [
+        "UpJet",
+        "UpMap",
+        "UpPacket"
+      ],
+      "sha256": "4b9177825a22be49a78cfdca6346da43f4ab1b98cfaaeb6f60563573ef5e447d",
+      "source": "lean/UpFinal.lean"
+    },
+    "UpFits": {
+      "imports": [
+        "UkJet"
+      ],
+      "sha256": "9d798d87306b04ed1837c0589489b5bac97f545fa5c2b8b1aae84d78309c4a3c",
+      "source": "lean/UpFits.lean"
+    },
+    "UpJet": {
+      "imports": [
+        "UpSlope"
+      ],
+      "sha256": "a4c178124531eab39dee88479b083e76e75fdb4cf9b95b8558652066148c9c7b",
+      "source": "lean/UpJet.lean"
+    },
+    "UpLetters": {
+      "imports": [
+        "UpSlope"
+      ],
+      "sha256": "d73d39130707ce084a8a41fcb6fd1a1f119b13da9ce199bb9a19f8cca9ca7aa1",
+      "source": "lean/UpLetters.lean"
+    },
+    "UpMap": {
+      "imports": [
+        "UpDelta"
+      ],
+      "sha256": "b0a03c39c9345db08954c511a2a88a6edbe044d12ea7d5c67cc1c45097e5e24d",
+      "source": "lean/UpMap.lean"
+    },
+    "UpPacket": {
+      "imports": [
+        "UpDelta",
+        "UpLetters"
+      ],
+      "sha256": "7eb9664aaa049074c21c3514447344616d9def4e08bfe98b347e6f854f671a8d",
+      "source": "lean/UpPacket.lean"
+    },
+    "UpSlope": {
+      "imports": [
+        "UpFits"
+      ],
+      "sha256": "07ec6c3d0d7e662d439cc469a0cde1e8e16efedda00fb1f9674340082d39e121",
+      "source": "lean/UpSlope.lean"
+    },
+    "UqFinal": {
+      "imports": [
+        "UhTrade",
+        "UkSpace",
+        "UmFinal"
+      ],
+      "sha256": "1e2c639e6b970e7dc636105ee12761ee109b676b2063785aac8fae684007028f",
+      "source": "lean/UqFinal.lean"
+    },
+    "UrFinal": {
+      "imports": [
+        "UrTransfer"
+      ],
+      "sha256": "c4cd9bb632b47b7604c74e4b3479e7b93f1ed087e5f056dc2217f0b867d831df",
+      "source": "lean/UrFinal.lean"
+    },
+    "UrPaid": {
+      "imports": [
+        "UkLow",
+        "UqFinal"
+      ],
+      "sha256": "9d32e3ba187276ead963531e133fda0c1e49419f3a13f0f2bc143cf8d68fd194",
+      "source": "lean/UrPaid.lean"
+    },
+    "UrTransfer": {
+      "imports": [
+        "UrPaid"
+      ],
+      "sha256": "68dc3f89e081a216f9864343312e669951be31a1887ad10b62020ecedaf6ce5e",
+      "source": "lean/UrTransfer.lean"
+    },
+    "UsChecks": {
+      "imports": [
+        "UkLow"
+      ],
+      "sha256": "8726b42b29f88cf7282b5262718bcf4a6e6b616a8d579118ed0c6e0524707b84",
+      "source": "lean/UsChecks.lean"
+    },
+    "UsFirst": {
+      "imports": [
+        "UoFinal",
+        "UsPulse"
+      ],
+      "sha256": "ea8d26ff35afdf552eaa1aa481450723cab4d76089715ebe633f567ae4801c0c",
+      "source": "lean/UsFirst.lean"
+    },
+    "UsPulse": {
+      "imports": [
+        "UkNormals",
+        "UnFinal",
+        "UpDelta",
+        "UsTrace"
+      ],
+      "sha256": "256c6b3d58660525a32162f4aa70d801a8f58e0df75d88e5f01cedbbed7ebb6f",
+      "source": "lean/UsPulse.lean"
+    },
+    "UsTrace": {
+      "imports": [
+        "UsChecks"
+      ],
+      "sha256": "32f6f60d78c84fd1badbc1332b2a6884bfb6b03636d86fe3478651810e35fe83",
+      "source": "lean/UsTrace.lean"
+    },
+    "UtFinal": {
+      "imports": [
+        "UkLow"
+      ],
+      "sha256": "2af5349cf81c32375876335137d7c8857a883b3a3804dde9f0c04aeb48d12f63",
+      "source": "lean/UtFinal.lean"
+    },
+    "UvBuild": {
+      "imports": [
+        "UjFinal",
+        "UkNormals",
+        "UoFront",
+        "UsTrace"
+      ],
+      "sha256": "dd33319652f08c83d6ef6e780c8d950998876ff206742dd91fafdbb6bd50effe",
+      "source": "lean/UvBuild.lean"
+    },
+    "UvFinal": {
+      "imports": [
+        "UvHigh",
+        "UvLow"
+      ],
+      "sha256": "8f08bd51a783cfc9f1e9098cb917951f55b44ce5e5cdad74996e7ec734fb510a",
+      "source": "lean/UvFinal.lean"
+    },
+    "UvHigh": {
+      "imports": [
+        "UvBuild"
+      ],
+      "sha256": "376b8d40c861c8b6fe8c6a10d3b1005ab3cec1c784707814f0648bcb6c5fa4ce",
+      "source": "lean/UvHigh.lean"
+    },
+    "UvLow": {
+      "imports": [
+        "UvBuild"
+      ],
+      "sha256": "641cf492d04e895e958df22f5e528da1a513de5804895c049a85a742f803d557",
+      "source": "lean/UvLow.lean"
+    },
+    "UwActual": {
+      "imports": [
+        "UhFinal",
+        "UwHorizon"
+      ],
+      "sha256": "cbc4eb0d49fa0d8d1475dd1b27ba0ca1fe8cbf74dddbd9a986fdfa1f799d6e60",
+      "source": "lean/UwActual.lean"
+    },
+    "UwExtend": {
+      "imports": [
+        "UrPaid",
+        "UwSeed"
+      ],
+      "sha256": "e11e77b7bbb09359a235bc905491be2f21adb2020fc22ce3101792c2d2b74a9f",
+      "source": "lean/UwExtend.lean"
+    },
+    "UwHorizon": {
+      "imports": [
+        "UrFinal",
+        "UwExtend"
+      ],
+      "sha256": "85a74b79bfdeb471f82a01394f2d032cd71e6790ef62d34849ee70281e5e5fe1",
+      "source": "lean/UwHorizon.lean"
+    },
+    "UwSeed": {
+      "imports": [
+        "UpCells",
+        "UtFinal",
+        "UwUnit"
+      ],
+      "sha256": "08d3eb416177886b91034783eb1da285724114bfb9c8aea04f5aa1ba94a966fe",
+      "source": "lean/UwSeed.lean"
+    },
+    "UwSpace": {
+      "imports": [
+        "UkLow"
+      ],
+      "sha256": "141846ca960d4bf92b77e5f11008d2dae829d96c42f1de1605e67705e82eae2f",
+      "source": "lean/UwSpace.lean"
+    },
+    "UwStage": {
+      "imports": [
+        "UjFinal",
+        "UsFirst",
+        "UwSpace"
+      ],
+      "sha256": "098a7a697724427ecefb6c51b94f577303b8ec8d319a845bdf722f63a6fc0959",
+      "source": "lean/UwStage.lean"
+    },
+    "UwUnit": {
+      "imports": [
+        "UvFinal",
+        "UwStage"
+      ],
+      "sha256": "8f07c94afa43a5108669afafeff14c4128201329592e03a99608f9f3f489c5d5",
+      "source": "lean/UwUnit.lean"
+    },
+    "UyFace": {
+      "imports": [
+        "UyFreedom"
+      ],
+      "sha256": "8b61272ba07df923ca76d6b529d01410ab4e1b02be0f6e13db96c61c688da712",
+      "source": "lean/UyFace.lean"
+    },
+    "UyFreedom": {
+      "imports": [
+        "UwActual"
+      ],
+      "sha256": "060b85cc348baf2c9499392b8ecbf0d24aed9e37b62a70a07e7e98b2e383d941",
+      "source": "lean/UyFreedom.lean"
+    },
+    "UyLaw": {
+      "imports": [
+        "UyUniversal"
+      ],
+      "sha256": "f591b574c0b6ea22c4162918211ecdf59c409849328703baf78c6d9b715cf8b5",
+      "source": "lean/UyLaw.lean"
+    },
+    "UyLayout": {
+      "imports": [
+        "UyFace"
+      ],
+      "sha256": "409758699af0d96e4d9abdaec0b7e28c1ed8c5d62bd609821e7ab5df1584b6eb",
+      "source": "lean/UyLayout.lean"
+    },
+    "UyUniversal": {
+      "imports": [
+        "UyLayout"
+      ],
+      "sha256": "428d23c9a6c617a36f96aa6e98c7bb7bfe47d27964e584e5fa8673d286fd12f9",
+      "source": "lean/UyUniversal.lean"
+    },
+    "VaAlgebra": {
+      "imports": [
+        "VaParts"
+      ],
+      "sha256": "c963843a8ca97a7a0bde72665f35867b6c2469d45058774e51865451b162475f",
+      "source": "lean/VaAlgebra.lean"
+    },
+    "VaParts": {
+      "imports": [
+        "UbCriterion",
+        "UbSpan",
+        "UcRow",
+        "UiAdd",
+        "UjCut"
+      ],
+      "sha256": "08b28a9538cd146c51fb4b6e21bfd8029a56b8dfde33f706a1e5a5d220c6f155",
+      "source": "lean/VaParts.lean"
+    },
+    "VbPrimitive": {
+      "imports": [
+        "VbShape"
+      ],
+      "sha256": "c5ff6ce61f625b73e506212858a39c5a9ba97eff9e3f4711622800ce98f6dca9",
+      "source": "lean/VbPrimitive.lean"
+    },
+    "VbShape": {
+      "imports": [
+        "VaAlgebra"
+      ],
+      "sha256": "7d0598f57596bbdcab06e657a7a0e7b34a961601e15be2376d56f5bdf636c32c",
+      "source": "lean/VbShape.lean"
+    },
+    "VeScore": {
+      "imports": [
+        "VbPrimitive"
+      ],
+      "sha256": "40f6dbefeb366701a76c92562efc2737f776be864855a30ec5bf06ced8e2532c",
+      "source": "lean/VeScore.lean"
+    },
+    "VsBase": {
+      "imports": [
+        "DhLaw",
+        "HaCuts"
+      ],
+      "sha256": "38dcf5bda3134279226f2769d0ce06d80d5534dc2a54b12b5264a101b5140de7",
+      "source": "lean/VsBase.lean"
+    },
+    "VsBasis": {
+      "imports": [
+        "VsMaps",
+        "VsMass"
+      ],
+      "sha256": "e3f1042e1933ff4a3bdab10d59e11aee4a2508112d72dd6f7944774d4aedfa78",
+      "source": "lean/VsBasis.lean"
+    },
+    "VsGauge": {
+      "imports": [
+        "VsGeometry"
+      ],
+      "sha256": "1c7794763d48c66b37dafc06d88b7f1ecf3d705b56a08c9ff9ae0d76e33966b8",
+      "source": "lean/VsGauge.lean"
+    },
+    "VsGenerators": {
+      "imports": [
+        "VsSeries"
+      ],
+      "sha256": "20e5ce6fe93564da9f2544f05581ebcf106a3b58c9b2353f9aa922e178c8ad39",
+      "source": "lean/VsGenerators.lean"
+    },
+    "VsGeometry": {
+      "imports": [
+        "VsSites"
+      ],
+      "sha256": "f1e6d7a70767c66c7558913315f7d2f83400940281d268b15e508cc17177efde",
+      "source": "lean/VsGeometry.lean"
+    },
+    "VsMaps": {
+      "imports": [
+        "VsGeometry"
+      ],
+      "sha256": "dd8e7fda6294f8e8bdf5143491975d7e362e53d618ed92e0d4f4a74dec099e26",
+      "source": "lean/VsMaps.lean"
+    },
+    "VsMass": {
+      "imports": [
+        "HcRank",
+        "VsGauge"
+      ],
+      "sha256": "9b2f290d1d0760c275a180afb7727ee7376ba8318bcfa7b0dc59f76e1149d3cb",
+      "source": "lean/VsMass.lean"
+    },
+    "VsSeries": {
+      "imports": [
+        "VsBasis"
+      ],
+      "sha256": "d0b63986a808efc3c949c30ccfd8335d790b2883430936b2b11eb28444787c43",
+      "source": "lean/VsSeries.lean"
+    },
+    "VsSites": {
+      "imports": [
+        "VsWeights"
+      ],
+      "sha256": "9e7c092c62d446f9a3195d60fc7d7c7a210299364b906b810b3c77f245f6a18e",
+      "source": "lean/VsSites.lean"
+    },
+    "VsTransfer": {
+      "imports": [
+        "VsGenerators"
+      ],
+      "sha256": "1d8f52c25fb50954de88756efa57f63986f7c3dfffafbd938c8aebbee70682c0",
+      "source": "lean/VsTransfer.lean"
+    },
+    "VsWeights": {
+      "imports": [
+        "VsBase"
+      ],
+      "sha256": "7da892751041c64347c962e5aa191cb2cf9df5009544bcbd085f6eabe1a32e96",
+      "source": "lean/VsWeights.lean"
+    },
+    "WaLattice": {
+      "imports": [
+        "VeScore"
+      ],
+      "sha256": "a9b0b3c613ff54dd426e33ec701e6ae3ef1cd901b6a4e7dd51a9124c47d1b9be",
+      "source": "lean/WaLattice.lean"
+    },
+    "WaRelative": {
+      "imports": [
+        "UyLaw"
+      ],
+      "sha256": "800e8888be3265d528a6bd9d6f839fe43bb3fe7eb3f779fd8fbe3c51ca0ac823",
+      "source": "lean/WaRelative.lean"
+    },
+    "WbDegree": {
+      "imports": [
+        "WaRelative"
+      ],
+      "sha256": "91efb9d0a32932d14991e695ce6a81b5d75549cf13c5a71c4193554ccf74285c",
+      "source": "lean/WbDegree.lean"
+    },
+    "WbFinal": {
+      "imports": [
+        "WbDegree",
+        "WbForce"
+      ],
+      "sha256": "cdf8e75839bebb74c8be3390e0b5d91ea37751f79892b2beced82e5cf561ceb2",
+      "source": "lean/WbFinal.lean"
+    },
+    "WbForce": {
+      "imports": [
+        "WaRelative"
+      ],
+      "sha256": "fddc9789a023bf3f41bf6c68a8141c4c1b9eae3fd33e6f39d9785f820e75f6d8",
+      "source": "lean/WbForce.lean"
+    },
+    "WcNormalized": {
+      "imports": [
+        "WaRelative"
+      ],
+      "sha256": "6d5d65137d52771acb45473a728db05564201b133b01fca97e045a8d4bc45b72",
+      "source": "lean/WcNormalized.lean"
+    },
+    "WcPaid": {
+      "imports": [
+        "WcNormalized"
+      ],
+      "sha256": "0ec1bd1a1d671403e2b897e69656b75cc76b7c783d2f1cc055f07c626859b2a8",
+      "source": "lean/WcPaid.lean"
+    },
+    "WdCommon": {
+      "imports": [
+        "WdOnly"
+      ],
+      "sha256": "5317e867bcec1f69fa314a08b92818dce81308058f44e8020ed4a99100435b19",
+      "source": "lean/WdCommon.lean"
+    },
+    "WdFinite": {
+      "imports": [
+        "WdPair"
+      ],
+      "sha256": "07ee7bc3a8b1dd5668f6d7bad339c0883418891ebd17ed78c99bbc1c9e487cf7",
+      "source": "lean/WdFinite.lean"
+    },
+    "WdLaw": {
+      "imports": [
+        "WdProgram"
+      ],
+      "sha256": "0605ead763547174b2e750657435fcb499b16ec284ea65674986afbb1f62dd59",
+      "source": "lean/WdLaw.lean"
+    },
+    "WdOnly": {
+      "imports": [
+        "WdLaw"
+      ],
+      "sha256": "ad51dc3ac86d75a8b00e044909dc504bbb4cb7c164ba9fd5557964274f779cec",
+      "source": "lean/WdOnly.lean"
+    },
+    "WdPair": {
+      "imports": [
+        "WdRun"
+      ],
+      "sha256": "999c6b760dae47b153c8ae081e2b69f4e123e9dec742282d8f1a890067f8f9ad",
+      "source": "lean/WdPair.lean"
+    },
+    "WdProgram": {
+      "imports": [
+        "WdFinite"
+      ],
+      "sha256": "55c2ea7b1e32242379372633f40f50dbe65e6b7c23d377f78e13cbfd55dacbc7",
+      "source": "lean/WdProgram.lean"
+    },
+    "WdRun": {
+      "imports": [
+        "WdStep"
+      ],
+      "sha256": "24277ac5f728869692cd79a6dd6a36cb054800a1ac9e6eb9678c3a22b07c41fc",
+      "source": "lean/WdRun.lean"
+    },
+    "WdStep": {
+      "imports": [
+        "WbFinal",
+        "WcPaid"
+      ],
+      "sha256": "644695f7263657a2f296da6769f9e4debfb3ffe59ad6832d2c5c43405022925c",
+      "source": "lean/WdStep.lean"
+    },
+    "WeCost": {
+      "imports": [
+        "UhFinal"
+      ],
+      "sha256": "12195921f6dc29d40a2c26b8da851ebcbd50084c4839ba557e10ad89b32272b6",
+      "source": "lean/WeCost.lean"
+    },
+    "WeHeight": {
+      "imports": [
+        "WeCost",
+        "WeStraight"
+      ],
+      "sha256": "1b61fdf78541b63e3ff3354de4e4bc82b07da249dcdc5b12fcc7a4cde9600099",
+      "source": "lean/WeHeight.lean"
+    },
+    "WeStraight": {
+      "imports": [
+        "UhFinal"
+      ],
+      "sha256": "fa47120aa666f8997c58fa68f6e7ecf963a4b822ffa0d2a91be2928a1aa5d5dc",
+      "source": "lean/WeStraight.lean"
+    },
+    "WfExtra": {
+      "imports": [
+        "WfRecord"
+      ],
+      "sha256": "57a4b9267f44f2b86f372e92331c0eff283e7b89ae0d227a86b347103c421577",
+      "source": "lean/WfExtra.lean"
+    },
+    "WfLeading": {
+      "imports": [
+        "UhFinal"
+      ],
+      "sha256": "72e6dba4ac97f07d63e8a08e3d1c9d879e1263571251babcbf00087e137ce80c",
+      "source": "lean/WfLeading.lean"
+    },
+    "WfRecord": {
+      "imports": [
+        "WfLeading"
+      ],
+      "sha256": "e0eabc3571a428292b05130ba96cded88ef570ccdca1a94bd1da6f1a49c8c514",
+      "source": "lean/WfRecord.lean"
+    },
+    "WfSample": {
+      "imports": [
+        "WfRecord"
+      ],
+      "sha256": "bab688066cca81fcf812de4f4026d5bf00f2e4a8967d50f757adcd9e84240f5e",
+      "source": "lean/WfSample.lean"
+    },
+    "WfSeed": {
+      "imports": [
+        "WeHeight",
+        "WfRecord"
+      ],
+      "sha256": "9a21b26ba4666cf04e1e99d6ec543af9eaa574d85043ed5e48a28e0871ba7207",
+      "source": "lean/WfSeed.lean"
+    },
+    "WgFamily": {
+      "imports": [
+        "WfExtra",
+        "WfSample",
+        "WfSeed"
+      ],
+      "sha256": "3e2b203e1d8c97e62f6c47d35d6016136742cd466c0dcc9bb3c1043d7e4fb8b6",
+      "source": "lean/WgFamily.lean"
+    },
+    "WgFinal": {
+      "imports": [
+        "WgLinear"
+      ],
+      "sha256": "5100d957fe1428571199a0285889c53df87c87013320a1e9ff7f51acc872b452",
+      "source": "lean/WgFinal.lean"
+    },
+    "WgLinear": {
+      "imports": [
+        "WgRecovery"
+      ],
+      "sha256": "6429a35f1c2353dc0acd6e233ed15fc669627ec19e0dc469801e49a78b1bb234",
+      "source": "lean/WgLinear.lean"
+    },
+    "WgProof": {
+      "imports": [
+        "WgFamily"
+      ],
+      "sha256": "60c4533518d3079c0609dc14309142b03a99a0e85d9fcf6aa77023584cfc273a",
+      "source": "lean/WgProof.lean"
+    },
+    "WgRecovery": {
+      "imports": [
+        "WgProof"
+      ],
+      "sha256": "c499bf4d1db05e7a864eac1a42985cc099541ce22a69f8f381d93e41d267eec3",
+      "source": "lean/WgRecovery.lean"
+    },
+    "WiActual": {
+      "imports": [
+        "WdLaw"
+      ],
+      "sha256": "e5435add7f51d2292b891a84ca2be45fa1ff10d8c7ac0e2033cd1d7aacaf5ede",
+      "source": "lean/WiActual.lean"
+    },
+    "WiHorizon": {
+      "imports": [
+        "WdCommon",
+        "WiProgram"
+      ],
+      "sha256": "c5bf2919c8ee47b03c0ded7428854ffb1bfabade11d2c30c244eb1b838413ea7",
+      "source": "lean/WiHorizon.lean"
+    },
+    "WiLibrary": {
+      "imports": [
+        "WiActual"
+      ],
+      "sha256": "7889e03ebaf9395982e5b85ecd697f478a4488ffed32871034c6dd96e36e6312",
+      "source": "lean/WiLibrary.lean"
+    },
+    "WiProgram": {
+      "imports": [
+        "WiLibrary"
+      ],
+      "sha256": "f76bb3c0c18d37aa68dd18bb6c0ee1a6bfce46f0e3da72c551360452c98b71e0",
+      "source": "lean/WiProgram.lean"
+    },
+    "WjFamily": {
+      "imports": [
+        "WgFamily",
+        "WiHorizon"
+      ],
+      "sha256": "3f747c639910a06e54cb2b764e1d800ecfe7452880c411ef83e9d74dd43787f9",
+      "source": "lean/WjFamily.lean"
+    },
+    "WjFinal": {
+      "imports": [
+        "WgFinal",
+        "WjMany"
+      ],
+      "sha256": "d53dc7ce7fb2a4f4bb93c5a94424b21a02d11d15366a75f5755fc4cffa9ec952",
+      "source": "lean/WjFinal.lean"
+    },
+    "WjMany": {
+      "imports": [
+        "WjFamily"
+      ],
+      "sha256": "cb520f90e24b143b05a254377f6f1601237c4e504a76ab18d3614ca282e70a49",
+      "source": "lean/WjMany.lean"
+    },
+    "WmBound": {
+      "imports": [
+        "WjFinal",
+        "WmSmall"
+      ],
+      "sha256": "d2362df28617d63004b53d247b03c6fde98225e85f67fd07c480b9d7a75f25dd",
+      "source": "lean/WmBound.lean"
+    },
+    "WmDimension": {
+      "imports": [
+        "WmBound"
+      ],
+      "sha256": "3a0435b32e3ea8b50568aabaea17772785552e136cef40ea18a4a071bdcdc110",
+      "source": "lean/WmDimension.lean"
+    },
+    "WmIntervals": {
+      "imports": [
+        "WmSmall"
+      ],
+      "sha256": "0e3759e0352491801a0e96d9d45e7e1f0bc39756954b8dbd66427aaaf40a694f",
+      "source": "lean/WmIntervals.lean"
+    },
+    "WmLinear": {
+      "imports": [
+        "WmDimension",
+        "WmUniform"
+      ],
+      "sha256": "5b0ca969ecfdc7a3f6e2ec115f336351769115d92445c651357de9f705068249",
+      "source": "lean/WmLinear.lean"
+    },
+    "WmReadback": {
+      "imports": [
+        "WdCommon"
+      ],
+      "sha256": "780782396fada836e8fd119f3ad2aee985a842e2356f8c8974d2cb7e87f274b5",
+      "source": "lean/WmReadback.lean"
+    },
+    "WmSmall": {
+      "imports": [
+        "WiProgram"
+      ],
+      "sha256": "71be50209d00790e7ab6728bdc0ee2d55a29445034bf44e1a0ee9cc8cfb0bf5f",
+      "source": "lean/WmSmall.lean"
+    },
+    "WmTest": {
+      "imports": [
+        "WmReadback"
+      ],
+      "sha256": "89e4c4cd37b2d238332fae4996c565a3ac9af6a09156410798a60e73198ca496",
+      "source": "lean/WmTest.lean"
+    },
+    "WmUniform": {
+      "imports": [
+        "WmIntervals",
+        "WmReadback"
+      ],
+      "sha256": "f6ed0fa7ad007f7208b6b116d6087462a472c53c8eae9a3323692ec47ec5decd",
+      "source": "lean/WmUniform.lean"
+    },
+    "XaLog": {
+      "imports": [
+        "YmCode"
+      ],
+      "sha256": "ce25450f0c6c89140b585466a95a3dec2d79b2a1738a44d85cb6b6481228265b",
+      "source": "lean/XaLog.lean"
+    },
+    "XcRows": {
+      "imports": [
+        "XaLog",
+        "YhTrade",
+        "YsList",
+        "ZoJoint"
+      ],
+      "sha256": "fc378db92b9b93d8ba6605c026d9694a52ebe4cf5cbc5888863a1e417a317da6",
+      "source": "lean/XcRows.lean"
+    },
+    "YaBody": {
+      "imports": [
+        "YaHit"
+      ],
+      "sha256": "13f928304f43b74f5eb2c5f97a76c306be9aac77b6a690fc4a2d032233385d62",
+      "source": "lean/YaBody.lean"
+    },
+    "YaData": {
+      "imports": [
+        "DiTheorem",
+        "MhSheets",
+        "VsTransfer"
+      ],
+      "sha256": "95fc6b31683c99fe3768b397d56820b69f93b9c2cf427d5fefe0b04aee1ef195",
+      "source": "lean/YaData.lean"
+    },
+    "YaForms": {
+      "imports": [
+        "YaBody",
+        "YbBill"
+      ],
+      "sha256": "26a5f13ed99dcf89df52a25e9ffc93dd283c2b81816dc568678d752bd4f4d052",
+      "source": "lean/YaForms.lean"
+    },
+    "YaHit": {
+      "imports": [
+        "YaData",
+        "ZaPack"
+      ],
+      "sha256": "75c473226581eff337d8c9d5f3111418a3a04211a07cd3a6a27614eb30af4cd0",
+      "source": "lean/YaHit.lean"
+    },
+    "YaPack": {
+      "imports": [
+        "YaTrade",
+        "YfFinal",
+        "YgQuot"
+      ],
+      "sha256": "b216a1c3af6d00613c29066306ddb1d742b94bffd843c33c2ef3554b59c641eb",
+      "source": "lean/YaPack.lean"
+    },
+    "YaRead": {
+      "imports": [
+        "YaHit"
+      ],
+      "sha256": "fcfa1d377e48579cb93477cdaaea684062690568c06e9a40d75235cfb2c323e5",
+      "source": "lean/YaRead.lean"
+    },
+    "YaTrade": {
+      "imports": [
+        "YaBody",
+        "ZhCost"
+      ],
+      "sha256": "84ff84d2164285062676b35914cf3f2cdefac06d0f061dbc039c3b3ce395572d",
+      "source": "lean/YaTrade.lean"
+    },
+    "YbBill": {
+      "imports": [
+        "YaData"
+      ],
+      "sha256": "208d6a62c0e4edd159fb2d1246a9b993ff6c69a17da898f5d433358bf7c1c059",
+      "source": "lean/YbBill.lean"
+    },
+    "YbCoins": {
+      "imports": [
+        "YaHit",
+        "YbBill"
+      ],
+      "sha256": "a13abe68a576b995a9f538b9280da4ae6dfc7f295208d52cbdc6a4413799ab47",
+      "source": "lean/YbCoins.lean"
+    },
+    "YbDigits": {
+      "imports": [
+        "YbPass"
+      ],
+      "sha256": "38894beaa3dfd0d1e715059d9dbea6c0003f76c4b0f09e90beb846339946e16b",
+      "source": "lean/YbDigits.lean"
+    },
+    "YbFinal": {
+      "imports": [
+        "YbDigits"
+      ],
+      "sha256": "434aadb56fd58a655db7da98847d50d2f5974211508b95fea5007fb5a3b5c70c",
+      "source": "lean/YbFinal.lean"
+    },
+    "YbPass": {
+      "imports": [
+        "YbRaw"
+      ],
+      "sha256": "20850a9b0a5d9e8b56986f1b3fe78480cab9b92dc7135d526174c05cb7f7ec45",
+      "source": "lean/YbPass.lean"
+    },
+    "YbRaw": {
+      "imports": [
+        "YbCoins"
+      ],
+      "sha256": "e9cb0b7e4e0384b4ade799ff245618c2dc80eb18eca140f05c041ec9471b9f45",
+      "source": "lean/YbRaw.lean"
+    },
+    "YcAtoms": {
+      "imports": [
+        "YbPass",
+        "YcGeometry"
+      ],
+      "sha256": "48d0c24618697057535d99162665c3ba36b14ce13ed85078b2e9ac6a3c8b0000",
+      "source": "lean/YcAtoms.lean"
+    },
+    "YcCost": {
+      "imports": [
+        "YaBody"
+      ],
+      "sha256": "22ce7a4d7b24c4a62ee3583d03be82471896722a01c9184501416a22980a6688",
+      "source": "lean/YcCost.lean"
+    },
+    "YcDual": {
+      "imports": [
+        "YaBody"
+      ],
+      "sha256": "1c6a98b46767903cedc71768409e1fb65e96feff4ef3dd0837c95853417f349a",
+      "source": "lean/YcDual.lean"
+    },
+    "YcFinal": {
+      "imports": [
+        "YcGather",
+        "YcThreshold"
+      ],
+      "sha256": "040142dec6005ee937911599cea2730cc2d8cd6f1e160a38fad0ba5deecf0891",
+      "source": "lean/YcFinal.lean"
+    },
+    "YcGather": {
+      "imports": [
+        "YcAtoms"
+      ],
+      "sha256": "797f9d1394334e2c8c7d4cb90a2f739f8a45cc7918c66d4429d1bd59245d19a0",
+      "source": "lean/YcGather.lean"
+    },
+    "YcGeometry": {
+      "imports": [
+        "YcWalls"
+      ],
+      "sha256": "928cee8a3d75211902bc9d333b6f08f6c7512f6bcb7ae55efbee4800f6989d77",
+      "source": "lean/YcGeometry.lean"
+    },
+    "YcThreshold": {
+      "imports": [
+        "YcGeometry"
+      ],
+      "sha256": "df4b307b4921d60c12f886ffcd8be1e377cf2b9012568c91606bf7ccf4d52b7e",
+      "source": "lean/YcThreshold.lean"
+    },
+    "YcWalls": {
+      "imports": [
+        "YcCost",
+        "YcDual"
+      ],
+      "sha256": "22cca0248109232b88dc7f6cc543f20135d1cd3b73610a74e062b5a2a54b81b6",
+      "source": "lean/YcWalls.lean"
+    },
+    "YeBox": {
+      "imports": [
+        "YeRows"
+      ],
+      "sha256": "8307a969b3208d8a986237c82b51cb9825f3683012f4c41741a59fd32dcc3a2c",
+      "source": "lean/YeBox.lean"
+    },
+    "YeEnd": {
+      "imports": [
+        "YeSplit"
+      ],
+      "sha256": "b34b2c19cb5496b396a4fc33488a5d0322264aba18adc06796c2eac60c285b3c",
+      "source": "lean/YeEnd.lean"
+    },
+    "YeFinal": {
+      "imports": [
+        "YeTop"
+      ],
+      "sha256": "60ecae21d4b0fb20f9a6229606373c4c17f209b11b888e9d8904720c5551fe93",
+      "source": "lean/YeFinal.lean"
+    },
+    "YeRows": {
+      "imports": [
+        "YaForms",
+        "YcFinal"
+      ],
+      "sha256": "3460470837ca9acd7b4751c3708f7315d8dd4a496ff6dccdf532697d579ce9c3",
+      "source": "lean/YeRows.lean"
+    },
+    "YeSplit": {
+      "imports": [
+        "YeBox"
+      ],
+      "sha256": "b0b1c9b304b26302d75eea1887bdb6560f178d250f4b0022d6471df63ec81599",
+      "source": "lean/YeSplit.lean"
+    },
+    "YeTop": {
+      "imports": [
+        "YeEnd"
+      ],
+      "sha256": "230f488d4a18a03c6d9f6660051d50e955dc4a19996b75aae46d7505dfa9df19",
+      "source": "lean/YeTop.lean"
+    },
+    "YfBase": {
+      "imports": [
+        "YaForms",
+        "YaRead",
+        "YbFinal"
+      ],
+      "sha256": "21f82aa8f80388a63d45833f0550e4f86fe717b65b608e0f081f7dc4b8096384",
+      "source": "lean/YfBase.lean"
+    },
+    "YfBroken": {
+      "imports": [
+        "YfBase"
+      ],
+      "sha256": "a0ac47fe0c582317876d90aecc9ae79c9a257c52c16acb54487dbfe88232ce8c",
+      "source": "lean/YfBroken.lean"
+    },
+    "YfExact": {
+      "imports": [
+        "YfBroken"
+      ],
+      "sha256": "4cdc53a41a1b4cb0ebc440ba1a27af8b6ea0f6efef8375602a75acf2e471a9ee",
+      "source": "lean/YfExact.lean"
+    },
+    "YfFinal": {
+      "imports": [
+        "YfExact"
+      ],
+      "sha256": "96b60cfc9e8a3749e030640ca207d94cc868aab578018b82295f4a34f8bcc8f6",
+      "source": "lean/YfFinal.lean"
+    },
+    "YgDraw": {
+      "imports": [
+        "YgShape"
+      ],
+      "sha256": "9c3f030128a5ced493695e09382ee4798dac32a22f411ca903441db8cda60ef7",
+      "source": "lean/YgDraw.lean"
+    },
+    "YgGrid": {
+      "imports": [
+        "YgSites"
+      ],
+      "sha256": "6e52ed84c42503e93329db1a574e221e932d71291eda5c857330c1c4c167efad",
+      "source": "lean/YgGrid.lean"
+    },
+    "YgMono": {
+      "imports": [
+        "YgShrink"
+      ],
+      "sha256": "92dc9cae9a4910da328258d59dceebedf9514b941ab857c21ceeaabc47670674",
+      "source": "lean/YgMono.lean"
+    },
+    "YgQuot": {
+      "imports": [
+        "YgRank"
+      ],
+      "sha256": "d023cb1dfe2ea4d99025c61bd8dda1353b3925996337e08daa05782ec043e0e1",
+      "source": "lean/YgQuot.lean"
+    },
+    "YgRank": {
+      "imports": [
+        "YgMono"
+      ],
+      "sha256": "cbf20fed60c20789b43f4f247338905a6fb35d85992c248cf04516ed9aebb27e",
+      "source": "lean/YgRank.lean"
+    },
+    "YgShape": {
+      "imports": [
+        "YaForms",
+        "YcGeometry"
+      ],
+      "sha256": "2fc57080397937bc432e271ed534f22c0ccc26efe4cc1b1159b28fe30d3baebe",
+      "source": "lean/YgShape.lean"
+    },
+    "YgShrink": {
+      "imports": [
+        "YgSpot"
+      ],
+      "sha256": "f7ed2f8e5732fbe1c29995efcc200f3f92f0cf0885b8289509113386565d7be4",
+      "source": "lean/YgShrink.lean"
+    },
+    "YgSites": {
+      "imports": [
+        "YgDraw"
+      ],
+      "sha256": "46ec5df3b94827a5c207c0a58b79a4b3ddc3021c7dbb0916db61fa7f114356c1",
+      "source": "lean/YgSites.lean"
+    },
+    "YgSpot": {
+      "imports": [
+        "YgGrid"
+      ],
+      "sha256": "58e8a698c37958726ea90571e66f1a5d577ffb523a6259d30400ef05fb55c308",
+      "source": "lean/YgSpot.lean"
+    },
+    "YhTrade": {
+      "imports": [
+        "YeFinal",
+        "YgRank",
+        "ZhCost"
+      ],
+      "sha256": "f8d45165e043a52b8d2388eeeaa30270b04d1167429e5954344799f7cf01b5a1",
+      "source": "lean/YhTrade.lean"
+    },
+    "YlBound": {
+      "imports": [
+        "YaPack"
+      ],
+      "sha256": "fbb73526e2efd33a5ae216a4ab3a45ec581635411b46197ec5ca4e4c3ca4bad2",
+      "source": "lean/YlBound.lean"
+    },
+    "YlDigits": {
+      "imports": [
+        "YlBound"
+      ],
+      "sha256": "793e72769d14b4d1b8eec25ced2ab17f0229495893c6d0d1fe17eac82535c201",
+      "source": "lean/YlDigits.lean"
+    },
+    "YlFinal": {
+      "imports": [
+        "YlDigits"
+      ],
+      "sha256": "8c2e9a8c00307c6101268e336a47089d2d7810b160cdcfb6084222ecdebadbb4",
+      "source": "lean/YlFinal.lean"
+    },
+    "YmCode": {
+      "imports": [
+        "YlFinal",
+        "YrFinal"
+      ],
+      "sha256": "84623bfa0fde8800769ccbee2f8b38ab47fb1829c05efb74b3960156b58e798e",
+      "source": "lean/YmCode.lean"
+    },
+    "YmInput": {
+      "imports": [
+        "YmCode"
+      ],
+      "sha256": "dcae24d2c77352724909b492a842d066346e9f5699b2f7a6cf9fe59c10325c1c",
+      "source": "lean/YmInput.lean"
+    },
+    "YnCase00": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "f53cea85aaee0bd9a9f654db0d3d40cbf16384a9eeb92622032e82440f8477ea",
+      "source": "lean/YnCase00.lean"
+    },
+    "YnCase01": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "f1875488277bfd0d530fa93cc75f14bbe90edc5dcd039c4823a36e23ce72c29f",
+      "source": "lean/YnCase01.lean"
+    },
+    "YnCase02": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "6a619a217f9c5afa962548e13f5345b9a1d65d580ddb11fa6ea837783da14339",
+      "source": "lean/YnCase02.lean"
+    },
+    "YnCase03": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "745ecb2ddadad87f1003f2b244a6397e7f38a91fd972fc5d01acb612698d0544",
+      "source": "lean/YnCase03.lean"
+    },
+    "YnCase04": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "d0401c94e6c703045f96582405b064cd37cadc241af5df69ba5abfaa39318871",
+      "source": "lean/YnCase04.lean"
+    },
+    "YnCase05": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "f4fbc6962f48e62d13b412a21af7a429a4cf95b02b9890d93d3fa7251468dd84",
+      "source": "lean/YnCase05.lean"
+    },
+    "YnCase06": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "9c05cbe134d459f0c1a483c0a85eeef829876662890f2d0d0d039acc43d98ae9",
+      "source": "lean/YnCase06.lean"
+    },
+    "YnCase07": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "fa9d9a2a94c8c533eae95a57375ae7e19f12d209da18365d559f41c500d9131d",
+      "source": "lean/YnCase07.lean"
+    },
+    "YnCase08": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "8a484833e9ce2963984da84401f0898b9f5f43caae67c9085cbf1c66decd42dc",
+      "source": "lean/YnCase08.lean"
+    },
+    "YnCase09": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "b51856301f7fb6174ab9e22ff4794de17062b80859290773dc891347e1febef3",
+      "source": "lean/YnCase09.lean"
+    },
+    "YnCase10": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "88ea9b288c8e8d092ebea6055952b5118678e5e7dea1a675a1b0720b5d87040c",
+      "source": "lean/YnCase10.lean"
+    },
+    "YnCase11": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "473fe0bb361f6144b13c2719c19d91b45891c3e6030609c5ddd48f772f5654ee",
+      "source": "lean/YnCase11.lean"
+    },
+    "YnCase12": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "aeb1a5ce8d5ac5221afeefb93f58749311f8f9605ffdca865c369c05a3560f86",
+      "source": "lean/YnCase12.lean"
+    },
+    "YnCase13": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "b5215e4f6b3c4a8164976f8c34a422dd1aeed1602d2b4c355022a55ecfdb6b95",
+      "source": "lean/YnCase13.lean"
+    },
+    "YnCase14": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "882022215d41072284f7e98f7e9e50b9a97e61fb85a23a5ae8d370c2ed88954e",
+      "source": "lean/YnCase14.lean"
+    },
+    "YnCase15": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "fea89bda48ab53f549fcb216d24f1b5df9b5926e0b253a0f534fa9aac660bb68",
+      "source": "lean/YnCase15.lean"
+    },
+    "YnCase16": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "4161463bc7b471329b0a349f4d4b9802ffb99e1ae10822e79e7b69fe529e35d3",
+      "source": "lean/YnCase16.lean"
+    },
+    "YnCase17": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "0a2c2f694ddbf58fcaea243d9afe9260b28e83ba92de878c71bc9550f5027a30",
+      "source": "lean/YnCase17.lean"
+    },
+    "YnCase18": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "3df1d170709f395599459db6dac5a600116db8012216e0b74ad6a02131670cb6",
+      "source": "lean/YnCase18.lean"
+    },
+    "YnCase19": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "0ae9a6a0ccb7a673073af4f9b2e0de5964be248069127f6592d5510a24f70aa4",
+      "source": "lean/YnCase19.lean"
+    },
+    "YnCase20": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "f2f8b502c53ca5e33a826d7f44e8d1d276088641576ddfd14d9863a41f24951a",
+      "source": "lean/YnCase20.lean"
+    },
+    "YnCase21": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "56a529a85811a2b4cf91cec8b295d7a585b534300c5f5438914e0cb871c5a199",
+      "source": "lean/YnCase21.lean"
+    },
+    "YnCase22": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "e442c9418032a535522eb2d4be1f4d847b827aeb920a315e261940df157e16e2",
+      "source": "lean/YnCase22.lean"
+    },
+    "YnCase23": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "f3d167650797a220a80164c610fdffbc05690ff2587eab0e88eed428fd75e98f",
+      "source": "lean/YnCase23.lean"
+    },
+    "YnCase24": {
+      "imports": [
+        "YwRun"
+      ],
+      "sha256": "a5528ca90763879d84ca5c08aa63822f1defaa07b04d0c493b4bde75437831c2",
+      "source": "lean/YnCase24.lean"
+    },
+    "YnSchedule": {
+      "imports": [
+        "YnCase00",
+        "YnCase01",
+        "YnCase02",
+        "YnCase03",
+        "YnCase04",
+        "YnCase05",
+        "YnCase06",
+        "YnCase07",
+        "YnCase08",
+        "YnCase09",
+        "YnCase10",
+        "YnCase11",
+        "YnCase12",
+        "YnCase13",
+        "YnCase14",
+        "YnCase15",
+        "YnCase16",
+        "YnCase17",
+        "YnCase18",
+        "YnCase19",
+        "YnCase20",
+        "YnCase21",
+        "YnCase22",
+        "YnCase23",
+        "YnCase24"
+      ],
+      "sha256": "bb3cf4713957fc0a5dc5bf55ef0e42f3f6eca8017b7523ea7d8372ec508127e8",
+      "source": "lean/YnSchedule.lean"
+    },
+    "YrCloud": {
+      "imports": [
+        "YrRead"
+      ],
+      "sha256": "61578ae0977a3f78ad5778680a48b72a30d6f5ac201938841ee218ce2d053b60",
+      "source": "lean/YrCloud.lean"
+    },
+    "YrFinal": {
+      "imports": [
+        "YrGrades"
+      ],
+      "sha256": "4859a582a1043bd1a12d9cabb9b0e9b8a71a4a46c6b6b9a3b80385b68cacdaaf",
+      "source": "lean/YrFinal.lean"
+    },
+    "YrFold": {
+      "imports": [
+        "YrWeights"
+      ],
+      "sha256": "f53e2b53a73634f283b3d88eb728cbd9bddcb1e660464435fa4fc2b7fb74a0e9",
+      "source": "lean/YrFold.lean"
+    },
+    "YrForbidden": {
+      "imports": [
+        "YrPay"
+      ],
+      "sha256": "cbe4d35cd829799b2d8e91d71ccf15dfebf07e48ce0552023b6273f12ca625ba",
+      "source": "lean/YrForbidden.lean"
+    },
+    "YrGrades": {
+      "imports": [
+        "YrFold"
+      ],
+      "sha256": "dccbea5dd927e7cc3683588c1167e751bc00fa386e3cb921159a63205c61289c",
+      "source": "lean/YrGrades.lean"
+    },
+    "YrMarks": {
+      "imports": [
+        "YrRead"
+      ],
+      "sha256": "946bb31baed7bc4f7e70ad9505f64750245f0d60968a7da8e377ed48a3f621b7",
+      "source": "lean/YrMarks.lean"
+    },
+    "YrPay": {
+      "imports": [
+        "YrCloud",
+        "YrMarks"
+      ],
+      "sha256": "e2dc81dd45a782e68d28099190de2f0828e26f7424f17a0363f709d3fb30c7a9",
+      "source": "lean/YrPay.lean"
+    },
+    "YrRead": {
+      "imports": [
+        "YaRead",
+        "YbFinal"
+      ],
+      "sha256": "0e5843c1d623f1b15f9fddb42a20f23c5135520596d21b14ce79c87086bead1f",
+      "source": "lean/YrRead.lean"
+    },
+    "YrWeights": {
+      "imports": [
+        "YrForbidden"
+      ],
+      "sha256": "492ab5443c2582d466701bc17a0a825d121763fc0f7d937d20aa750d0005f4eb",
+      "source": "lean/YrWeights.lean"
+    },
+    "YsList": {
+      "imports": [
+        "YsOrdinary"
+      ],
+      "sha256": "02013aa98d4d2929dcbcdb56c628851d7577a5a707c36b471ab8fe113076c386",
+      "source": "lean/YsList.lean"
+    },
+    "YsOrdinary": {
+      "imports": [
+        "YsWalls"
+      ],
+      "sha256": "1589165167b3a0fde6bb860b2b6964e5ecc901322899984bd6fbf34573dbc8b5",
+      "source": "lean/YsOrdinary.lean"
+    },
+    "YsWalls": {
+      "imports": [
+        "YaTrade",
+        "ZhHStar",
+        "ZjWalls"
+      ],
+      "sha256": "d6cf367d14d15544a9e93b7b22ee8c309f1b65933028911ce0372de88c4237c0",
+      "source": "lean/YsWalls.lean"
+    },
+    "YuFast": {
+      "imports": [
+        "YuUnit"
+      ],
+      "sha256": "d9723378201fb3c6fc2b93f96dc327a3a7fd3998a1abd7ace3f2dd2bcaaba273",
+      "source": "lean/YuFast.lean"
+    },
+    "YuUnit": {
+      "imports": [
+        "YmInput",
+        "ZmCost"
+      ],
+      "sha256": "3aac36ca7c1c1604ae581dd8d467a0bc6d1a35a0f81c1645d070318358f71f6c",
+      "source": "lean/YuUnit.lean"
+    },
+    "YvCount": {
+      "imports": [
+        "YrFold",
+        "YvRoom"
+      ],
+      "sha256": "7016bb7776d9c084d43fe8277e14b2bf34ee5913dffff4834667aa4356d07794",
+      "source": "lean/YvCount.lean"
+    },
+    "YvFast": {
+      "imports": [
+        "YvCount"
+      ],
+      "sha256": "4ca14a0e0aeb44ad1f8830c0a615378d47a5620ca9f4daff5c4cef2f96f5c653",
+      "source": "lean/YvFast.lean"
+    },
+    "YvRoom": {
+      "imports": [
+        "YrCloud",
+        "YrMarks"
+      ],
+      "sha256": "a93cdded1fc83d46d5e3cb7a3f32ca712c21b2c883d8a7b612cd360b724be3ea",
+      "source": "lean/YvRoom.lean"
+    },
+    "YwRun": {
+      "imports": [
+        "YuFast",
+        "YvFast"
+      ],
+      "sha256": "d3526c4b2ccd2e8f6c237328a8c71ff6d3255c5d44b53cad1c23202cd7a154ed",
+      "source": "lean/YwRun.lean"
+    },
+    "ZaPack": {
+      "imports": [
+        "DiTheorem",
+        "MhSheets",
+        "VsTransfer"
+      ],
+      "sha256": "17fe7a4bb42581f6b99ddee371ee5d0144eee1c85c3284a735677219b04f0781",
+      "source": "lean/ZaPack.lean"
+    },
+    "ZcChart": {
+      "imports": [
+        "ZaPack"
+      ],
+      "sha256": "d5ff6f675ca8c21b83af784c157f94f9c4728774c0559731d20616f298922dbc",
+      "source": "lean/ZcChart.lean"
+    },
+    "ZeroRows": {
+      "imports": [
+        "DiscreteRolle"
+      ],
+      "sha256": "e268f2ccffd40161422800bd76022e1932a1018a1158d0e25f171a3f04ed8d52",
+      "source": "lean/ZeroRows.lean"
+    },
+    "ZhBox": {
+      "imports": [
+        "ZhCost"
+      ],
+      "sha256": "c61679617f027afc4cf6e06ad477e46eb562422297c541031e2912748b5e3b94",
+      "source": "lean/ZhBox.lean"
+    },
+    "ZhChoose": {
+      "imports": [
+        "ZhBox",
+        "Mathlib.Data.Sym.Card"
+      ],
+      "sha256": "016a15e30ff92e6cbfcda2d88ed6cc3a84864847d24c40e13a4fe2c66308104b",
+      "source": "lean/ZhChoose.lean"
+    },
+    "ZhCost": {
+      "imports": [
+        "ZcChart"
+      ],
+      "sha256": "fb3035398a6778eda0f28e440a9c40889b9133a13bf24a9b9ded07e08df166bb",
+      "source": "lean/ZhCost.lean"
+    },
+    "ZhHStar": {
+      "imports": [
+        "ZhPolynomial"
+      ],
+      "sha256": "99fea5a202d3278fc003efef7ad4d52d1220e5c59c6f5841b831928d5e885694",
+      "source": "lean/ZhHStar.lean"
+    },
+    "ZhPolynomial": {
+      "imports": [
+        "ZhChoose",
+        "Mathlib.RingTheory.Polynomial.Pochhammer"
+      ],
+      "sha256": "f8107c66e22af12d5a30ddd9bb57ddbde2391848f296f5ae7ccd85109b2677cc",
+      "source": "lean/ZhPolynomial.lean"
+    },
+    "ZjCore": {
+      "imports": [
+        "ZhCost"
+      ],
+      "sha256": "237cf069777d69b479fccf52dcfa778da77ec4446b55e68e4fa83a10352fdba0",
+      "source": "lean/ZjCore.lean"
+    },
+    "ZjWalls": {
+      "imports": [
+        "ZjCore"
+      ],
+      "sha256": "f586824773fd408a45b61686e3d2ef9118369067ba774f4d5eea622bf2dd31a4",
+      "source": "lean/ZjWalls.lean"
+    },
+    "ZmCost": {
+      "imports": [
+        "ZhCost"
+      ],
+      "sha256": "2d018037b4c27071da40ab6c03b48687a492a345fed14427260fab34dbe5786f",
+      "source": "lean/ZmCost.lean"
+    },
+    "ZoJoint": {
+      "imports": [
+        "ZhHStar",
+        "ZjWalls",
+        "ZmCost"
+      ],
+      "sha256": "3e49d8e3cb7ccfb91e5156cdbe83abf2f27f79dc21121bb4f0e9c0c7c393af32",
+      "source": "lean/ZoJoint.lean"
+    }
+  },
+  "paths": {
+    "Persist.Horizon.Audit.Cone.Boundary.both_intrinsic": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.enough",
+      "Persist.Horizon.Audit.Cone.Frame.necessary",
+      "Persist.Horizon.Audit.Cone.minimum"
+    ],
+    "Persist.Horizon.Audit.Cone.Boundary.principal": [
+      "Persist.Horizon.Audit.Cone.Boundary.full_profile",
+      "Persist.Horizon.Audit.Cone.Boundary.kernel_dvd",
+      "Persist.Horizon.Audit.Cone.Boundary.squeeze",
+      "Persist.Horizon.Audit.Cone.Chart.into_inj",
+      "Persist.Horizon.Audit.Cone.above",
+      "Persist.Horizon.Audit.Cone.atlas",
+      "Persist.Horizon.Audit.Cone.away",
+      "Persist.Horizon.Audit.Cone.contract",
+      "Persist.Horizon.Audit.Cone.split_dim"
+    ],
+    "Persist.Horizon.Audit.Cone.invariant": [
+      "Persist.Horizon.Audit.Cone.Cleared.equiv",
+      "Persist.Horizon.Audit.Cone.Frame.criterion",
+      "Persist.Horizon.Audit.Cone.atlas",
+      "Persist.Horizon.Audit.Cone.repair"
+    ],
+    "Persist.Horizon.Audit.Cone.low_prescription": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.observed",
+      "Persist.Horizon.Audit.Uniform.finite_classification",
+      "Persist.Horizon.Audit.Uniform.menu_iff"
+    ],
+    "Persist.Horizon.Audit.Cone.many_rings": [
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.rings_differ",
+      "Persist.Horizon.Book.Amplify.linear_ambiguity"
+    ],
+    "Persist.Horizon.Audit.Cone.prescription": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.enough",
+      "Persist.Horizon.Audit.Cone.Frame.necessary",
+      "Persist.Horizon.Audit.Cone.above",
+      "Persist.Horizon.Audit.Cone.atlas",
+      "Persist.Horizon.Audit.Cone.away",
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.observed",
+      "Persist.Horizon.Audit.Cone.rings_differ",
+      "Persist.Horizon.Audit.Cycle.clock_cover",
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.Uniform.uniform_pair",
+      "Persist.Horizon.Audit.uniform_threshold",
+      "Persist.Horizon.Book.agrees.paid",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.jet_vertex",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Range.allocate"
+    ],
+    "Persist.Horizon.Audit.Cone.sharp": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.criterion",
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.observed",
+      "Persist.Horizon.Audit.Cone.rings_differ",
+      "Persist.Horizon.Audit.Cycle.signal_separates",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Reader.paired_horizon"
+    ],
+    "Persist.Horizon.Audit.Cone.support_and_powers": [
+      "Persist.Horizon.Audit.Cone.Chart.coeff_fits",
+      "Persist.Horizon.Audit.Cone.Chart.missing",
+      "Persist.Horizon.Audit.Cone.atlas"
+    ],
+    "Persist.Horizon.Audit.Cycle.lower": [
+      "Persist.Horizon.Book.Amplify.linear_ambiguity"
+    ],
+    "Persist.Horizon.Audit.Cycle.single_height": [
+      "Persist.Horizon.Audit.Cycle.beyond",
+      "Persist.Horizon.Audit.Cycle.clock_cover",
+      "Persist.Horizon.Audit.Cycle.end_value",
+      "Persist.Horizon.Audit.Cycle.extended_recurrence",
+      "Persist.Horizon.Audit.Cycle.injective",
+      "Persist.Horizon.Audit.family_poles"
+    ],
+    "Persist.Horizon.Audit.Cycle.upper": [
+      "Persist.Horizon.Audit.Cycle.alphabet_bound",
+      "Persist.Horizon.Audit.Cycle.signal_separates"
+    ],
+    "Persist.Horizon.Audit.Diagonal.bracket": [
+      "Persist.Horizon.Audit.Diagonal.diagonal_product",
+      "Persist.Horizon.Audit.Diagonal.factorial_step",
+      "Persist.Horizon.Audit.Diagonal.first_diagonal",
+      "Persist.Horizon.Audit.Diagonal.first_factorial",
+      "Persist.Horizon.Audit.Diagonal.low",
+      "Persist.Horizon.Audit.uniform_threshold"
+    ],
+    "Persist.Horizon.Audit.Diagonal.first_factorial": [
+      "Persist.Horizon.Audit.Diagonal.diagonal_product",
+      "Persist.Horizon.Audit.Diagonal.factorial_step",
+      "Persist.Horizon.Audit.Diagonal.first_diagonal"
+    ],
+    "Persist.Horizon.Audit.Legacy.witness": [
+      "Persist.Horizon.Audit.Cone.Cleared.equiv",
+      "Persist.Horizon.Audit.Cone.Frame.minimum",
+      "Persist.Horizon.Audit.Cone.above",
+      "Persist.Horizon.Audit.Cone.away",
+      "Persist.Horizon.Audit.Legacy.actual631",
+      "Persist.Horizon.Audit.Legacy.chart",
+      "Persist.Horizon.Audit.Legacy.fixed",
+      "Persist.Horizon.Audit.Legacy.principal",
+      "Persist.Horizon.Audit.Legacy.slope",
+      "Persist.Horizon.Audit.Legacy.special"
+    ],
+    "Persist.Horizon.Audit.Moment.linear_height": [
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.Moment.single_moment",
+      "Persist.Horizon.Audit.family_poles"
+    ],
+    "Persist.Horizon.Audit.Moment.optimal_bits": [
+      "Persist.Horizon.Audit.Cycle.lower",
+      "Persist.Horizon.Audit.Moment.linear_height",
+      "Persist.Horizon.Audit.Moment.separates",
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.Moment.via_row"
+    ],
+    "Persist.Horizon.Audit.Moment.residue": [
+      "Persist.Horizon.Audit.Cycle.beyond",
+      "Persist.Horizon.Audit.Cycle.end_value",
+      "Persist.Horizon.Audit.Moment.differences",
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.family_poles"
+    ],
+    "Persist.Horizon.Audit.Uniform.finite_classification": [
+      "Persist.Horizon.Audit.Uniform.lowGroup_fg",
+      "Persist.Horizon.Audit.Uniform.low_iff",
+      "Persist.Horizon.Audit.Uniform.menu_iff"
+    ],
+    "Persist.Horizon.Audit.nonconsecutive": [
+      "Persist.Horizon.Audit.family_poles",
+      "Persist.Horizon.Audit.rec_pair",
+      "Persist.Horizon.Audit.separated",
+      "Persist.Horizon.Audit.vanishes"
+    ],
+    "Persist.Horizon.Audit.period_ends": [
+      "Persist.Horizon.Audit.Cycle.end_value",
+      "Persist.Horizon.Audit.family_poles",
+      "Persist.Horizon.Audit.sum_periods",
+      "RefereeAudit.pole_ends"
+    ],
+    "Persist.Horizon.Audit.prescribe_list": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.enough",
+      "Persist.Horizon.Audit.Cone.Frame.necessary",
+      "Persist.Horizon.Audit.Cone.prescription",
+      "Persist.Horizon.Audit.Uniform.uniform_pair",
+      "Persist.Horizon.Audit.certify_intrinsic",
+      "Persist.Horizon.Book.Amplify.checked_ratio",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Match.realize",
+      "RefereeAudit.exact_conditions"
+    ],
+    "Persist.Horizon.Audit.read_intrinsic": [
+      "Persist.Horizon.Audit.Cone.Boundary.principal",
+      "Persist.Horizon.Audit.Cone.Frame.enough",
+      "Persist.Horizon.Audit.Cone.Frame.necessary",
+      "Persist.Horizon.Audit.Cone.minimum",
+      "Persist.Horizon.Audit.Cone.observed",
+      "Persist.Horizon.Audit.Moment.shifted",
+      "Persist.Horizon.Audit.boundary_value",
+      "Persist.Horizon.Audit.family_poles",
+      "Persist.Horizon.Reader.Family.certified"
+    ],
+    "Persist.Horizon.Audit.uniform_threshold": [
+      "Persist.Horizon.Audit.Uniform.build_to",
+      "Persist.Horizon.Audit.Uniform.uniform_pair",
+      "Persist.Horizon.Audit.uniform_program"
+    ],
+    "Persist.Horizon.Book.Amplify.linear_ambiguity": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.Amplify.family_intervals",
+      "Persist.Horizon.Book.Amplify.uniform_intervals",
+      "Persist.Horizon.Book.Amplify.Booster.one",
+      "Persist.Horizon.Book.Amplify.Wide.raise",
+      "Persist.Horizon.Book.Amplify.six_ok",
+      "Persist.Horizon.Book.Amplify.checked_ranks",
+      "Persist.Horizon.Book.Amplify.checked_interior",
+      "Persist.Horizon.Book.Amplify.checked_ratio",
+      "Persist.Horizon.Book.Paired.actual",
+      "Persist.Horizon.Book.Paired.compile_all",
+      "Persist.Horizon.Reader.distinguish"
+    ],
+    "Persist.Horizon.Book.Amplify.relative_not_raw": [
+      "Persist.Horizon.Book.program",
+      "Persist.Horizon.Book.prescribe_all",
+      "Persist.Horizon.Book.realizes_prescription",
+      "Persist.Horizon.Book.agrees.paid",
+      "Persist.Horizon.Book.target_bounds",
+      "Persist.Horizon.Book.RelativeSupport.target_jet",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Book.scale_for",
+      "Persist.Horizon.Book.compile_all",
+      "Persist.Horizon.Book.Library.insert",
+      "Persist.Horizon.Book.Library.pad",
+      "Persist.Horizon.Book.Amplify.witness_control"
+    ],
+    "Persist.Horizon.Book.classification": [
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Twelve.Join.ordinary",
+      "Persist.Twelve.Join.joined",
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.idp_S",
+      "Persist.Vertex.exhibits",
+      "Persist.Joint.shared",
+      "Persist.Joint.Ordinary.common_polynomial",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.independent",
+      "Persist.Horizon.Book.assemble",
+      "Persist.Horizon.Book.universal",
+      "Persist.Horizon.Book.necessary"
+    ],
+    "Persist.Horizon.Book.every_shift": [
+      "Persist.Horizon.Book.program",
+      "Persist.Horizon.Book.prescribe_all",
+      "Persist.Horizon.Book.realizes_prescription",
+      "Persist.Horizon.Book.agrees.paid",
+      "Persist.Horizon.Book.target_bounds",
+      "Persist.Horizon.Book.RelativeSupport.target_jet",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Book.scale_for",
+      "Persist.Horizon.Book.compile_all",
+      "Persist.Horizon.Book.Library.insert",
+      "Persist.Horizon.Book.Library.pad",
+      "Persist.Horizon.Book.one_request"
+    ],
+    "Persist.Horizon.Book.integral_trace": [
+      "Persist.Horizon.Book.Paired.ActualIn.add",
+      "Persist.Horizon.Book.Paired.ActualIn.of_valid"
+    ],
+    "Persist.Horizon.Book.no_fixed_height": [
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.through",
+      "Persist.Horizon.Book.paid",
+      "Persist.Horizon.Book.adjacent",
+      "Persist.Horizon.Book.actual",
+      "Persist.Horizon.Book.conclude_poly",
+      "Persist.Horizon.Book.conclude"
+    ],
+    "Persist.Horizon.Book.quotient_law": [
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Twelve.Join.ordinary",
+      "Persist.Twelve.Join.joined",
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.idp_S",
+      "Persist.Vertex.exhibits",
+      "Persist.Joint.shared",
+      "Persist.Joint.Ordinary.common_polynomial",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.program",
+      "Persist.Horizon.Book.prescribe_all",
+      "Persist.Horizon.Book.realizes_prescription",
+      "Persist.Horizon.Book.agrees.paid",
+      "Persist.Horizon.Book.target_bounds",
+      "Persist.Horizon.Book.RelativeSupport.target_jet",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Book.scale_for",
+      "Persist.Horizon.Book.compile_all",
+      "Persist.Horizon.Book.Library.insert",
+      "Persist.Horizon.Book.Library.pad",
+      "Persist.Horizon.Book.finite_quotient",
+      "Persist.Horizon.Book.agrees.rows"
+    ],
+    "Persist.Horizon.Reader.dimension": [
+      "Persist.Horizon.Reader.bound",
+      "Persist.Horizon.Reader.axes_min",
+      "Persist.Horizon.Reader.place_sixes",
+      "Persist.Horizon.Book.Amplify.six_ok"
+    ],
+    "Persist.Horizon.Reader.distinguish": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Reader.Family.recover",
+      "Persist.Horizon.Reader.Expansion.recover",
+      "Persist.Horizon.Reader.cross_sample"
+    ],
+    "Persist.Horizon.Reader.paired_horizon": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.Paired.actual",
+      "Persist.Horizon.Book.Paired.horizon",
+      "Persist.Horizon.Reader.horizon",
+      "Persist.Horizon.Reader.Family.identified",
+      "Persist.Horizon.Reader.height_bound",
+      "Persist.Horizon.Reader.Family.equal_amounts"
+    ],
+    "Persist.Horizon.Reader.paired_quotient": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Match.realize",
+      "Persist.Horizon.Geometry.idp_body",
+      "Persist.Horizon.Geometry.walls",
+      "Persist.Horizon.Geometry.geometry",
+      "Persist.Horizon.Corner.price",
+      "Persist.Horizon.Corner.clearing",
+      "Persist.Horizon.Corner.den_degree",
+      "Persist.Horizon.counted",
+      "Persist.Horizon.counted_gen",
+      "Persist.Horizon.Nodes.mono",
+      "Persist.Horizon.Nodes.equivSites",
+      "Persist.Horizon.Factors.none_R",
+      "Persist.Horizon.Factors.T_tail",
+      "Persist.Horizon.Factors.exact_T",
+      "Persist.Horizon.Pack.cut",
+      "Persist.Horizon.Pack.passes",
+      "Persist.Horizon.Pack.raw_bound",
+      "Persist.Horizon.Pack.normal",
+      "Persist.Horizon.Pack.subadd",
+      "Persist.Twelve.Join.ordinary",
+      "Persist.Twelve.Join.joined",
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.idp_S",
+      "Persist.Vertex.exhibits",
+      "Persist.Joint.shared",
+      "Persist.Joint.Ordinary.common_polynomial",
+      "Persist.Horizon.Book.prepare",
+      "Persist.Horizon.Book.norm_prod_start",
+      "Persist.Horizon.Book.mix_high",
+      "Persist.Horizon.Book.mix_high_second",
+      "Persist.Horizon.Book.pulse_move",
+      "Persist.Horizon.Book.bezout",
+      "Persist.Horizon.Book.unit_move",
+      "Persist.Horizon.Book.span_moves",
+      "Persist.Horizon.Book.front_low",
+      "Persist.Horizon.Book.front_penny",
+      "Persist.Horizon.Book.Mixed.normalize",
+      "Persist.Horizon.Book.Mixed.part_act",
+      "Persist.Horizon.Book.Mixed.Low.mul",
+      "Persist.Horizon.Book.Mixed.pull_den",
+      "Persist.Horizon.Book.cells_bottom",
+      "Persist.Horizon.Book.cells_top",
+      "Persist.Horizon.Book.cells_vanishes",
+      "Persist.Horizon.Book.realize",
+      "Persist.Horizon.Range.allocate",
+      "Persist.Horizon.Range.mkScale",
+      "Persist.Horizon.Range.room",
+      "Persist.Horizon.Range.Room.choose",
+      "Persist.Horizon.Book.first_rows",
+      "Persist.Horizon.Book.unit_tail",
+      "Persist.Horizon.Book.base_band",
+      "Persist.Horizon.Book.exact_of_front",
+      "Persist.Horizon.Book.base_top",
+      "Persist.Horizon.Book.span_tail",
+      "Persist.Horizon.Book.Paired.actual",
+      "Persist.Horizon.Book.Paired.compile_all",
+      "Persist.Horizon.Book.Paired.finite_quotient",
+      "Persist.Horizon.Book.Paired.program",
+      "Persist.Horizon.Reader.finite_quotient",
+      "Persist.Horizon.Reader.Family.identified",
+      "Persist.Horizon.Book.target_bounds",
+      "Persist.Horizon.Book.prescribe_all",
+      "Persist.Horizon.Book.force_zero",
+      "Persist.Horizon.Reader.answer_iff"
+    ],
+    "Persist.Horizon.Reader.reader_two": [
+      "Persist.Horizon.Reader.Family.certified",
+      "Persist.Horizon.Reader.Certified.seed",
+      "Persist.Horizon.Reader.seed",
+      "Persist.Horizon.Reader.body_numerator",
+      "Persist.Horizon.Reader.body_denominator",
+      "Persist.Horizon.Reader.lead_denominator",
+      "Persist.Horizon.Reader.Expansion.insert",
+      "Persist.Horizon.Reader.Expansion.double",
+      "Persist.Horizon.Corner.final_strict",
+      "Persist.Horizon.Corner.clearing_straight",
+      "Persist.Horizon.Corner.below_tip",
+      "Persist.Horizon.Corner.cost_at_tip",
+      "Persist.Horizon.Reader.finite_reader",
+      "Persist.Horizon.Reader.read_value",
+      "Persist.Horizon.Reader.answer_iff",
+      "Persist.Horizon.Reader.fit_of_record",
+      "Persist.Horizon.Reader.Fit.cross"
+    ],
+    "Persist.Vertex.transfer": [
+      "Persist.Vertex.idp_S",
+      "Persist.Vertex.simple",
+      "Persist.Vertex.unit",
+      "Persist.Vertex.no_join",
+      "Persist.Vertex.series_eq",
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.exhibits"
+    ],
+    "Persist.intrinsic_box": [
+      "Persist.Intrinsic.box_power",
+      "Persist.Intrinsic.separate"
+    ],
+    "Persist.join_law": [
+      "Persist.Join.code_basis",
+      "Persist.Join.models_shear",
+      "Persist.Join.based_law",
+      "Persist.Join.rows_span"
+    ],
+    "Persist.row_cone": [
+      "Persist.Cone.equal_ranks",
+      "Persist.Cone.extend_zero",
+      "Persist.Cone.witness",
+      "Persist.Join.models_shift"
+    ],
+    "RefereeAudit.classification": [
+      "Persist.Horizon.Audit.Cycle.end_value",
+      "RefereeAudit.decision",
+      "RefereeAudit.fg_bounds",
+      "RefereeAudit.generated_at_one",
+      "RefereeAudit.pole_ends",
+      "RefereeAudit.row_detects_positive",
+      "RefereeAudit.same_family",
+      "RefereeAudit.zero_from_ends"
+    ],
+    "RefereeAudit.transfer": [
+      "Persist.Vertex.generator_law",
+      "Persist.Vertex.series_eq"
+    ],
+    "RefereeAudit.two_levels": [
+      "Persist.CentralJoin.D_grades",
+      "Persist.CentralJoin.UnitWalls.join",
+      "Persist.CentralJoin.generator_law",
+      "Persist.CentralJoin.idp_D",
+      "RefereeAudit.signed_join",
+      "RefereeAudit.signed_open"
+    ]
+  },
+  "required_equivalences": [],
+  "required_theorems": [
+    "Persist.Horizon.Audit.read_intrinsic",
+    "Persist.Horizon.Audit.Cone.prescription",
+    "Persist.Horizon.Audit.Cone.sharp",
+    "Persist.Horizon.Audit.Cone.Boundary.principal",
+    "Persist.Horizon.Audit.Cone.Boundary.both_intrinsic",
+    "Persist.Horizon.Audit.Cone.invariant",
+    "Persist.Horizon.Audit.Cone.low_prescription",
+    "Persist.Horizon.Audit.Cone.many_rings",
+    "Persist.Horizon.Audit.Moment.residue",
+    "Persist.Horizon.Audit.Moment.linear_height",
+    "Persist.Horizon.Audit.Cycle.single_height",
+    "Persist.Horizon.Audit.Cycle.lower",
+    "Persist.Horizon.Audit.Cycle.upper",
+    "Persist.Horizon.Audit.Diagonal.bracket",
+    "Persist.Horizon.Audit.Diagonal.first_factorial",
+    "Persist.Horizon.Audit.Legacy.witness",
+    "RefereeAudit.classification",
+    "Persist.Horizon.Audit.period_ends",
+    "Persist.Horizon.Audit.prescribe_list",
+    "Persist.Horizon.Audit.Moment.optimal_bits",
+    "RefereeAudit.two_levels",
+    "Persist.Horizon.Audit.Cone.support_and_powers",
+    "Persist.Horizon.Book.integral_trace"
+  ],
+  "roots": [
+    "HeightsMain"
+  ],
+  "schema": "CBS-CBJ/P10B/1",
+  "upstream": {
+    "Cli": "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e",
+    "LeanSearchClient": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+    "Qq": "b8f98e9087e02c8553945a2c5abf07cec8e798c3",
+    "aesop": "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1",
+    "batteries": "495c008c3e3f4fb4256ff5582ddb3abf3198026f",
+    "importGraph": "85b59af46828c029a9168f2f9c35119bd0721e6e",
+    "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+    "plausible": "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3",
+    "proofwidgets": "be3b2e63b1bbf496c478cef98b86972a37c1417d"
+  }
+}

@@ -1,0 +1,67 @@
+\section{The part that cannot be shifted away}\label{sec:threshold}
+
+A large grade shift in Theorem~\ref{thm:program} is convenient for the construction. For $n\ge2$, a positive shift is necessary to realize \emph{every} single adjacent transfer uniformly. We give an arithmetic reason and then isolate what remains unknown when there is no shift.
+
+\subsection{A factorial at the first possible grade}
+
+Put $K_P=(1-t)\E_P$ and, for a series $K$ supported on $t^i q^j$ with $j\ge i$, write
+\[
+                   \operatorname{diag}K(s)
+              =\sum_{i\ge0}[t^iq^i]K\ s^i .
+\]
+This operation is multiplicative on that support, since a diagonal product can use only diagonal terms.
+
+\begin{lemma}\label{lem:diagonal}
+Suppose $P$ is assembled from blocks of dimensions $d_1,\ldots,d_v$, including the segments introduced in~\eqref{eq:twolevels} and omitting the points. Then
+\[
+                 \operatorname{diag}K_P(s)=\prod_{a=1}^{v}(1+d_a s).
+\]
+\end{lemma}
+\begin{proof}
+At height $i$, an arbitrary full-dimensional lattice polytope contains the image of the integer simplex grid of order $i$ under an invertible affine map. Take all sums of $i$ members of an affinely independent set of $d+1$ lattice points. Products of falling factorials in the grid coordinates interpolate polynomials through degree $i$. Consequently the row in these grades agrees with the full polynomial space. Taking differences with the previous height proves $q^i\mid[t^i]K_P$.
+
+A single block contains all dual monomials through degree $2i$ at height $i$. Indeed each $a_j$ is a proper divisor of $L$ and thus at most $L/2$. The same bound holds for all attached weights and all other costs per unit, including $\chi_T(j)\le 2j$. Apply Lemma~\ref{lem:jointbasis}. The segment also has this property. At heights $i\ge2$ we have $2(i-1)\ge i$, so a single block contributes nothing to the diagonal there. At height one it contributes its dimension. Products under vertex sums now give the result.
+\end{proof}
+
+\begin{theorem}[Low-grade obstruction]\label{thm:factorial}
+Let $P,Q\in\cl$ have the same dimension and the same rows through height $n-1$, where $n\ge2$. Then
+\begin{equation}\label{eq:factorial}
+             n!\ \big|\ [q^{n+1}]\big(H_{P,n}-H_{Q,n}\big).
+\end{equation}
+Let $m_{\min}(n)$ be the least $m_0\in\N$ such that, for every $m\ge m_0$, each finite list satisfying the first condition of Theorem~\ref{thm:program} admits the realizations in the second. Then
+\[
+                  n+2\le m_{\min}(n)\le M(n).
+\]
+\end{theorem}
+\begin{proof}
+Interpolation gives equality through grade $n$ at height $n$, and through grade $n+1$ at height $n+1$. Thus the two diagonal series agree through degree $n$. Their difference at degree $n+1$ is the negative of the coefficient in~\eqref{eq:factorial}.
+
+Let $\Delta p_i$ denote the difference of the sums of $i$th powers in the two lists of block dimensions. By taking logarithmic derivatives in Lemma~\ref{lem:diagonal}, $\Delta p_i=0$ for $1\le i\le n$. The difference of the coefficients of $s^{n+1}$ is $(-1)^n\Delta p_{n+1}/(n+1)$. We may replace $x^{n+1}$ by $x(x-1)\cdots(x-n)$ in this last power sum difference, since the terms of smaller positive degree cancel. Each resulting term is a multiple of $(n+1)!$.
+
+For any $0\le m\le n+1$ use the request
+\[
+                 \delta=0,\qquad F=t^n q^{n+1-m}(q-1).
+\]
+It satisfies~\eqref{eq:conditions}. Its first difference in the absolute rows would have coefficient $-1$ at grade $n+1$, impossible by~\eqref{eq:factorial}. The upper bound is Theorem~\ref{thm:program}.
+\end{proof}
+
+\subsection{What is left at zero shift}
+
+Fix $n\ge1$ and work in $\mathcal R_n=\Z[q,t]/(t^{n+1})$. For the group
+$\mathcal U_n=1+t^2(q-1)\mathcal R_n$ define the integer array
+\[
+       \Phi_n(V)=\big([t^i q^j]\,t(\partial_t V)/V\big)_{
+                         0\le i\le n,\ 0\le j<M(n)} .
+\]
+Multiplying by $t$ after differentiating makes the operation well-defined modulo $t^{n+1}$.
+
+\begin{proposition}[Unshifted ratios]\label{prop:low}
+There is a finitely generated subgroup $\Lambda_n$ of this array lattice with the following property. A finite list $(\delta,1+F)$ with $1+F\in\mathcal U_n$ can be realized as in~\eqref{eq:quotient} at $m=0$, in every sufficiently large common dimension with one reference, exactly when all $\Phi_n(1+F)$ belong to $\Lambda_n$. The test places no condition on the integers $\delta$.
+\end{proposition}
+\begin{proof}
+Take the image under $\Phi_n$ of the ratios from all actual comparisons with the same data in $\cl$. It is an additive subgroup by the group law for comparisons, hence finitely generated. Equality of two arrays is equality of the two ratios modulo $q^{M(n)}$. One implication follows by differentiation, the other by applying the recurrence in Lemma~\ref{lem:integraltrace} over $\Z[q]/(q^{M(n)})$, whose additive group is torsion-free.
+
+For a desired ratio with the same array as a realized one, divide the desired ratio by the latter. The result is $1+q^{M(n)}F'$ with $F'$ satisfying~\eqref{eq:conditions}. Theorem~\ref{thm:program} realizes this correction with any remaining integer difference. Combine the comparisons and then form a common reference as before. The other implication follows from the definition of the subgroup.
+\end{proof}
+
+The subgroup cannot be replaced by the full formal image when $n\ge2$. For example no nonzero multiple of $\Phi_n(1+t^n q^{n-1}(q-1))$ lies in $\Lambda_n$. Its multiple by $c$ is the array of $1+ct^n q^{n-1}(q-1)$, which would violate grade stabilization at height $n$. The proposition gives a reduction to finitely many coordinates. It does not compute a generating set.

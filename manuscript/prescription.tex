@@ -1,0 +1,87 @@
+\section{Simultaneous prescription of finite quotients}\label{sec:simultaneous}
+
+\subsection{Why earlier changes stay within reach}
+Suppose step $k\ge1$ is next. Every previously used auxiliary factor is either $p_a$ or $U_{a,b}$ with
+\[
+                    a\le 3A_{k-1},\qquad b\ge B_{k-1}
+\]
+in the attached case, and the same upper bound on $a$ in the pure case. These follow from the increase of $A_k$, the decrease of $B_k$, and $\sigma\le3$. Write $Y$ for the last entry of any integral combination of the preceding records.
+
+\begin{lemma}[Support before the next step]\label{lem:fits}
+For $r\ge1$, $[t^r]Y$ vanishes at $q=1$. Its coefficient in grade $j$ is zero if either
+\[
+             j\le\left\lfloor\frac L{3A_{k-1}}\right\rfloor
+    \quad\text{or}\quad
+             j>rL+\left\lfloor\frac{rL}{B_{k-1}}\right\rfloor .
+\]
+\end{lemma}
+\begin{proof}
+Work first on one exchange. The two ungraded series agree. In the lower range every monomial of the given degree is present on both sides at every positive height. The unit cost per exponent is at most $3A_{k-1}$ and the two dimensions are the same. The recurrence for $J$ preserves agreement to this grade.
+
+For the upper range, on an axis with period $b/a+1$ write $i=(b/a+1)e+u$, $0\le u<b/a+1$. Its cost is $be+au$. For $a\ge2$ this is at least $i$. For $a=1$ one has
+\[
+                  i=(b+1)e+u\le (1+1/b)(be+u).
+\]
+The remaining exponents cost at least one per unit. Thus the degree bound for height $r$ is $rL(1+1/B_{k-1})$. Products preserve this bound when the heights add. The recurrence gives the same bound for the logarithmic derivative, and all statements survive signed sums.
+\end{proof}
+
+\subsection{One capacity at a time}
+The first step puts a bound on the grades. In the next step we will remove it.
+
+\begin{lemma}\label{lem:bounded}
+Let $n\ge1$, $m\ge M(n)$ and let $(\delta,F)$ satisfy \eqref{eq:conditions}. If $\deg f_i\le m$ for all nonzero $f_i$, there is a pair $P,Q$ in $\cl$ with the same data and~\eqref{eq:quotient}.
+\end{lemma}
+\begin{proof}
+Use $H=n$ in~\eqref{eq:stepsizes}, so $L_0=M(n)$. Take
+\[
+                   L=L_0(\lfloor m/L_0\rfloor+1),\qquad m<L\le2m .
+\]
+Put $Z=1+q^m F$. For $1\le i\le n$ the coefficient $[t^i]J(Z)$ vanishes at $q=1$ and is supported on $[m,im]$. Indeed each nonconstant row of $Z$ has height at least two and degree at most $2m$. The recurrence of Lemma~\ref{lem:integraltrace} preserves the stated bounds.
+
+Multiply the record~\eqref{eq:initialrecord} by $\delta$, reversing the pair for a negative sign. The first two entries are $\delta,0$ and the last one, $Y$, agrees with $J(Z)$ through height one. If it agrees through height $k$ with $1\le k<n$, consider
+\[
+              V(q)=\frac{[t^{k+1}](Y-J(Z))}{k+1}.
+\]
+This is an integer polynomial by~\eqref{eq:paid} applied to the current pair. It vanishes at one. By Lemma~\ref{lem:fits} it has no terms at or below the left endpoint of~\eqref{eq:gradeinterval}, or above the right endpoint. For the target use $L/(3A_{k-1})<m$ and $(k+1)m\le(k+1)L$.
+
+Telescope to write $V=\sum_j c_j q^{j+1}(q-1)$ inside that interval. For each $j$ choose a correcting record as in Corollary~\ref{cor:movable}, with last entry $Y_j$. Replace $Y$ by $Y-\sum_j c_jY_j$. This leaves the first two entries fixed and corrects height $k+1$ without changing any previous row. The first generator row remains fixed. The second row controls all later generator rows since the capacity is still $L$. Induction and Lemma~\ref{lem:integraltrace} give the required quotient. Theorem~\ref{thm:ring} identifies the signed change with both ring-theoretic differences.
+\end{proof}
+
+\subsection{Removing the degree bound before seeing the list}
+\begin{proof}[Proof of Theorem~\ref{thm:program}]
+Necessity follows from $H_{P,0}=1$, $H_{P,1}=G_{P,1}$ and equality at $q=1$. For sufficiency, comparisons with the same data form a group of records
+\[
+          \big(\eta(P)-\eta(Q),\,\E_P/\E_Q\bmod t^{n+1}\big).
+\]
+Indeed vertex sums between the two left members and between the two right members add the integers and multiply the ratios. The factors $1-t$ in~\eqref{eq:vertexgraded} cancel. Reversing a pair takes the inverse.
+
+Fix $m\ge M(n)$. Begin with $(\delta,1)$ from Lemma~\ref{lem:bounded}. Suppose we have matched the desired quotient through height $k-1$, with $2\le k\le n$. The difference at height $k$ between the target and the current quotient is divisible by both $q^m$ and $q-1$, since all previous operations preserve the congruence to 1 modulo $q^m$ and equality to 1 at $q=1$. Write it as
+\[
+                  q^m(q-1)\sum_{j\ge0} c_j q^j .
+\]
+For each nonzero $c_j$, use Lemma~\ref{lem:bounded} at shift $m+j$ with request $(0,t^k(q-1))$. This request has grade degree one. Raising the resulting ratio to the signed power $c_j$ uses only copies of the pair or its reverse. It adds $c_jq^{m+j}(q-1)$ to row $k$ and leaves earlier rows unchanged. Products of corrections affect only later rows. This argument permits different capacities because each pair already agrees in \emph{all} generator rows before it is combined with another pair. Thus no upper bound on $\deg F$ remains.
+
+For the entire list take one pair $(P_u,Q_u)$ per request. Combine all $Q_u$ at vertices to make the reference. In the answer for $u$ replace just the factor $Q_u$ by $P_u$. Add one common $T$ block first, to ensure positivity even for an empty list or a negative change. This constructs the reference and all answers in a common dimension. More common segments give every larger dimension. The threshold for the dimension can depend on the particular list and $m$.
+\end{proof}
+
+Multiplication by $t$ gives $\In_P\equiv\In_Q(1+q^m F)\pmod{t^{n+2}}$. In the quotient of the two interior series the factors of $t$ cancel, so the prescribed ratio is known only through height $n$. For the product spaces we obtain
+\begin{equation}\label{eq:relativeimage}
+    r_P(i,j)-r_Q(i,j)=[t^i q^j]\ q^m \E_Q F\qquad (1\le i\le n).
+\end{equation}
+For example, with $F=t^2(q-1)$ through height three, the third row changes by $q^m(q-1)H_{Q,1}$ even though $f_3=0$.
+
+\subsection{The first difference}
+\begin{proof}[Proof of Theorem~\ref{thm:horizon}]
+For the specific exponent in~\eqref{eq:unitmove} use $H=h$ and $L=L_0=M(h)$. Start with~\eqref{eq:initialrecord}. With target $1$, run the correction argument of Lemma~\ref{lem:bounded} through step $h$, so the ratio is $1$ through height $h+1$. Step $h$ is available because $H=h$. Add a correction from that same step, now with $j=L$ in~\eqref{eq:gradeinterval}. The first nonzero logarithmic derivative difference is $(h+1)q^{L+1}(q-1)$. Equation~\eqref{eq:paid} yields~\eqref{eq:unitmove}, and one common extra block gives positive obstructions.
+
+Call the resulting dimension $e$ and the smaller obstruction $a$. For $r\ge1$ combine $r$ copies of the smaller member, replacing any $i$ of them by the larger one for $0\le i\le r$. This gives all values $ra+i$ at dimension $re$ with identical data and prefix, since each replacement has ratio congruent to 1 through height $h$. For $d\ge e$ use $r=\lfloor d/e\rfloor$, filling unused dimensions with segments. This suffices for~\eqref{eq:linearmany} with $d_0=e$.
+\end{proof}
+
+\begin{proposition}[The scale of the ambiguity]\label{prop:six}
+An integer $a\ge0$ is the obstruction of a $d$-dimensional member of $\mathcal C$ if and only if $6a\le d$.
+\end{proposition}
+\begin{proof}
+Every block has at least two auxiliary axes. With none, $L-8$ would vanish. With one its weight would equal $L-8$, which is at least four and congruent to four modulo six, contradicting the chain condition. Each block contributing one thus has dimension at least six. The claim follows by additivity and the dimension formulas for the two constructions. Conversely combine $a$ copies of the six-dimensional $T$ block with $L=12$ and two pure auxiliary axes of weight two, starting at the point, and add $d-6a$ segments.
+\end{proof}
+
+Thus the growth in~\eqref{eq:linearmany} is of the right order within $\mathcal C$. The coefficient of $d$ in the lower bound can be very small. The proof is an existence result, with no claim of efficient dimensions.

@@ -1,0 +1,2403 @@
+{
+  "author": "Won Chul Yang",
+  "coverage": {
+    "combined": 16,
+    "direct": 9
+  },
+  "distinct_lean_references": 141,
+  "entry_module": "HeightsMain",
+  "lean_reference_kinds": {
+    "def": 1,
+    "instance": 1,
+    "lemma": 20,
+    "theorem": 119
+  },
+  "main_checks": [
+    "Persist.Horizon.Audit.read_intrinsic",
+    "Persist.Horizon.Audit.Cone.prescription",
+    "Persist.Horizon.Audit.Cone.sharp",
+    "Persist.Horizon.Audit.Cone.Boundary.principal",
+    "Persist.Horizon.Audit.Cone.Boundary.both_intrinsic",
+    "Persist.Horizon.Audit.Cone.invariant",
+    "Persist.Horizon.Audit.Cone.low_prescription",
+    "Persist.Horizon.Audit.Cone.many_rings",
+    "Persist.Horizon.Audit.Moment.residue",
+    "Persist.Horizon.Audit.Moment.linear_height",
+    "Persist.Horizon.Audit.Cycle.single_height",
+    "Persist.Horizon.Audit.Cycle.lower",
+    "Persist.Horizon.Audit.Cycle.upper",
+    "Persist.Horizon.Audit.Diagonal.bracket",
+    "Persist.Horizon.Audit.Diagonal.first_factorial",
+    "Persist.Horizon.Audit.Legacy.witness",
+    "RefereeAudit.classification",
+    "Persist.Horizon.Audit.period_ends",
+    "Persist.Horizon.Audit.prescribe_list",
+    "Persist.Horizon.Audit.Moment.optimal_bits",
+    "RefereeAudit.two_levels",
+    "Persist.Horizon.Audit.Cone.support_and_powers",
+    "Persist.Horizon.Book.integral_trace"
+  ],
+  "mapping": "Numbered results in paper order. Source paths are local to the software bundle. The correspondence was audited separately from kernel verification.",
+  "mathematical_statements": 25,
+  "pages": 27,
+  "paper": "P10B",
+  "pdf_sha256": "c8a5d8f46f9f4f7ab31af7eb4f272db385d65d470ecb1a9b53c7bb4686cf4b96",
+  "stage": "preprint",
+  "tex_sha256": {
+    "Heights.tex": "d8eb5c27fc25c3951908cbb950c8bdf93f8686f0fcbe71557653c2e4e31e6379",
+    "allocation.tex": "41993ebc2b619d9af4628b204823bcb5097ec4de25836d8d468f1fb39b6fc726",
+    "blocks.tex": "25895899e912fddbf28fe1d65d807f5d0b515ef8c0c1cc1b47e096d042d0c723",
+    "changes.tex": "2918468eb9f1e5d3468ac3f7eab8fb8a74224aa7775f276989c74f286ec3aadc",
+    "example.tex": "80a643183880a5522672a97ed97d4d5865457ac2bfc6c9c24d05f846d92437ce",
+    "intrinsic.tex": "30bbbe380ad671816474838936f3b61f82b94877cf583613e8800512ef561cd9",
+    "methodology.tex": "5c37e8654b2f43c74f4047b653755048a54fbc5c533c8286593d72d3de4a128f",
+    "observation.tex": "681a94a0176611a611cc0e961ab77ccd533425974717803398e4b3675c025097",
+    "operations.tex": "e094d8b55390b267e6a9e30eba93555ba7ce11e8a81003f6b0f3c27465c97000",
+    "outlook.tex": "2a2529b3f7f5c4711653fa14f7877465342c3006014bd281d9acd5556a716147",
+    "plan12.tex": "aff09698e55ceb09426757095be102e801bbccf903498537e3ed205242357cf9",
+    "prescription.tex": "1cd32b01ed8735f91d36c17dfe5ed7aea22b7d85ccc109f4267a3b5dda82d35c",
+    "question.tex": "1f3c314327ee38ce8f4545dbcd7f73bd1ed664088642728c6d826b445a834573",
+    "references.tex": "b8853d1fbb7624544e0d49ead44fd86635a4568ac0ee158087bb7a8ccab2fbc2",
+    "threshold.tex": "ae210fb924ac0de291a34285bdffd8c46ac1f3b3d26370753a05b401b6b7f678"
+  },
+  "theorems": [
+    {
+      "article_line": 42,
+      "article_source": "manuscript/question.tex",
+      "coverage": "combined",
+      "heading": "An intrinsic interpretation of degree",
+      "kind": "theorem",
+      "label": "thm:ring",
+      "number": "1.1",
+      "page": 2,
+      "proof_paths": [
+        "Persist.Horizon.Audit.Cone.Boundary.both_intrinsic",
+        "Persist.Horizon.Audit.Cone.Boundary.principal",
+        "Persist.Horizon.Audit.Cone.invariant"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 38,
+          "module": "HeightActual",
+          "name": "Persist.Horizon.Audit.Cone.Boundary.both_intrinsic",
+          "sha256": "eafe7c526a360f6aed3f9d56936571c06cd9e3a15d9e017c845a44a66068af75",
+          "source": "proof/lean/HeightActual.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 15,
+          "module": "HeightActual",
+          "name": "Persist.Horizon.Audit.Cone.Boundary.principal",
+          "sha256": "eafe7c526a360f6aed3f9d56936571c06cd9e3a15d9e017c845a44a66068af75",
+          "source": "proof/lean/HeightActual.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 32,
+          "module": "HeightActual",
+          "name": "Persist.Horizon.Audit.Cone.Boundary.height_and_repair",
+          "sha256": "eafe7c526a360f6aed3f9d56936571c06cd9e3a15d9e017c845a44a66068af75",
+          "source": "proof/lean/HeightActual.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 38,
+          "module": "Intrinsic",
+          "name": "Persist.Horizon.Audit.Cone.invariant",
+          "sha256": "f890b35c250477a3b022bce758f3884f67ea23e7d23422c3ba4aa9cb8d9d95a7",
+          "source": "proof/lean/Intrinsic.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 12,
+          "module": "NoethFinal",
+          "name": "Persist.Horizon.Audit.Cone.Frame.criterion",
+          "sha256": "386bdcb9271a58a7c51a28be5dff159cb3a8d98825f63214ff609be0deb8e551",
+          "source": "proof/lean/NoethFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 27,
+          "module": "Intrinsic",
+          "name": "Persist.Horizon.Audit.Cone.minimum",
+          "sha256": "f890b35c250477a3b022bce758f3884f67ea23e7d23422c3ba4aa9cb8d9d95a7",
+          "source": "proof/lean/Intrinsic.lean"
+        }
+      ],
+      "scope": "For the stated class, η is both the maximum excess of a prime minimal over a nonzero principal ideal and the least number of almost integral fractions needed for a Noetherian extension by adjunction. The radical of the height variable attains the bound, dim A=d+1 and dim A/(z₀)=d−η. Arbitrary ring isomorphisms are allowed.",
+      "statement_sha256": "87928e9be58705280cbefd802d769e2a228de13827205dfc3b0fed6a2a94183e",
+      "verification": "checked"
+    },
+    {
+      "article_line": 57,
+      "article_source": "manuscript/question.tex",
+      "coverage": "direct",
+      "heading": "Simultaneous prescription",
+      "kind": "theorem",
+      "label": "thm:program",
+      "number": "1.2",
+      "page": 3,
+      "proof_paths": [
+        "Persist.Horizon.Audit.prescribe_list",
+        "Persist.Horizon.Audit.Cone.prescription",
+        "Persist.Horizon.Audit.uniform_threshold"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 22,
+          "module": "PrescriptionList",
+          "name": "Persist.Horizon.Audit.prescribe_list",
+          "sha256": "926c3b8a03d0f250fa72aed50f546715c222fc5df7839866006918932a631030",
+          "source": "proof/lean/PrescriptionList.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 53,
+          "module": "Realization",
+          "name": "Persist.Horizon.Audit.Cone.prescription",
+          "sha256": "0a0f9f1d6c6cb5cbbe92c6170595971cd8ab28f65a18772bf1351aa063a87c45",
+          "source": "proof/lean/Realization.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 37,
+          "module": "Uniform",
+          "name": "Persist.Horizon.Audit.uniform_threshold",
+          "sha256": "818e031c81751b3d14c8937a4b9fdeabc41faea6b46fa4dc12ea6a672f2cf0ec",
+          "source": "proof/lean/Uniform.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 24,
+          "module": "WmReadback",
+          "name": "Persist.Horizon.Book.Amplify.checked_ratio",
+          "sha256": "780782396fada836e8fd119f3ad2aee985a842e2356f8c8974d2cb7e87f274b5",
+          "source": "proof/lean/WmReadback.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 40,
+          "module": "WmReadback",
+          "name": "Persist.Horizon.Book.Amplify.checked_interior",
+          "sha256": "780782396fada836e8fd119f3ad2aee985a842e2356f8c8974d2cb7e87f274b5",
+          "source": "proof/lean/WmReadback.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 53,
+          "module": "WmReadback",
+          "name": "Persist.Horizon.Book.Amplify.checked_ranks",
+          "sha256": "780782396fada836e8fd119f3ad2aee985a842e2356f8c8974d2cb7e87f274b5",
+          "source": "proof/lean/WmReadback.lean"
+        }
+      ],
+      "scope": "For n≥1 choose any m≥6(48(n+2))^(4n+9) before the finite list. Exactly the permitted ratios and integer differences are realized in every sufficiently large dimension using one reference with all generator dimensions unchanged. Repetitions and an empty list are permitted. The reference and common data are constructed.",
+      "statement_sha256": "3f194f01b573c2e1e5942a95db92f201b2249a4d32f553914303fa2466a6ac65",
+      "verification": "checked"
+    },
+    {
+      "article_line": 79,
+      "article_source": "manuscript/question.tex",
+      "coverage": "combined",
+      "heading": "First change and multiplicity of answers",
+      "kind": "theorem",
+      "label": "thm:horizon",
+      "number": "1.3",
+      "page": 3,
+      "proof_paths": [
+        "Persist.Horizon.Audit.Cone.sharp",
+        "Persist.Horizon.Audit.Cone.many_rings",
+        "Persist.Horizon.Book.Amplify.linear_ambiguity",
+        "Persist.Horizon.Reader.paired_horizon"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 11,
+          "module": "SharpPair",
+          "name": "Persist.Horizon.Audit.Cone.sharp",
+          "sha256": "9297423a36247f065e08674a22ad6fceaffc5bf86da555957a7221b0b922e210",
+          "source": "proof/lean/SharpPair.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 23,
+          "module": "Many",
+          "name": "Persist.Horizon.Audit.Cone.many_rings",
+          "sha256": "0c743ef37c692eaa6bbb78a3ca5cac349d8adffd2c356ad30b0e355edcd99a80",
+          "source": "proof/lean/Many.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 31,
+          "module": "WmLinear",
+          "name": "Persist.Horizon.Book.Amplify.linear_ambiguity",
+          "sha256": "5b0ca969ecfdc7a3f6e2ec115f336351769115d92445c651357de9f705068249",
+          "source": "proof/lean/WmLinear.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 71,
+          "module": "WjFinal",
+          "name": "Persist.Horizon.Reader.paired_horizon",
+          "sha256": "d53dc7ce7fb2a4f4bb93c5a94424b21a02d11d15366a75f5755fc4cffa9ec952",
+          "source": "proof/lean/WjFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 58,
+          "module": "WmBound",
+          "name": "Persist.Horizon.Reader.bound",
+          "sha256": "d2362df28617d63004b53d247b03c6fde98225e85f67fd07c480b9d7a75f25dd",
+          "source": "proof/lean/WmBound.lean"
+        }
+      ],
+      "scope": "Any h≥1 permits one adjacent transfer at h+1 after identical initial rows, with η differing by one. The second assertion gives linearly many consecutive positive values on a common fibre in every sufficiently large dimension.",
+      "statement_sha256": "a9bebde983148ebc5a788a6c93fc07658584f6159aed0b2c29ccf6e7ec4208c9",
+      "verification": "checked"
+    },
+    {
+      "article_line": 100,
+      "article_source": "manuscript/question.tex",
+      "coverage": "combined",
+      "heading": "One row",
+      "kind": "theorem",
+      "label": "thm:moment",
+      "number": "1.4",
+      "page": 3,
+      "proof_paths": [
+        "Persist.Horizon.Audit.read_intrinsic",
+        "Persist.Horizon.Audit.Moment.linear_height",
+        "Persist.Horizon.Audit.Moment.residue"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 23,
+          "module": "HeightsRead",
+          "name": "Persist.Horizon.Audit.read_intrinsic",
+          "sha256": "c1bf3b597c56f5213e256782e7a338584a73ea302ce29f298b2d3a99e0929d25",
+          "source": "proof/lean/HeightsRead.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 114,
+          "module": "Moment",
+          "name": "Persist.Horizon.Audit.Moment.linear_height",
+          "sha256": "294a6738b2531a07713f1e94063fab621184f4827a85927cbb57afefe6649f9c",
+          "source": "proof/lean/Moment.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 21,
+          "module": "Moment",
+          "name": "Persist.Horizon.Audit.Moment.reading_ranks",
+          "sha256": "294a6738b2531a07713f1e94063fab621184f4827a85927cbb57afefe6649f9c",
+          "source": "proof/lean/Moment.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 97,
+          "module": "Moment",
+          "name": "Persist.Horizon.Audit.Moment.residue",
+          "sha256": "294a6738b2531a07713f1e94063fab621184f4827a85927cbb57afefe6649f9c",
+          "source": "proof/lean/Moment.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 60,
+          "module": "WgProof",
+          "name": "Persist.Horizon.Reader.Family.at_dim",
+          "sha256": "60c4533518d3079c0609dc14309142b03a99a0e85d9fcf6aa77023584cfc273a",
+          "source": "proof/lean/WgProof.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 12,
+          "module": "HeightsRead",
+          "name": "Persist.Horizon.Audit.boundary_value",
+          "sha256": "c1bf3b597c56f5213e256782e7a338584a73ea302ce29f298b2d3a99e0929d25",
+          "source": "proof/lean/HeightsRead.lean"
+        }
+      ],
+      "scope": "Each prime p>d+1 recovers η and dim A/(z₀) from the first moment of actual row p−1. A choice with p≤2(d+1) works independently of the input. The nonempty-vertex instance follows from the simplex certificate.",
+      "statement_sha256": "7e1b4fb5756ac296f6d059c89cdb96d69a69f72c5efba4f73efcc9f80ce093e5",
+      "verification": "checked"
+    },
+    {
+      "article_line": 7,
+      "article_source": "manuscript/operations.tex",
+      "coverage": "direct",
+      "heading": "Transfer at a vertex",
+      "kind": "theorem",
+      "label": "thm:vertex",
+      "number": "2.1",
+      "page": 5,
+      "proof_paths": [
+        "RefereeAudit.transfer"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 15,
+          "module": "Connections",
+          "name": "RefereeAudit.transfer",
+          "sha256": "29584f7a84a79b22e1e1531cf1c889b3f5e03ac0bd9dc70fba0133461a81ff06",
+          "source": "proof/lean/Connections.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 26,
+          "module": "VsTransfer",
+          "name": "Persist.Vertex.generator_law",
+          "sha256": "1d8f52c25fb50954de88756efa57f63986f7c3dfffafbd938c8aebbee70682c0",
+          "source": "proof/lean/VsTransfer.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 38,
+          "module": "VsSeries",
+          "name": "Persist.Vertex.series_eq",
+          "sha256": "d0b63986a808efc3c949c30ccfd8335d790b2883430936b2b11eb28444787c43",
+          "source": "proof/lean/VsSeries.lean"
+        }
+      ],
+      "scope": "Free sum at a vertex of a full-dimensional IDP simplex with a reflexive IDP simplex. Only the second factor needs the origin in its interior. Count the product span in every positive bidegree, with one shared class removed at (1,0). Rationality is needed only to compute the degree.",
+      "statement_sha256": "57ffd300ee245591b03f2f229654eb587bdca9529ff3c35d115ec90b4781d55f",
+      "verification": "checked"
+    },
+    {
+      "article_line": 48,
+      "article_source": "manuscript/operations.tex",
+      "coverage": "direct",
+      "heading": "Two levels and an interior point",
+      "kind": "theorem",
+      "label": "thm:twolevels",
+      "number": "2.2",
+      "page": 6,
+      "proof_paths": [
+        "RefereeAudit.two_levels"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 67,
+          "module": "SignedLevels",
+          "name": "RefereeAudit.two_levels",
+          "sha256": "daf85cb23f70d8233341077ee78987f3174425a2cb59898440f7665b628a7218",
+          "source": "proof/lean/SignedLevels.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 31,
+          "module": "SignedLevels",
+          "name": "RefereeAudit.signed_join",
+          "sha256": "daf85cb23f70d8233341077ee78987f3174425a2cb59898440f7665b628a7218",
+          "source": "proof/lean/SignedLevels.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 17,
+          "module": "SignedLevels",
+          "name": "RefereeAudit.signed_open",
+          "sha256": "daf85cb23f70d8233341077ee78987f3174425a2cb59898440f7665b628a7218",
+          "source": "proof/lean/SignedLevels.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 34,
+          "module": "DhFacets",
+          "name": "Persist.CentralJoin.UnitWalls.join",
+          "sha256": "f853e616dabad00f2ecc9d967e80c9922cc693f97f509d03f52c9995c3e6279a",
+          "source": "proof/lean/DhFacets.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 114,
+          "module": "DaGeometry",
+          "name": "Persist.CentralJoin.Quant.open_series",
+          "sha256": "4656f7769f1cb131504254a70b5b4bbcce13193beaa965534908df4f6083e5c5",
+          "source": "proof/lean/DaGeometry.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 92,
+          "module": "DaGrades",
+          "name": "Persist.CentralJoin.Quant.unique_interior",
+          "sha256": "aec8e651ab3bf85da0a9ca202f3824cb9185263a11bc3fe34ed2540e9bf94acf",
+          "source": "proof/lean/DaGrades.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 46,
+          "module": "ZjWalls",
+          "name": "Persist.Joint.Trade.Threshold.threshold",
+          "sha256": "f586824773fd408a45b61686e3d2ef9118369067ba774f4d5eea622bf2dd31a4",
+          "source": "proof/lean/ZjWalls.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 68,
+          "module": "DaGrades",
+          "name": "Persist.CentralJoin.D_grades",
+          "sha256": "aec8e651ab3bf85da0a9ca202f3824cb9185263a11bc3fe34ed2540e9bf94acf",
+          "source": "proof/lean/DaGrades.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 37,
+          "module": "DhLaw",
+          "name": "Persist.CentralJoin.generator_law",
+          "sha256": "2c063952cc2285c778317e7a7d75bb010059df5cd26a3df7e7dbc88076c44da1",
+          "source": "proof/lean/DhLaw.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 63,
+          "module": "DhLaw",
+          "name": "Persist.CentralJoin.Price.both",
+          "sha256": "2c063952cc2285c778317e7a7d75bb010059df5cd26a3df7e7dbc88076c44da1",
+          "source": "proof/lean/DhLaw.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 97,
+          "module": "DaGeometry",
+          "name": "Persist.CentralJoin.quant",
+          "sha256": "4656f7769f1cb131504254a70b5b4bbcce13193beaa965534908df4f6083e5c5",
+          "source": "proof/lean/DaGeometry.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 53,
+          "module": "DaGeometry",
+          "name": "Persist.CentralJoin.idp_D",
+          "sha256": "4656f7769f1cb131504254a70b5b4bbcce13193beaa965534908df4f6083e5c5",
+          "source": "proof/lean/DaGeometry.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 28,
+          "module": "DaGeometry",
+          "name": "Persist.CentralJoin.dim_D",
+          "sha256": "4656f7769f1cb131504254a70b5b4bbcce13193beaa965534908df4f6083e5c5",
+          "source": "proof/lean/DaGeometry.lean"
+        }
+      ],
+      "scope": "On reflexive IDP inputs the two-level construction adds one dimension and the indicated segment factor. The generator correction occurs only at height one. Degree additivity uses rationality.",
+      "statement_sha256": "136fa5a1d901ab62432348edde286987e2183c0434f6f91939e425fb3cb13c80",
+      "verification": "checked"
+    },
+    {
+      "article_line": 42,
+      "article_source": "manuscript/blocks.tex",
+      "coverage": "combined",
+      "heading": "The ordinary data of a pair",
+      "kind": "proposition",
+      "label": "prop:ordinaryswap",
+      "number": "3.1",
+      "page": 8,
+      "proof_paths": [],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 62,
+          "module": "UhTrade",
+          "name": "Persist.Horizon.Match.realize",
+          "sha256": "67a14ae267e84a7639d1b3bc6dafbdf7a779079a89bf71a9783a40da88c4284f",
+          "source": "proof/lean/UhTrade.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 56,
+          "module": "UhTrade",
+          "name": "Persist.Horizon.Match.legal",
+          "sha256": "67a14ae267e84a7639d1b3bc6dafbdf7a779079a89bf71a9783a40da88c4284f",
+          "source": "proof/lean/UhTrade.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 33,
+          "module": "UcFinal",
+          "name": "Persist.Horizon.Geometry.idp_body",
+          "sha256": "a47d775e3955d2af920067960ae3e55834accc68bbf458d636e9ac0ec49940c8",
+          "source": "proof/lean/UcFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 44,
+          "module": "UcGeometry",
+          "name": "Persist.Horizon.Geometry.walls",
+          "sha256": "a07f8db046a6642f4c9bd666c17c0a13ce4a3328099e67623bee5260a258349f",
+          "source": "proof/lean/UcGeometry.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 46,
+          "module": "UcGeometry",
+          "name": "Persist.Horizon.Geometry.dimension",
+          "sha256": "a07f8db046a6642f4c9bd666c17c0a13ce4a3328099e67623bee5260a258349f",
+          "source": "proof/lean/UcGeometry.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 48,
+          "module": "ZhHStar",
+          "name": "Persist.Joint.Ordinary.same_hstar",
+          "sha256": "99fea5a202d3278fc003efef7ad4d52d1220e5c59c6f5841b831928d5e885694",
+          "source": "proof/lean/ZhHStar.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 43,
+          "module": "ZhPolynomial",
+          "name": "Persist.Joint.Ordinary.same_polynomial",
+          "sha256": "f8107c66e22af12d5a30ddd9bb57ddbde2391848f296f5ae7ccd85109b2677cc",
+          "source": "proof/lean/ZhPolynomial.lean"
+        }
+      ],
+      "scope": "At one permitted scale the two orientations are reflexive IDP simplices with the same dimension, ordinary polynomial and h-star polynomial. The admissible divisibility chain is part of the hypotheses.",
+      "statement_sha256": "2a68fe66dc390a65673fc472737dde93d077504157b831b30885029b41c43645",
+      "verification": "checked"
+    },
+    {
+      "article_line": 83,
+      "article_source": "manuscript/blocks.tex",
+      "coverage": "combined",
+      "heading": "Actual powers and the missing first cost",
+      "kind": "lemma",
+      "label": "lem:jointbasis",
+      "number": "3.2",
+      "page": 9,
+      "proof_paths": [],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 43,
+          "module": "UgRank",
+          "name": "Persist.Horizon.part_basis",
+          "sha256": "db3f4df6c764976f6346ab918522fda01909c2e175805a304cd48de6f52ae386",
+          "source": "proof/lean/UgRank.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 15,
+          "module": "UgRank",
+          "name": "Persist.Horizon.row_ind",
+          "sha256": "db3f4df6c764976f6346ab918522fda01909c2e175805a304cd48de6f52ae386",
+          "source": "proof/lean/UgRank.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 26,
+          "module": "UgRank",
+          "name": "Persist.Horizon.exact_rank",
+          "sha256": "db3f4df6c764976f6346ab918522fda01909c2e175805a304cd48de6f52ae386",
+          "source": "proof/lean/UgRank.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 79,
+          "module": "UeFinal",
+          "name": "Persist.Horizon.Corner.price",
+          "sha256": "345701fcf31b8a7851ee26a0a8a2ff3ebcf302e477cc85e352bc39834b3a2c47",
+          "source": "proof/lean/UeFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 55,
+          "module": "UeFinal",
+          "name": "Persist.Horizon.Corner.short_exact",
+          "sha256": "345701fcf31b8a7851ee26a0a8a2ff3ebcf302e477cc85e352bc39834b3a2c47",
+          "source": "proof/lean/UeFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 62,
+          "module": "UhTrade",
+          "name": "Persist.Horizon.Match.realize",
+          "sha256": "67a14ae267e84a7639d1b3bc6dafbdf7a779079a89bf71a9783a40da88c4284f",
+          "source": "proof/lean/UhTrade.lean"
+        }
+      ],
+      "scope": "The monomials satisfying the cost bound give the full closed harmonic basis. The two obstruction pairs are (1,1) and (0,0).",
+      "statement_sha256": "5fe1ab6062d45e4793b21c6c194514f98362aa55dc23d94db0aa05b620726911",
+      "verification": "checked"
+    },
+    {
+      "article_line": 135,
+      "article_source": "manuscript/blocks.tex",
+      "coverage": "combined",
+      "heading": "A finite formula for all positive heights",
+      "kind": "proposition",
+      "label": "prop:jointtail",
+      "number": "3.3",
+      "page": 10,
+      "proof_paths": [],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 19,
+          "module": "UhFinal",
+          "name": "Persist.Horizon.Factors.actual_first",
+          "sha256": "27548445fc80bc0eefac6ef482889ce6d61a7e87ce94e6ad73696b5a0770775b",
+          "source": "proof/lean/UhFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 28,
+          "module": "UhFinal",
+          "name": "Persist.Horizon.Factors.actual_T",
+          "sha256": "27548445fc80bc0eefac6ef482889ce6d61a7e87ce94e6ad73696b5a0770775b",
+          "source": "proof/lean/UhFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 24,
+          "module": "UhFinal",
+          "name": "Persist.Horizon.Factors.actual_R",
+          "sha256": "27548445fc80bc0eefac6ef482889ce6d61a7e87ce94e6ad73696b5a0770775b",
+          "source": "proof/lean/UhFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 37,
+          "module": "UfFinal",
+          "name": "Persist.Horizon.Factors.T_tail",
+          "sha256": "4412e59f547e143d2e3e9900ab956cdf19319609528085f17a77e68201e95af2",
+          "source": "proof/lean/UfFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 56,
+          "module": "UfBase",
+          "name": "Persist.Horizon.Factors.none_R",
+          "sha256": "71d8da64cc2eaa0c16e1865918ff5e9e4ca2ea1f285d7831497409d43ff32c91",
+          "source": "proof/lean/UfBase.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 94,
+          "module": "UgQuot",
+          "name": "Persist.Horizon.counted_gen",
+          "sha256": "3e554a3fb945043cf5446fdbc84a48bc43a788d86b5ef94490ccd8c4eaa6a640",
+          "source": "proof/lean/UgQuot.lean"
+        }
+      ],
+      "scope": "Beyond height one the straight block contributes no generators. For the tilted block the surviving saturated labels are exactly those with regular cost below L, in the chain family. All decompositions contribute to one span.",
+      "statement_sha256": "8d41c0a3ead8787384627a0a35d7733f7a61a8953c43600bfa1a31e2a6fd7fa0",
+      "verification": "checked"
+    },
+    {
+      "article_line": 10,
+      "article_source": "manuscript/intrinsic.tex",
+      "coverage": "direct",
+      "heading": "Support and exceptional axes",
+      "kind": "lemma",
+      "label": "lem:chart",
+      "number": "4.1",
+      "page": 11,
+      "proof_paths": [
+        "Persist.Horizon.Audit.Cone.support_and_powers"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 66,
+          "module": "ChartSupport",
+          "name": "Persist.Horizon.Audit.Cone.support_and_powers",
+          "sha256": "712f58874e86d8fa3db00a4ed76f28a4c0e1f767edbffbf2f5554daf03cfbd25",
+          "source": "proof/lean/ChartSupport.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 34,
+          "module": "Atlas",
+          "name": "Persist.Horizon.Audit.Cone.atlas",
+          "sha256": "b4913631abfb6d0a3da6dff400559e6dbf9efa0b0d4fc15a8325bf223ad6814c",
+          "source": "proof/lean/Atlas.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "def",
+          "line": 34,
+          "module": "AttachFrame",
+          "name": "Persist.Horizon.Audit.Cone.Chart.frame",
+          "sha256": "338fd10b7eef59e4167d9d74f92fa46db211dc7db2065b714775bb57b13a439d",
+          "source": "proof/lean/AttachFrame.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 41,
+          "module": "AttachMap",
+          "name": "Persist.Horizon.Audit.Cone.Chart.into_inj",
+          "sha256": "00f7c1952a7a9e8e2a994bb02c05c6a29df7d3dc8313409dc32786488793380f",
+          "source": "proof/lean/AttachMap.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 27,
+          "module": "AttachFrame",
+          "name": "Persist.Horizon.Audit.Cone.Chart.delayed",
+          "sha256": "338fd10b7eef59e4167d9d74f92fa46db211dc7db2065b714775bb57b13a439d",
+          "source": "proof/lean/AttachFrame.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 22,
+          "module": "AttachFrame",
+          "name": "Persist.Horizon.Audit.Cone.Chart.ray",
+          "sha256": "338fd10b7eef59e4167d9d74f92fa46db211dc7db2065b714775bb57b13a439d",
+          "source": "proof/lean/AttachFrame.lean"
+        }
+      ],
+      "scope": "Inject into a polynomial chart on each actual assembly. The exceptional coordinates have the support restrictions, missing pure powers and delayed multiples required by the ring proof. Their count is η.",
+      "statement_sha256": "d584ab6a5eea436696272c37d342496879613d770f2b71a1b73286b4e6acbed0",
+      "verification": "checked"
+    },
+    {
+      "article_line": 97,
+      "article_source": "manuscript/intrinsic.tex",
+      "coverage": "direct",
+      "heading": "The zero case",
+      "kind": "proposition",
+      "label": "prop:onebit",
+      "number": "4.2",
+      "page": 13,
+      "proof_paths": [
+        "RefereeAudit.classification"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 33,
+          "module": "Classification",
+          "name": "RefereeAudit.classification",
+          "sha256": "5541cf798f35cbd706ec20cb2836217fc3fd694b1306dee71d662b22c4251548",
+          "source": "proof/lean/Classification.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 112,
+          "module": "Geometry",
+          "name": "RefereeAudit.same_family",
+          "sha256": "c00db5d8644168fbfc968a55a91e10c3b5f1f2ba8e7b9b8fa5b33354a2e46a13",
+          "source": "proof/lean/Geometry.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 108,
+          "module": "Decision",
+          "name": "RefereeAudit.zero_from_ends",
+          "sha256": "e5e68276690d68471527892aa73799459bffc8c55a37ed10ec24d5501b0161d9",
+          "source": "proof/lean/Decision.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 43,
+          "module": "Decision",
+          "name": "RefereeAudit.mirror_R",
+          "sha256": "e5e68276690d68471527892aa73799459bffc8c55a37ed10ec24d5501b0161d9",
+          "source": "proof/lean/Decision.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 25,
+          "module": "HeightOne",
+          "name": "RefereeAudit.generated_at_one",
+          "sha256": "09be32a29c90b0b4045fe78f045f4f5ae04aec3b0fa37362bc5830bba86ce026",
+          "source": "proof/lean/HeightOne.lean"
+        }
+      ],
+      "scope": "On this class any one generator row at height i≥2 detects whether η=0, equivalently reciprocity, finite generation and generation in height one. Compare the two ends of the normalized series within this family.",
+      "statement_sha256": "d1e930b9294709a5e9248413979053d2c53a9da13b28400272d625ffa186fafe",
+      "verification": "checked"
+    },
+    {
+      "article_line": 31,
+      "article_source": "manuscript/changes.tex",
+      "coverage": "combined",
+      "heading": "Integral realization",
+      "kind": "lemma",
+      "label": "lem:integraltrace",
+      "number": "5.1",
+      "page": 14,
+      "proof_paths": [
+        "Persist.Horizon.Book.integral_trace"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 10,
+          "module": "IntegralTrace",
+          "name": "Persist.Horizon.Book.integral_trace",
+          "sha256": "b85810a0d834188a948e399faa7cdaf2a0eef84bee6fe179f3b9c854b3d3b8ec",
+          "source": "proof/lean/IntegralTrace.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 44,
+          "module": "Connections",
+          "name": "RefereeAudit.paid_iff",
+          "sha256": "29584f7a84a79b22e1e1531cf1c889b3f5e03ac0bd9dc70fba0133461a81ff06",
+          "source": "proof/lean/Connections.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 97,
+          "module": "WiActual",
+          "name": "Persist.Horizon.Book.Paired.actual",
+          "sha256": "e5435add7f51d2292b891a84ca2be45fa1ff10d8c7ac0e2033cd1d7aacaf5ede",
+          "source": "proof/lean/WiActual.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 41,
+          "module": "WiActual",
+          "name": "Persist.Horizon.Book.Paired.ActualIn.of_valid",
+          "sha256": "e5435add7f51d2292b891a84ca2be45fa1ff10d8c7ac0e2033cd1d7aacaf5ede",
+          "source": "proof/lean/WiActual.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "instance",
+          "line": 16,
+          "module": "WjFamily",
+          "name": "Persist.Horizon.Reader.closed_membership",
+          "sha256": "3f747c639910a06e54cb2b764e1d800ecfe7452880c411ef83e9d74dd43787f9",
+          "source": "proof/lean/WjFamily.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 87,
+          "module": "UqFinal",
+          "name": "Persist.Horizon.Book.actual",
+          "sha256": "1e2c639e6b970e7dc636105ee12761ee109b676b2063785aac8fae684007028f",
+          "source": "proof/lean/UqFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 51,
+          "module": "UqFinal",
+          "name": "Persist.Horizon.Book.Actual.add",
+          "sha256": "1e2c639e6b970e7dc636105ee12761ee109b676b2063785aac8fae684007028f",
+          "source": "proof/lean/UqFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 15,
+          "module": "UqFinal",
+          "name": "Persist.Horizon.Book.jet_vertex",
+          "sha256": "1e2c639e6b970e7dc636105ee12761ee109b676b2063785aac8fae684007028f",
+          "source": "proof/lean/UqFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 20,
+          "module": "UkJet",
+          "name": "Persist.Horizon.Book.jet_mul",
+          "sha256": "7d97ffe6d93bed5be863a3d24d0af13493afa01e93d69bf706f24d05fc69292d",
+          "source": "proof/lean/UkJet.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 22,
+          "module": "WcPaid",
+          "name": "Persist.Horizon.Book.agrees.paid",
+          "sha256": "0ec1bd1a1d671403e2b897e69656b75cc76b7c783d2f1cc055f07c626859b2a8",
+          "source": "proof/lean/WcPaid.lean"
+        }
+      ],
+      "scope": "Signed combinations at one capacity are realized by actual pairs. Equality of initial logarithmic derivatives is equivalent to equality after multiplication, and the next difference carries exactly the next height as a factor.",
+      "statement_sha256": "80ec279dbd2bc6d3d0f0b2a8e2b0e898f5b4cc8e87bc88483dfcbc0487a83b62",
+      "verification": "checked"
+    },
+    {
+      "article_line": 75,
+      "article_source": "manuscript/changes.tex",
+      "coverage": "combined",
+      "heading": "Mixed difference",
+      "kind": "lemma",
+      "label": "lem:mixed",
+      "number": "6.1",
+      "page": 15,
+      "proof_paths": [],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 10,
+          "module": "UnFinal",
+          "name": "Persist.Horizon.Book.mix_high",
+          "sha256": "798f972c187222914f2491a7167bd77a282a29e8af6a70cf8813177e7b0284d8",
+          "source": "proof/lean/UnFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 26,
+          "module": "UnFinal",
+          "name": "Persist.Horizon.Book.mix_high_off",
+          "sha256": "798f972c187222914f2491a7167bd77a282a29e8af6a70cf8813177e7b0284d8",
+          "source": "proof/lean/UnFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 37,
+          "module": "UnFinal",
+          "name": "Persist.Horizon.Book.mix_high_second",
+          "sha256": "798f972c187222914f2491a7167bd77a282a29e8af6a70cf8813177e7b0284d8",
+          "source": "proof/lean/UnFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 54,
+          "module": "UnPull",
+          "name": "Persist.Horizon.Book.Mixed.second_low",
+          "sha256": "5dec5650dcd539abc34117e6b7e31fe3cd8f0bec0115dec1d2146dda4ee6b9c2",
+          "source": "proof/lean/UnPull.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 85,
+          "module": "UnAct",
+          "name": "Persist.Horizon.Book.Mixed.product_act",
+          "sha256": "8dcd09faf65763dfdf7ca1053c1b8df77797f65ccb714982b635250df6096561",
+          "source": "proof/lean/UnAct.lean"
+        }
+      ],
+      "scope": "The k-fold mixed difference gives its first possible entry at k+1 with the stated factor. The second observation vanishes for positive k. The empty product is separate.",
+      "statement_sha256": "b860bece67f6714f3d23f6df37e65abaf035524ed9d1b66b772c5a2594278b72",
+      "verification": "checked"
+    },
+    {
+      "article_line": 20,
+      "article_source": "manuscript/allocation.tex",
+      "coverage": "combined",
+      "heading": "Integer allocation",
+      "kind": "lemma",
+      "label": "lem:allocation",
+      "number": "7.1",
+      "page": 16,
+      "proof_paths": [],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 12,
+          "module": "UvFinal",
+          "name": "Persist.Horizon.Book.prepare",
+          "sha256": "8f08bd51a783cfc9f1e9098cb917951f55b44ce5e5cdad74996e7ec734fb510a",
+          "source": "proof/lean/UvFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 9,
+          "module": "UjFinal",
+          "name": "Persist.Horizon.Range.allocate",
+          "sha256": "945b979c399629f78c004c081e42341f99acb28b2d960ec65278a687005ff968",
+          "source": "proof/lean/UjFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 48,
+          "module": "UjFill",
+          "name": "Persist.Horizon.Range.Room.choose",
+          "sha256": "8fc85092c67c50b204623fb5327fdc14e257ca4ad8f2b3ba75b27b788114da30",
+          "source": "proof/lean/UjFill.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 32,
+          "module": "UjRoom",
+          "name": "Persist.Horizon.Range.room",
+          "sha256": "08948916bb50e28189fff315e5dc888b1a56539b8a87e728120ea2bc9c835ab4",
+          "source": "proof/lean/UjRoom.lean"
+        },
+        {
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 32,
+          "module": "UvHigh",
+          "name": "Persist.Horizon.Book.Assembly.highs",
+          "sha256": "376b8d40c861c8b6fe8c6a10d3b1005ab3cec1c784707814f0648bcb6c5fa4ce",
+          "source": "proof/lean/UvHigh.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 38,
+          "module": "UvLow",
+          "name": "Persist.Horizon.Book.Assembly.lows",
+          "sha256": "641cf492d04e895e958df22f5e528da1a513de5804895c049a85a742f803d557",
+          "source": "proof/lean/UvLow.lean"
+        }
+      ],
+      "scope": "The high and low coordinate choices fit the same integer budget for the indicated grade intervals, σ=2,3 and the special k=0 case.",
+      "statement_sha256": "c2972e6887bf17706f6b1a2bf15a74c8425e34ef8fd31fd590930fd83826a366",
+      "verification": "checked"
+    },
+    {
+      "article_line": 56,
+      "article_source": "manuscript/allocation.tex",
+      "coverage": "combined",
+      "heading": "An integral correction",
+      "kind": "corollary",
+      "label": "cor:movable",
+      "number": "7.2",
+      "page": 17,
+      "proof_paths": [],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 32,
+          "module": "UwUnit",
+          "name": "Persist.Horizon.Book.unit_move",
+          "sha256": "8f07c94afa43a5108669afafeff14c4128201329592e03a99608f9f3f489c5d5",
+          "source": "proof/lean/UwUnit.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 38,
+          "module": "UwUnit",
+          "name": "Persist.Horizon.Book.unit_tail",
+          "sha256": "8f07c94afa43a5108669afafeff14c4128201329592e03a99608f9f3f489c5d5",
+          "source": "proof/lean/UwUnit.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 49,
+          "module": "UwSeed",
+          "name": "Persist.Horizon.Book.first_rows",
+          "sha256": "08d3eb416177886b91034783eb1da285724114bfb9c8aea04f5aa1ba94a966fe",
+          "source": "proof/lean/UwSeed.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 16,
+          "module": "UwUnit",
+          "name": "Persist.Horizon.Book.power_move",
+          "sha256": "8f07c94afa43a5108669afafeff14c4128201329592e03a99608f9f3f489c5d5",
+          "source": "proof/lean/UwUnit.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 25,
+          "module": "UwStage",
+          "name": "Persist.Horizon.Book.bezout",
+          "sha256": "098a7a697724427ecefb6c51b94f577303b8ec8d319a845bdf722f63a6fc0959",
+          "source": "proof/lean/UwStage.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 35,
+          "module": "UtFinal",
+          "name": "Persist.Horizon.Book.span_moves",
+          "sha256": "2af5349cf81c32375876335137d7c8857a883b3a3804dde9f0c04aeb48d12f63",
+          "source": "proof/lean/UtFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 43,
+          "module": "UtFinal",
+          "name": "Persist.Horizon.Book.span_tail",
+          "sha256": "2af5349cf81c32375876335137d7c8857a883b3a3804dde9f0c04aeb48d12f63",
+          "source": "proof/lean/UtFinal.lean"
+        }
+      ],
+      "scope": "The two grade steps supply a unit adjacent transfer. At the initial step the second generator row can separately be adjusted over the stated tail band.",
+      "statement_sha256": "d4433777a98f8b21ed19d2584b57e1511be6f1674fb89785490fcb0b7045e9bc",
+      "verification": "checked"
+    },
+    {
+      "article_line": 10,
+      "article_source": "manuscript/prescription.tex",
+      "coverage": "combined",
+      "heading": "Support before the next step",
+      "kind": "lemma",
+      "label": "lem:fits",
+      "number": "8.1",
+      "page": 18,
+      "proof_paths": [],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 26,
+          "module": "UpCells",
+          "name": "Persist.Horizon.Book.cells_bottom",
+          "sha256": "3341c53bf4eb3cf0321eb18bceb3834b3bb80665ce118908a519e5f7bed535d0",
+          "source": "proof/lean/UpCells.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 32,
+          "module": "UpCells",
+          "name": "Persist.Horizon.Book.cells_top",
+          "sha256": "3341c53bf4eb3cf0321eb18bceb3834b3bb80665ce118908a519e5f7bed535d0",
+          "source": "proof/lean/UpCells.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 38,
+          "module": "UpCells",
+          "name": "Persist.Horizon.Book.cells_vanishes",
+          "sha256": "3341c53bf4eb3cf0321eb18bceb3834b3bb80665ce118908a519e5f7bed535d0",
+          "source": "proof/lean/UpCells.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 32,
+          "module": "UpJet",
+          "name": "Persist.Horizon.Book.Support.Bound.jet_bound",
+          "sha256": "a4c178124531eab39dee88479b083e76e75fdb4cf9b95b8558652066148c9c7b",
+          "source": "proof/lean/UpJet.lean"
+        }
+      ],
+      "scope": "The correction at the next step stays inside the movable grade interval and vanishes at q=1.",
+      "statement_sha256": "bd348dbb2d2910c24077737e19b9fd3dda6a47af51046411a34d4232ecdd531b",
+      "verification": "checked"
+    },
+    {
+      "article_line": 31,
+      "article_source": "manuscript/prescription.tex",
+      "coverage": "combined",
+      "heading": null,
+      "kind": "lemma",
+      "label": "lem:bounded",
+      "number": "8.2",
+      "page": 18,
+      "proof_paths": [
+        "Persist.Horizon.Audit.prescribe_list"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 49,
+          "module": "WdPair",
+          "name": "Persist.Horizon.Book.realizes_prescription",
+          "sha256": "999c6b760dae47b153c8ae081e2b69f4e123e9dec742282d8f1a890067f8f9ad",
+          "source": "proof/lean/WdPair.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 61,
+          "module": "WmReadback",
+          "name": "Persist.Horizon.Book.Amplify.checked_scale",
+          "sha256": "780782396fada836e8fd119f3ad2aee985a842e2356f8c8974d2cb7e87f274b5",
+          "source": "proof/lean/WmReadback.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 34,
+          "module": "WdRun",
+          "name": "Persist.Horizon.Book.prescribe_all",
+          "sha256": "24277ac5f728869692cd79a6dd6a36cb054800a1ac9e6eb9678c3a22b07c41fc",
+          "source": "proof/lean/WdRun.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 90,
+          "module": "UniformRows",
+          "name": "Persist.Horizon.Audit.Uniform.uniform_pair",
+          "sha256": "e2d826518037cd98f343950d0e54fcee20bb52b9a1b091ab199445bb556467b2",
+          "source": "proof/lean/UniformRows.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 22,
+          "module": "PrescriptionList",
+          "name": "Persist.Horizon.Audit.prescribe_list",
+          "sha256": "926c3b8a03d0f250fa72aed50f546715c222fc5df7839866006918932a631030",
+          "source": "proof/lean/PrescriptionList.lean"
+        }
+      ],
+      "scope": "The bounded-degree case with prescribed shift follows from the covered construction and also from the final uniform theorem. The shift need not be divisible by the base capacity.",
+      "statement_sha256": "1118fce6e7146d43eccbb0415fa06a41fa300b201736f824333a44cdb20a4af8",
+      "verification": "checked"
+    },
+    {
+      "article_line": 80,
+      "article_source": "manuscript/prescription.tex",
+      "coverage": "direct",
+      "heading": "The scale of the ambiguity",
+      "kind": "proposition",
+      "label": "prop:six",
+      "number": "8.3",
+      "page": 20,
+      "proof_paths": [
+        "Persist.Horizon.Reader.dimension"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 20,
+          "module": "WmDimension",
+          "name": "Persist.Horizon.Reader.dimension",
+          "sha256": "3a0435b32e3ea8b50568aabaea17772785552e136cef40ea18a4a071bdcdc110",
+          "source": "proof/lean/WmDimension.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 58,
+          "module": "WmBound",
+          "name": "Persist.Horizon.Reader.bound",
+          "sha256": "d2362df28617d63004b53d247b03c6fde98225e85f67fd07c480b9d7a75f25dd",
+          "source": "proof/lean/WmBound.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 10,
+          "module": "WmDimension",
+          "name": "Persist.Horizon.Reader.place_sixes",
+          "sha256": "3a0435b32e3ea8b50568aabaea17772785552e136cef40ea18a4a071bdcdc110",
+          "source": "proof/lean/WmDimension.lean"
+        }
+      ],
+      "scope": "An integer a≥0 is attainable at dimension d in the class precisely when 6a≤d. This is a statement about individual inputs.",
+      "statement_sha256": "7f7478d857e9493c96a4725feed7cbb86a7b5e54134d637c1ea576dafe1002bb",
+      "verification": "checked"
+    },
+    {
+      "article_line": 14,
+      "article_source": "manuscript/threshold.tex",
+      "coverage": "combined",
+      "heading": null,
+      "kind": "lemma",
+      "label": "lem:diagonal",
+      "number": "9.1",
+      "page": 20,
+      "proof_paths": [],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 60,
+          "module": "DiagBlocks",
+          "name": "Persist.Horizon.Audit.Diagonal.diagonal_dimensions",
+          "sha256": "dc2f0c9fb3813d0aa0e1a6a372d76e80ae64a7e63023488b6ee483edab048991",
+          "source": "proof/lean/DiagBlocks.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 93,
+          "module": "DiagBlocks",
+          "name": "Persist.Horizon.Audit.Diagonal.diagonal_product",
+          "sha256": "dc2f0c9fb3813d0aa0e1a6a372d76e80ae64a7e63023488b6ee483edab048991",
+          "source": "proof/lean/DiagBlocks.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 29,
+          "module": "DiagBlocks",
+          "name": "Persist.Horizon.Audit.Diagonal.Blocks.seed",
+          "sha256": "dc2f0c9fb3813d0aa0e1a6a372d76e80ae64a7e63023488b6ee483edab048991",
+          "source": "proof/lean/DiagBlocks.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 104,
+          "module": "DiagBlocksMul",
+          "name": "Persist.Horizon.Audit.Diagonal.Blocks.vertex",
+          "sha256": "609f3507a28c90bf9d4b78e015897585867fe99291c30de814a1e12fc4c454ae",
+          "source": "proof/lean/DiagBlocksMul.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 110,
+          "module": "DiagBlocksMul",
+          "name": "Persist.Horizon.Audit.Diagonal.Blocks.double",
+          "sha256": "609f3507a28c90bf9d4b78e015897585867fe99291c30de814a1e12fc4c454ae",
+          "source": "proof/lean/DiagBlocksMul.lean"
+        }
+      ],
+      "scope": "The diagonal of the normalized series is a product of factors 1+dᵢs. A two-level step contributes a segment. The list of factors depends on an assembly.",
+      "statement_sha256": "4852ec7437a4b2bace1e0e44202ec8998e03ff75ac163c9a94d11718654e3d9d",
+      "verification": "checked"
+    },
+    {
+      "article_line": 26,
+      "article_source": "manuscript/threshold.tex",
+      "coverage": "combined",
+      "heading": "Low-grade obstruction",
+      "kind": "theorem",
+      "label": "thm:factorial",
+      "number": "9.2",
+      "page": 21,
+      "proof_paths": [
+        "Persist.Horizon.Audit.Diagonal.first_factorial",
+        "Persist.Horizon.Audit.Diagonal.bracket"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 18,
+          "module": "DiagFinal",
+          "name": "Persist.Horizon.Audit.Diagonal.first_factorial",
+          "sha256": "01682d4f0e8a5e3a23b65174806133955bb25cf481d65041ac1cdffba6a6a5ec",
+          "source": "proof/lean/DiagFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 38,
+          "module": "DiagFinal",
+          "name": "Persist.Horizon.Audit.Diagonal.bracket",
+          "sha256": "01682d4f0e8a5e3a23b65174806133955bb25cf481d65041ac1cdffba6a6a5ec",
+          "source": "proof/lean/DiagFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 29,
+          "module": "DiagFinal",
+          "name": "Persist.Horizon.Audit.Diagonal.low",
+          "sha256": "01682d4f0e8a5e3a23b65174806133955bb25cf481d65041ac1cdffba6a6a5ec",
+          "source": "proof/lean/DiagFinal.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 90,
+          "module": "DiagPower",
+          "name": "Persist.Horizon.Audit.Diagonal.factorial_step",
+          "sha256": "2c99af57ea71297d318b8efd1cf5dcbf016aefb531b97b61eedb082ea4a9f717",
+          "source": "proof/lean/DiagPower.lean"
+        }
+      ],
+      "scope": "For n≥2 and equal dimension, equality through n−1 forces n! to divide the first possible difference at grade n+1. The least universal shift is between n+2 and M(n). Sharpness on lists does not establish sharpness on polytopes.",
+      "statement_sha256": "7f13efb8f83b12cf8ac0b78a77bd3152a91e827085a4943942243c7e57128324",
+      "verification": "checked"
+    },
+    {
+      "article_line": 58,
+      "article_source": "manuscript/threshold.tex",
+      "coverage": "combined",
+      "heading": "Unshifted ratios",
+      "kind": "proposition",
+      "label": "prop:low",
+      "number": "9.3",
+      "page": 21,
+      "proof_paths": [
+        "Persist.Horizon.Audit.Cone.low_prescription",
+        "Persist.Horizon.Audit.Uniform.finite_classification"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 60,
+          "module": "Realization",
+          "name": "Persist.Horizon.Audit.Cone.low_prescription",
+          "sha256": "0a0f9f1d6c6cb5cbbe92c6170595971cd8ab28f65a18772bf1351aa063a87c45",
+          "source": "proof/lean/Realization.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 45,
+          "module": "UniformMenu",
+          "name": "Persist.Horizon.Audit.Uniform.finite_classification",
+          "sha256": "d41b303024badd8a97b7c5fbe74ce502fe49f3712d112f42073a7a2ab0135d62",
+          "source": "proof/lean/UniformMenu.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 89,
+          "module": "UniformGrades",
+          "name": "Persist.Horizon.Audit.Uniform.transfer_low",
+          "sha256": "babaffaf3dfa7a120e7f361a8d0d076731aa50ccbdbcf7b3c1da5ea10f05cd7e",
+          "source": "proof/lean/UniformGrades.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 66,
+          "module": "UniformGroup",
+          "name": "Persist.Horizon.Audit.Uniform.lowGroup_fg",
+          "sha256": "fe25d65b142cba6b36730e9e807810e3cc00312c9191097ba0e99eb49bbae11a",
+          "source": "proof/lean/UniformGroup.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 28,
+          "module": "UniformMenu",
+          "name": "Persist.Horizon.Audit.Uniform.menu_iff",
+          "sha256": "d41b303024badd8a97b7c5fbe74ce502fe49f3712d112f42073a7a2ab0135d62",
+          "source": "proof/lean/UniformMenu.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 75,
+          "module": "UniformCone",
+          "name": "Persist.Horizon.Audit.Uniform.infinite_index_direction",
+          "sha256": "e1df34cbfe865c6873fb5cf0de68a930e07d7ccc35651a29f3cfe7851c589f65",
+          "source": "proof/lean/UniformCone.lean"
+        }
+      ],
+      "scope": "At zero shift, simultaneous realization is equivalent to membership of the truncated observations in one finitely generated subgroup. No computation procedure or stopping bound is asserted.",
+      "statement_sha256": "17eb77fb0c702cbb97f027f3f89eb8b52b5a24777dc139518e7f48438ff49273",
+      "verification": "checked"
+    },
+    {
+      "article_line": 5,
+      "article_source": "manuscript/observation.tex",
+      "coverage": "direct",
+      "heading": "The two leading height coefficients",
+      "kind": "lemma",
+      "label": "lem:leads",
+      "number": "10.1",
+      "page": 22,
+      "proof_paths": [
+        "Persist.Horizon.Audit.period_ends"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 21,
+          "module": "PeriodEnds",
+          "name": "Persist.Horizon.Audit.period_ends",
+          "sha256": "f3ccfd1eac5a3011f31df3852e57957213ab5d6705317be18ffb427adfb5737b",
+          "source": "proof/lean/PeriodEnds.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 83,
+          "module": "Poles",
+          "name": "Persist.Horizon.Audit.family_poles",
+          "sha256": "edb7d0b47762b42c21299fa88a243a2df72526e62a94056b67f990d329b24491",
+          "source": "proof/lean/Poles.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 14,
+          "module": "NegativeHeight",
+          "name": "Persist.Horizon.Audit.Cycle.end_value",
+          "sha256": "31458250e6ec99555f0243e2def3fad8a6ae6e7be3a7403cee7b125549d7f97e",
+          "source": "proof/lean/NegativeHeight.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "lemma",
+          "line": 94,
+          "module": "Decision",
+          "name": "RefereeAudit.pole_ends",
+          "sha256": "e5e68276690d68471527892aa73799459bffc8c55a37ed10ec24d5501b0161d9",
+          "source": "proof/lean/Decision.lean"
+        }
+      ],
+      "scope": "For one common box presentation the two height degrees are exactly d and both leading coefficients have the stated form. Poles may repeat. This need not be a reduced presentation.",
+      "statement_sha256": "f1dd31bf1667249ff993c422a4a4062423be3ba3c66552bd41982f8bde09012a",
+      "verification": "checked"
+    },
+    {
+      "article_line": 55,
+      "article_source": "manuscript/observation.tex",
+      "coverage": "direct",
+      "heading": "Size of an additional observation",
+      "kind": "corollary",
+      "label": "cor:bits",
+      "number": "10.2",
+      "page": 23,
+      "proof_paths": [
+        "Persist.Horizon.Audit.Moment.optimal_bits",
+        "Persist.Horizon.Audit.Cycle.lower",
+        "Persist.Horizon.Audit.Cycle.upper"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 44,
+          "module": "MomentBits",
+          "name": "Persist.Horizon.Audit.Moment.optimal_bits",
+          "sha256": "7b71eaddc15648cf89ae3a5032a87bfc411cce2b3914095b39a620ae8fc771b1",
+          "source": "proof/lean/MomentBits.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 36,
+          "module": "MomentBits",
+          "name": "Persist.Horizon.Audit.Moment.via_row",
+          "sha256": "7b71eaddc15648cf89ae3a5032a87bfc411cce2b3914095b39a620ae8fc771b1",
+          "source": "proof/lean/MomentBits.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 50,
+          "module": "Alphabet",
+          "name": "Persist.Horizon.Audit.Cycle.lower",
+          "sha256": "9df500ba102de8ea47a5b81585edc4bf11c89ec520a3462d3c318b41bd04febd",
+          "source": "proof/lean/Alphabet.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 44,
+          "module": "Alphabet",
+          "name": "Persist.Horizon.Audit.Cycle.upper",
+          "sha256": "9df500ba102de8ea47a5b81585edc4bf11c89ec520a3462d3c318b41bd04febd",
+          "source": "proof/lean/Alphabet.lean"
+        }
+      ],
+      "scope": "For fixed h≥1 the least sufficient fixed binary length lies between floor(log₂ d)−C_h and floor(log₂ d)+2 for large d. The upper encoder transmits the moment residue. The lower bound allows extra side information. This is a message bound only.",
+      "statement_sha256": "6e18caae851a9b69a40c9973c65c5e0487558b152977c7602077bd2492dcf878",
+      "verification": "checked"
+    },
+    {
+      "article_line": 72,
+      "article_source": "manuscript/observation.tex",
+      "coverage": "combined",
+      "heading": null,
+      "kind": "theorem",
+      "label": "thm:fixed",
+      "number": "10.3",
+      "page": 23,
+      "proof_paths": [
+        "Persist.Horizon.Audit.Cycle.single_height"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 49,
+          "module": "SingleHeight",
+          "name": "Persist.Horizon.Audit.Cycle.single_height",
+          "sha256": "7202e4a1d9f34ecb7d6bcf45414c311388a6f58dbe5f4e0324fe8bbe0762cfc0",
+          "source": "proof/lean/SingleHeight.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 31,
+          "module": "SingleHeight",
+          "name": "Persist.Horizon.Audit.Cycle.observe",
+          "sha256": "7202e4a1d9f34ecb7d6bcf45414c311388a6f58dbe5f4e0324fe8bbe0762cfc0",
+          "source": "proof/lean/SingleHeight.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 47,
+          "module": "CubeOrder",
+          "name": "Persist.Horizon.Audit.Cycle.injective",
+          "sha256": "c5a09026bc2cefbaaee13701ba7ba0e14be0c9610f31f88be89cb3aedc89fe8f",
+          "source": "proof/lean/CubeOrder.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 28,
+          "module": "SingleSize",
+          "name": "Persist.Horizon.Audit.Cycle.height_bound",
+          "sha256": "88b21b3f7134aad210c3a51ef618b41983d73815285f43fc8ed563d6d08cc157",
+          "source": "proof/lean/SingleSize.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 23,
+          "module": "SingleSize",
+          "name": "Persist.Horizon.Audit.Cycle.alphabet_bound",
+          "sha256": "88b21b3f7134aad210c3a51ef618b41983d73815285f43fc8ed563d6d08cc157",
+          "source": "proof/lean/SingleSize.lean"
+        }
+      ],
+      "scope": "In the class, two chosen powers of three give one height 2SR−1 and one residue of the closed row at q=2. The quadratic height and linear modulus statements follow from explicit bounds.",
+      "statement_sha256": "75aab90bb16e8ac55780fda55e876e3ba9060d9538abced439aa93a6c1b50911",
+      "verification": "checked"
+    },
+    {
+      "article_line": 5,
+      "article_source": "manuscript/example.tex",
+      "coverage": "direct",
+      "heading": null,
+      "kind": "theorem",
+      "label": "thm:example",
+      "number": "11.1",
+      "page": 24,
+      "proof_paths": [
+        "Persist.Horizon.Audit.Legacy.witness"
+      ],
+      "proofs": [
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 53,
+          "module": "LegacyWitness",
+          "name": "Persist.Horizon.Audit.Legacy.witness",
+          "sha256": "b58ee4f761936d8e176e5fc3dcf94085f33aa1979da5932ed5ddf0ede6172012",
+          "source": "proof/lean/LegacyWitness.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 113,
+          "module": "LegacyPair",
+          "name": "Persist.Horizon.Audit.Legacy.actual631",
+          "sha256": "6b71b823c605b6994b946d554cd03e549c52ba51051a21e39939e09ae79c6d7c",
+          "source": "proof/lean/LegacyPair.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 13,
+          "module": "LegacyProfile",
+          "name": "Persist.Horizon.Audit.Legacy.principal",
+          "sha256": "5f17d9868a6f9ee1c36c9ae83327ba23d5f7bf275e0674f5158421aa718abeb7",
+          "source": "proof/lean/LegacyProfile.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 30,
+          "module": "LegacyProfile",
+          "name": "Persist.Horizon.Audit.Legacy.special",
+          "sha256": "5f17d9868a6f9ee1c36c9ae83327ba23d5f7bf275e0674f5158421aa718abeb7",
+          "source": "proof/lean/LegacyProfile.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 26,
+          "module": "LegacyRead",
+          "name": "Persist.Horizon.Audit.Legacy.fixed",
+          "sha256": "66ec44d9e2954223267ae7d21b8735a260762b13def6879d6a32b41d836fd9eb",
+          "source": "proof/lean/LegacyRead.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 47,
+          "module": "LegacyRead",
+          "name": "Persist.Horizon.Audit.Legacy.slope",
+          "sha256": "66ec44d9e2954223267ae7d21b8735a260762b13def6879d6a32b41d836fd9eb",
+          "source": "proof/lean/LegacyRead.lean"
+        },
+        {
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "kind": "theorem",
+          "line": 48,
+          "module": "YnSchedule",
+          "name": "Persist.Twelve.Read.exact_balance",
+          "sha256": "bb3cf4713957fc0a5dc5bf55ef0e42f3f6eca8017b7523ea7d8372ec508127e8",
+          "source": "proof/lean/YnSchedule.lean"
+        }
+      ],
+      "scope": "The specific 631-dimensional construction has a separate twelve-unit certificate, common data, (π,ρ)=(41,40) and (40,39), and both stated pairs of residues. The proof builds an existential pair from the signed schedule. The printed parameter list is compared by the accompanying program.",
+      "statement_sha256": "a6fedf2a69cda0ff8150d751cb474eb735865053dbc04fb24ebf4c136e37d046",
+      "verification": "checked"
+    }
+  ],
+  "title": "Prescribing principal ideal heights in harmonic algebras with the same Ehrhart and generator data",
+  "unmapped": [],
+  "verification": {
+    "axiom_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "body_paths": 626,
+    "compiled": 513,
+    "excluded_dependencies": 0,
+    "new_axioms": 0,
+    "placeholders": 0,
+    "reused": 0,
+    "safe_replayed": 6971,
+    "source_declarations": 3408,
+    "source_index_sha256": "68c9e3d1624c57ea8a3bb4cefd3d21ad52c60678225886aada60c0ebb9b69524",
+    "unexpected_failures": 0
+  },
+  "version": "0.1"
+}
